@@ -18,6 +18,7 @@ P.canonicalize("3232235777/auth")           # -> '192.168.1.1/auth'
 Key results (5 seeds; see the paper for intervals and tests): on same-source Kaggle data, clean F1 0.851 (RF) / 0.882 (HGB);
 undefended IDN-homoglyph ASR 3.10% / 4.22%, reduced to 0 observed evasions by P with no change in clean metrics;
 replicated on the independent Hannousse & Yahiouche corpus, on the 2024 PhiUSIIL corpus and with a character-level CNN.
+Look-alikes outside P's 18-entry table still evade P alone; a host-script guard on P's output removes them (9/36,552 benign URLs flagged).
 Browser (WHATWG) canonicalization does not remove IDN-homoglyph evasion; adversarial training removes all evasions but raises the RF clean FPR from 9.2% to 17.6%.
 
 The data files are not included in full: download the source datasets as described below.
@@ -33,6 +34,8 @@ The data files are not included in full: download the source datasets as describ
 | round8_analysis.py | Overlap after normalization, dependence-robust statistics, paired clean differences, unseen-domain results, RF+HGB latency (→ results/results_round8.json) |
 | round9_analysis.py | Adversarial evaluation on unseen external domains; Holm-corrected per-seed domain-level tests (→ results/results_round9.json) |
 | round10_analysis.py | Round 10: browser-canonicalization and adversarial-training baselines, CharCNN, PhiUSIIL (2024), recall at fixed FPR, corrected unseen-domain subset, Holm; re-derives all v9 RF/HGB counts (→ results/results_round10.json) |
+| round11_analysis.py | Round 11: adaptive homoglyphs outside P's table, combined tactics, held-out-tactic adversarial training, host-script guards (→ results/results_round11.json) |
+| round11b_guard.py | Adds the mixed-script-or-non-ASCII-Latin guard to results_round11.json without retraining |
 | charcnn.py | Character-level CNN (NumPy only) |
 | whatwg_canon.js | Browser-canonicalization baseline (Node WHATWG URL serialization) |
 | verify_round10.py | Recomputes all 375 pooled Round 10 counts from the released per-URL outcome files (no data needed) |
