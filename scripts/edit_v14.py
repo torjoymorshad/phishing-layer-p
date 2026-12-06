@@ -139,3 +139,17 @@ s = s.replace(".replace('a1A', 'α1A').replace('c_a', 'α')", ".replace('P+scrip
 s = s.replace("the sampled dataset with domain keys, run logs, a pinned dependency list, the Round 11 and 12", "the sampled dataset with domain keys, run logs, the Round 11 and 12")
 s = s.replace("(G2 flags the one German IDN in the external corpus)", "(G2 flags the one legitimate IDN in the external corpus, a German domain with an umlaut)")
 open('/home/claude/v9/build_v14.py', 'w').write(s)
+s = open('/home/claude/v9/build_v14.py').read()
+s = s.replace("and did not transfer to held-out tactic families.", "and did not reliably transfer to held-out tactic families.")
+s = s.replace("학습에서 제외된 공격 유형으로는 일반화되지 않았다.", "학습에서 제외된 공격 유형으로는 일관되게 일반화되지 않았다.")
+open('/home/claude/v9/build_v14.py', 'w').write(s)
+s = open('/home/claude/v9/build_v14.py').read()
+s = s.replace("BEN_P, BEN_NAIVE, PH_P = 0.09, 2.51, 1.06", "_SC = json.load(open('/home/claude/v9/results/results_round12_string_changes.json'))\nBEN_P, BEN_NAIVE, PH_P = _SC['benign']['changed_by_P_pct'], _SC['benign']['changed_by_naive_pct'], _SC['phishing']['changed_by_P_pct']")
+s = s.replace("(RF and HGB flag 98–100% in every group; results_round12_pipeline.json)", "(RF and HGB flag {min(min(v[m][\"none\"][\"fpr_mean\"] for m in (\"RF\", \"HGB\")) for v in PS.values())*100:.0f}–{max(max(v[m][\"none\"][\"fpr_mean\"] for m in (\"RF\", \"HGB\")) for v in PS.values())*100:.0f}% in every group; results_round12_pipeline.json)")
+open('/home/claude/v9/build_v14.py', 'w').write(s)
+s = open('/home/claude/v9/build_v14.py').read()
+s = s.replace("def r12(lab): return R12S[lab]", "def r12(lab): return R12S[lab]\ndef idn_fpr(m, c):\n    ks = [k for k in PS if k != 'ASCII control']; return sum(PS[k][m][c]['fpr_mean'] * PS[k]['n'] for k in ks) / sum(PS[k]['n'] for k in ks)")
+for m in ('CharCNN', 'HGB'):
+    for c in ('none', 'P'):
+        s = s.replace('{R12P["benign_fpr"]["tranco_multilingual"]["%s"]["%s"]["fpr_mean"]*100:.1f}' % (m, c), '{idn_fpr("%s","%s")*100:.1f}' % (m, c))
+open('/home/claude/v9/build_v14.py', 'w').write(s)

@@ -1,0 +1,12 @@
+{
+ "benign": {
+  "n": 25000,
+  "changed_by_P_pct": 0.08800000000000001,
+  "changed_by_naive_pct": 2.508
+ },
+ "phishing": {
+  "n": 25000,
+  "changed_by_P_pct": 1.056,
+  "changed_by_naive_pct": 3.9759999999999995
+ }
+}
