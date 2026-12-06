@@ -10,6 +10,11 @@ per-URL predictions, plus independent re-implementations of the statistics and a
      and compared with the SciPy beta-quantile values stored in the results files
  V6  Exact McNemar / sign-test p-values re-implemented with exact binomial sums (fractions) vs stored values
  V8  external guard validation: guards.py hash equals the freeze record; G1-G3 flags recomputed for every external name
+ V9  unconditional post-attack recall: from the re-executed per-URL predictions (all post-attack predictions stored),
+     (a) conditional evaded/detected must equal results_round10.json / results_round11.json, (b) clean and post-attack
+     recall recomputed for every group vs results_round14_unconditional.json
+ V10 controlled guard comparison: deployed-guard flags recomputed with guards.py for every presumed-benign IDN
+     (Tranco, Majestic, Umbrella) and compared with results_round14c_guard_compare.json; registrable-domain counts
  V7  (RERUN=1) re-execution of round11_analysis.py for seed 42 in a scratch directory; per-seed counts compared
 Writes results/verification_report.json and prints a summary. Exit code 1 on any mismatch.
 """
@@ -127,6 +132,40 @@ for tag, rf, pf in [('majestic', 'results_round13b_majestic_idn.json', 'round13b
         chk('V8_external_guards', f'{tag} {gn} total', (sum(rec), len(rec)), (X['per_script_unique_names']['ALL_IDN'][gn]['flagged'], X['per_script_unique_names']['ALL_IDN']['n']))
         for sc, g in N.groupby('script'):
             chk('V8_external_guards', f'{tag} {gn}/{sc}', (int(sum(gf(n) for n in g.n)), len(g)), (X['per_script_unique_names'][sc][gn]['flagged'], X['per_script_unique_names'][sc]['n']))
+# V9 -------------------------------------------------------------------------------------------------------
+import numpy as np
+UC = J('results_round14_unconditional.json')
+for tag, pf, keys, ref in [('r10', 'predictions_round14_unconditional.csv.gz', ['setting', 'model', 'cond', 'attack'], J('results_round10.json')['asr']),
+                           ('r11', 'predictions_round14b_unconditional.csv.gz', ['model', 'cond', 'attack'], J('results_round11.json')['asr'])]:
+    pp = os.path.join(HERE, 'predictions', pf)
+    Q = pd.read_csv(pp if os.path.exists(pp) else pp[:-3] + '.xz')
+    if tag == 'r11': Q = Q[Q.model.isin(['RF', 'HGB', 'CharCNN'])]
+    Q['post_eff'] = np.where(Q.applicable == 1, Q.post_detected, Q.detected)
+    # evaded must equal detected & not post_detected on applicable rows (internal consistency of the stored columns)
+    a = Q[Q.applicable == 1]
+    chk('V9_unconditional', f'{tag} evaded == detected & ~post', (int(((a.detected == 1) & (a.post_detected == 0)).sum()),), (int(a.evaded.sum()),))
+    UCK = UC['round10_conditions' if tag == 'r10' else 'round11_conditions']
+    for k, g in Q.groupby(keys, observed=True):
+        k = tuple(map(str, k)); d = UCK['|'.join(k)]
+        chk('V9_unconditional', f'{tag} {k} recall', (round(float(g.detected.mean()), 12), round(float(g.post_eff.mean()), 12)), (round(d['recall_clean'], 12), round(d['recall_post_attack'], 12)))
+        s_ = g[(g.applicable == 1) & (g.detected == 1)]
+        if tag == 'r10': o = ref[k[0]][k[1]][k[3]][k[2]]
+        elif not k[1].startswith('P+'): o = ref[k[0]][k[2]][k[1]]
+        else: continue
+        chk('V9_unconditional', f'{tag} {k} conditional', (int(s_.evaded.sum()), len(s_)), (o['evaded'], o['detected']))
+# V10 ------------------------------------------------------------------------------------------------------
+GCJ = J('results_round14c_guard_compare.json')['results']
+from common import domain_key
+TR = pd.read_csv(os.environ.get('TRANCO', '/home/claude/tranco/top-1m.csv'), header=None, names=['r', 'd'])
+SETS10 = {'tranco_dev_idn': TR[TR.d.str.contains('xn--', na=False)].d.tolist(),
+          'majestic_external': pd.read_csv(os.path.join(HERE, 'predictions', 'round13b_majestic_idn_names.csv'), keep_default_na=False).n.tolist(),
+          'umbrella_external': pd.read_csv(os.path.join(HERE, 'predictions', 'round13_external_idn_names.csv'), keep_default_na=False).n.tolist()}
+for st, names in SETS10.items():
+    for rule, rep, gn in (('G1', 'folded', 'G1_mixed_script'), ('G2', 'folded', 'G2_script_guard'), ('G3', 'unfolded', 'G3_uts39_aligned')):
+        f = [bool(GUARDS[gn](u)) for u in names]; ref10 = GCJ[st][rule][rep]
+        chk('V10_guard_compare', f'{st}/{rule}/{rep} names', (sum(f), len(f)), (ref10['flagged'], ref10['n']))
+        dk = pd.DataFrame({'k': [domain_key(u) for u in names], 'f': f}).groupby('k').f.any()
+        chk('V10_guard_compare', f'{st}/{rule}/{rep} registrable domains', (int(dk.sum()), len(dk)), (ref10['clusters_flagged'], ref10['clusters']))
 REP['summary'] = {k: {'checked': v['checked'], 'mismatches': len(v['mismatches'])} for k, v in REP.items() if isinstance(v, dict) and 'checked' in v}
 json.dump(REP, open(os.path.join(HERE, 'results', 'verification_report.json'), 'w'), indent=1, default=float)
 for k, v in REP['summary'].items(): print(f'{k:22s} checked {v["checked"]:5d}  mismatches {v["mismatches"]}')

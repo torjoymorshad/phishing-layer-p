@@ -1,0 +1,18 @@
+[     1s] kaggle 50000 external 11429 unseen 8766
+[     2s] phiusiil {'sha256': 'a236549cd369cd80bd478ff8e1779cbf44c58d5c3f79f7a51a1adbed7d06d1c6', 'rows_dedup': 235370, 'phishing': 100520, 'legitimate': 134850, 'format_raw': {0: {'https': 1.0, 'www': 1.0, 'bare_homepage': 1.0, 'mean_len': 27.228609566184648}, 1: {'https': 0.48632113012335854, 'www': 0.415041782729805, 'bare_homepage': 0.7164046955829686, 'mean_len': 46.22143851969757}}, 'format_rule_f1_raw': 0.9968714604342034, 'sample': 19953, 'sample_phishing': 9953, 'format_rule_f1_stripped': 0.4391123657178703, 'format_stripped': {0: {'https': 0.0, 'www': 0.0, 'bare_homepage': 0.0, 'mean_len': 15.2323}, 1: {'https': 0.0, 'www': 0.0, 'bare_homepage': 0.0, 'mean_len': 36.99718677785592}}, 'domain_overlap_with_kaggle': 863, 'phishing_domains_unseen_in_kaggle': 9347}
+[   199s] kaggle seed 42 done; aug 66934 cnn 87s
+[   649s] kaggle seed 123 done; aug 67174 cnn 85s
+[   847s] kaggle seed 456 done; aug 66724 cnn 85s
+[  1041s] kaggle seed 789 done; aug 66920 cnn 84s
+[  1243s] kaggle seed 2024 done; aug 66272 cnn 87s
+[  1314s] phi_within seed 42 done
+[  1384s] phi_within seed 123 done
+[  1454s] phi_within seed 456 done
+[  1524s] phi_within seed 789 done
+[  1595s] phi_within seed 2024 done
+[  1926s] cross seed 42 done
+[  2267s] cross seed 123 done
+[  2635s] cross seed 456 done
+[  3016s] cross seed 789 done
+[  3391s] cross seed 2024 done
+[  3438s] consistency with round 10: 375 groups checked, 0 mismatches

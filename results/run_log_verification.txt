@@ -6,4 +6,6 @@ V5_clopper_pearson     checked   300  mismatches 0
 V6_exact_tests         checked   264  mismatches 0
 V7_rerun_seed42        checked   189  mismatches 0
 V8_external_guards     checked    79  mismatches 0
+V9_unconditional       checked   995  mismatches 0
+V10_guard_compare      checked    18  mismatches 0
 V5 max |CP difference| 8.568458442770321e-13   V6 max |p difference| 1.3877787807814457e-15

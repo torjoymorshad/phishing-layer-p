@@ -1,4 +1,4 @@
-# Third-party reproduction protocol (Layer P, Version 15)
+# Third-party reproduction protocol (Layer P, Version 16)
 
 **Status: not yet performed.** No one other than the author has run this protocol. Fill in Section 4 only after another researcher has actually executed it in a fresh environment.
 
@@ -30,15 +30,19 @@ python3 verify_all.py             # b) V1-V6, V8 from released predictions
 RERUN=1 python3 verify_all.py     # c) adds V7 (from-scratch seed 42)
 MAJESTIC=/path/majestic_million.csv python3 round13b_majestic_idn.py   # d) external guard validation; aborts if guards.py differs from g3_freeze_record.json
 UMBRELLA=/path/top-1m.csv python3 round13_external_idn.py           #    second external sample
+python3 round14_unconditional.py && python3 round14b_unconditional.py   # e) re-executions storing all post-attack predictions (~1.5 h)
+python3 round14_summarise.py && python3 round14c_guard_compare.py       # f) unconditional recall; controlled guard comparison (needs Node.js with ICU)
 ```
 
 ## 4. Report template (to be completed by the reproducer)
 
 | Item | Expected | Observed | Match? |
 |---|---|---|---|
-| verify_all.py total checks / mismatches | 1,672 / 0 |  |  |
+| verify_all.py total checks / mismatches | 2,685 / 0 |  |  |
 | Round 11 seed 42 re-execution (V7) | 189 / 0 |  |  |
 | External G3 flags | 8 / 1,120 (Majestic); 5 / 95 (Umbrella) |  |  |
+| Re-execution: conditional groups reproduced | 375 / 375 and 135 / 135 |  |  |
+| Post-attack recall under P, Kaggle, any of α1–α4 (RF / HGB / CharCNN) | equals clean recall |  |  |
 | Max abs. difference in any reported ASR (pp) | 0 (same seeds) |  |  |
 
 - **Reproducer name, affiliation, date:**

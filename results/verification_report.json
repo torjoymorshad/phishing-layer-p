@@ -33,6 +33,14 @@
   "checked": 79,
   "mismatches": []
  },
+ "V9_unconditional": {
+  "checked": 995,
+  "mismatches": []
+ },
+ "V10_guard_compare": {
+  "checked": 18,
+  "mismatches": []
+ },
  "summary": {
   "V1_v9": {
    "checked": 60,
@@ -64,6 +72,14 @@
   },
   "V8_external_guards": {
    "checked": 79,
+   "mismatches": 0
+  },
+  "V9_unconditional": {
+   "checked": 995,
+   "mismatches": 0
+  },
+  "V10_guard_compare": {
+   "checked": 18,
    "mismatches": 0
   }
  }

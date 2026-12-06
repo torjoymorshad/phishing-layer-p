@@ -1,0 +1,11 @@
+[   995s] seed 42 models trained
+[  1102s] seed 42 done
+[  1408s] seed 123 models trained
+[  1505s] seed 123 done
+[  1774s] seed 456 models trained
+[  1869s] seed 456 done
+[  2140s] seed 789 models trained
+[  2234s] seed 789 done
+[  2510s] seed 2024 models trained
+[  2609s] seed 2024 done
+[  2641s] consistency with round 11: 135 groups checked, 0 mismatches
