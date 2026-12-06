@@ -30,6 +30,7 @@ The data files are not included in full: download the source datasets as describ
 | whatwg_check.js | Parses original/attacked URL pairs with Node's WHATWG URL implementation |
 | run_experiments_v8.py | Earlier harness; source of latency, idempotency and dataset-artifact diagnostic (results_v8.json) |
 | round8_analysis.py | Overlap after normalization, dependence-robust statistics, paired clean differences, unseen-domain results, RF+HGB latency (→ results/results_round8.json) |
+| round9_analysis.py | Adversarial evaluation on unseen external domains; Holm-corrected per-seed domain-level tests (→ results/results_round9.json) |
 | scripts/build_v10.py | Regenerates every table of manuscript v10 |
 | scripts/build_v9.py | Regenerates every manuscript table from the results files |
 | results/results_v9.json | All Section 5–6 numbers (Kaggle; external if run) incl. per-seed counts |

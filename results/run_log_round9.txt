@@ -1,0 +1,38 @@
+unseen external URLs 8766, unseen phishing 4640, unseen phishing domains 2459
+  as_is seed 42 done (33s)
+  as_is seed 123 done (57s)
+  as_is seed 456 done (81s)
+  as_is seed 789 done (106s)
+  as_is seed 2024 done (130s)
+  scheme_stripped seed 42 done (155s)
+  scheme_stripped seed 123 done (179s)
+  scheme_stripped seed 456 done (204s)
+  scheme_stripped seed 789 done (228s)
+  scheme_stripped seed 2024 done (251s)
+as_is RF a1_idn {'none': '326/13490', 'naive': '325/13486', 'P': '0/13485'} p=4.7e-97 seedsig 5 holm 5
+as_is RF a2_ipv4 {'none': '15/485', 'naive': '15/485', 'P': '0/485'} p=6.1e-05 seedsig 0 holm 0
+as_is RF a3_noise {'none': '76/17725', 'naive': '77/17715', 'P': '0/17720'} p=5.3e-23 seedsig 5 holm 5
+as_is RF a4_overpct {'none': '18/17529', 'naive': '0/17519', 'P': '0/17524'} p=1.5e-05 seedsig 0 holm 0
+as_is RF a5_brand {'none': '28/17531', 'naive': '29/17521', 'P': '28/17526'} p=1 seedsig 0 holm None
+as_is HGB a1_idn {'none': '400/14949', 'naive': '395/14939', 'P': '0/14928'} p=2.5e-119 seedsig 5 holm 5
+as_is HGB a2_ipv4 {'none': '1/485', 'naive': '1/485', 'P': '0/485'} p=1 seedsig 0 holm 0
+as_is HGB a3_noise {'none': '96/19555', 'naive': '96/19542', 'P': '0/19528'} p=2.5e-29 seedsig 5 holm 5
+as_is HGB a4_overpct {'none': '3/19358', 'naive': '0/19345', 'P': '0/19331'} p=0.25 seedsig 0 holm 0
+as_is HGB a5_brand {'none': '23/19360', 'naive': '23/19347', 'P': '22/19333'} p=1 seedsig 0 holm None
+scheme_stripped RF a1_idn {'none': '288/13362', 'naive': '289/13360', 'P': '0/13359'} p=6.4e-86 seedsig 5 holm 
+scheme_stripped RF a2_ipv4 {'none': '15/485', 'naive': '15/485', 'P': '0/485'} p=6.1e-05 seedsig 0 holm 
+scheme_stripped RF a3_noise {'none': '72/17586', 'naive': '74/17578', 'P': '0/17583'} p=4.2e-22 seedsig 5 holm 
+scheme_stripped RF a4_overpct {'none': '17/17390', 'naive': '0/17382', 'P': '0/17387'} p=3.1e-05 seedsig 0 holm 
+scheme_stripped RF a5_brand {'none': '15/17392', 'naive': '16/17384', 'P': '15/17389'} p=1 seedsig 0 holm 
+scheme_stripped HGB a1_idn {'none': '321/14316', 'naive': '315/14312', 'P': '0/14303'} p=1.9e-96 seedsig 5 holm 
+scheme_stripped HGB a2_ipv4 {'none': '2/485', 'naive': '2/485', 'P': '0/485'} p=0.5 seedsig 0 holm 
+scheme_stripped HGB a3_noise {'none': '100/18733', 'naive': '101/18724', 'P': '0/18719'} p=3.2e-30 seedsig 5 holm 
+scheme_stripped HGB a4_overpct {'none': '3/18537', 'naive': '0/18528', 'P': '0/18523'} p=0.25 seedsig 0 holm 
+scheme_stripped HGB a5_brand {'none': '47/18539', 'naive': '48/18530', 'P': '47/18525'} p=1 seedsig 0 holm 
+HOLM kaggle RF {'a1_idn': 5, 'a2_ipv4': 0, 'a3_noise': 5, 'a4_overpct': 0}
+HOLM kaggle HGB {'a1_idn': 5, 'a2_ipv4': 0, 'a3_noise': 5, 'a4_overpct': 0}
+HOLM within_external RF {'a1_idn': 3, 'a2_ipv4': 0, 'a3_noise': 0, 'a4_overpct': 0}
+HOLM within_external HGB {'a1_idn': 5, 'a2_ipv4': 0, 'a3_noise': 0, 'a4_overpct': 0}
+HOLM unseen_cross_as_is RF {'a1_idn': 5, 'a2_ipv4': 0, 'a3_noise': 5, 'a4_overpct': 0}
+HOLM unseen_cross_as_is HGB {'a1_idn': 5, 'a2_ipv4': 0, 'a3_noise': 5, 'a4_overpct': 0}
+DONE 251s
