@@ -301,7 +301,7 @@ table(['Stage', 'Mean (ms)', 'Median (ms)', 'p99 (ms)'],
       [2000, 1000, 1000, 1000], f'Table {12 if HAS_EXT else 10}: Per-URL latency (N = {L["n_urls"]:,} URLs, Kaggle seed-42 test set).', size=19, first_left=True)
 
 h1('7.  Reproducibility')
-p('The harness (run_experiments_v9.py with common.py and the WHATWG checker whatwg_check.js), Layer P v1.1 (url_preprocessor.py, 11 named unit tests), the results file (results_v9.json), per-URL predictions for every set, seed, model, tactic and defense (predictions_v9.csv.gz), the seed-42 attacked URL pairs, the sampled dataset with domain keys, run logs, a pinned dependency list and the table-generation script are supplied as supplementary material. The public repository (https://github.com/torjoymorshad/phishing-layer-p) will be opened upon acceptance. Every number in Sections 5–6 is generated from the results files by script.')
+p('The harness (run_experiments_v9.py with common.py and the WHATWG checker whatwg_check.js), Layer P v1.1 (url_preprocessor.py, 11 named unit tests), the results file (results_v9.json), per-URL predictions for every set, seed, model, tactic and defense (predictions_v9.csv.gz), the seed-42 attacked URL pairs, the sampled dataset with domain keys, run logs, a pinned dependency list and the table-generation script are supplied as supplementary material. The same materials are publicly available at https://github.com/torjoymorshad/phishing-layer-p. Every number in Sections 5–6 is generated from the results files by script.')
 TN = 13 if HAS_EXT else 11
 table(['Item', 'Status', 'Location'],
       [['Dataset checksums', 'SHA-256 recorded', 'results_v9.json → meta' + (', external_meta' if HAS_EXT else '')],
@@ -311,7 +311,7 @@ table(['Item', 'Status', 'Location'],
        ['Per-URL predictions', 'Released', 'predictions_v9.csv.gz'],
        ['Idempotency check', f'{idem_ok:,}/{idem_n:,} URLs', 'results_v8.json → idempotency'],
        ['Latency hardware', 'Stated (Section 6)', 'results_v8.json → latency_ms'],
-       ['Public repository', 'Opened upon acceptance', 'Supplementary archive meanwhile']],
+       ['Public repository', 'Public', 'github.com/torjoymorshad/phishing-layer-p']],
       [1700, 1600, 1700], f'Table {TN}: Reproducibility checklist.', size=18, first_left=True)
 
 h1('8.  Discussion')
