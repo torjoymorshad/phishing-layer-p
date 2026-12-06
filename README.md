@@ -1,0 +1,50 @@
+# Layer P — Deterministic URL Normalization for Phishing URL Detection
+
+Code, results and per-URL predictions for the manuscript
+**"Benefits and Limitations of Deterministic URL Normalization for Adversarial Robustness in Machine Learning-Based Phishing URL Detection"**
+(Torjoy Golam Morshad, Department of Information Systems & Security, Tongmyong University, Busan).
+
+Layer P is a model-agnostic pre-processing layer that canonicalizes a URL before feature extraction:
+M1 unreserved-only percent decoding (RFC 3986 §2.3) → M3 non-printable removal and path-slash compression →
+M2 NFC + Punycode decoding + confusable folding (UTS #39) → M4 IPv4 canonical form (WHATWG).
+
+```python
+from url_preprocessor import URLPreprocessor
+P = URLPreprocessor()
+P.canonicalize("xn--pypal-4ve.com/login")   # -> 'paypal.com/login'
+P.canonicalize("3232235777/auth")           # -> '192.168.1.1/auth'
+```
+
+Key results (5 seeds; see the paper for intervals and tests): on same-source Kaggle data, clean F1 0.851 (RF) / 0.882 (HGB);
+undefended IDN-homoglyph ASR 3.10% / 4.22%, reduced to 0 observed evasions by P with no change in clean metrics;
+replicated on the independent Hannousse & Yahiouche corpus.
+
+The data files are not included in full: download the source datasets as described below.
+
+## Files
+| File | Purpose |
+|---|---|
+| url_preprocessor.py | Layer P v1.1; `python url_preprocessor.py` runs 11 unit tests |
+| common.py | URL parsing, features, attacks, defences, models (shared, unchanged from v8) |
+| run_experiments_v9.py | Main harness: 5 seeds, Clopper–Pearson ASR, McNemar tests, WHATWG validity filter, external validation |
+| whatwg_check.js | Parses original/attacked URL pairs with Node's WHATWG URL implementation |
+| run_experiments_v8.py | Earlier harness; source of latency, idempotency and dataset-artifact diagnostic (results_v8.json) |
+| scripts/build_v9.py | Regenerates every manuscript table from the results files |
+| results/results_v9.json | All Section 5–6 numbers (Kaggle; external if run) incl. per-seed counts |
+| results/results_v8.json | Latency, idempotency, format statistics, prefix-rule diagnostic |
+| results/run_log_v9.txt, run_log_v8.txt | Console logs of the reported runs |
+| predictions/predictions_v9.csv.gz | Per-URL predictions for every set × seed × model × tactic × defence (none/naive/P) |
+| predictions/attacked_pairs_seed42.csv.gz | Original/attacked URL pairs used for the functional-equivalence check |
+| predictions/sampled_dataset_v8.csv.gz | The 50,000 sampled Kaggle URLs with labels and domain keys (row index = url_idx) |
+
+## Reproduce
+1. Kaggle "Phishing Site URLs" (phishing_site_urls.csv; licence: Open Database License / DbCL 1.0);
+   optional external corpus: Hannousse & Yahiouche "Web page phishing detection" (dataset_phishing.csv, CC BY 4.0).
+   Set KAGGLE / EXTERNAL paths at the top of run_experiments_v9.py. SHA-256 checksums are in results_v9.json.
+2. `pip install -r requirements.txt` and Node.js ≥ 18.
+3. `python run_experiments_v9.py` (≈7 min on 2 vCPU without the external corpus, ≈22 min with it).
+
+ASR definition, counts and statistics: manuscript §3.1 and §5.5–5.6; per-seed counts in results_v9.json → kaggle.asr.*.per_seed.
+
+## Citation
+If you use this code, please cite the paper (citation details will be added on publication).
