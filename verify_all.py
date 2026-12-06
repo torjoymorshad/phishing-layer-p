@@ -156,8 +156,11 @@ for tag, pf, keys, ref in [('r10', 'predictions_round14_unconditional.csv.gz', [
 # V10 ------------------------------------------------------------------------------------------------------
 GCJ = J('results_round14c_guard_compare.json')['results']
 from common import domain_key
-TR = pd.read_csv(os.environ.get('TRANCO', '/home/claude/tranco/top-1m.csv'), header=None, names=['r', 'd'])
-SETS10 = {'tranco_dev_idn': TR[TR.d.str.contains('xn--', na=False)].d.tolist(),
+TRP = os.environ.get('TRANCO', '/home/claude/tranco/top-1m.csv')
+if not os.path.exists(TRP):
+    print('V10 skipped: set TRANCO=/path/to/top-1m.csv (Tranco list Y82ZG) to run it'); TR = None
+else: TR = pd.read_csv(TRP, header=None, names=['r', 'd'])
+SETS10 = {} if TR is None else {'tranco_dev_idn': TR[TR.d.str.contains('xn--', na=False)].d.tolist(),
           'majestic_external': pd.read_csv(os.path.join(HERE, 'predictions', 'round13b_majestic_idn_names.csv'), keep_default_na=False).n.tolist(),
           'umbrella_external': pd.read_csv(os.path.join(HERE, 'predictions', 'round13_external_idn_names.csv'), keep_default_na=False).n.tolist()}
 for st, names in SETS10.items():

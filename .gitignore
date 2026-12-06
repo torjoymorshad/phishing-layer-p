@@ -3,3 +3,5 @@ __pycache__/
 data/
 *.csv
 !predictions/*.csv.gz
+!predictions/round13_external_idn_names.csv
+!predictions/round13b_majestic_idn_names.csv
