@@ -1,7 +1,6 @@
-# Environment used for all reported results (manuscript v9)
-python==3.13.18
+# Exact versions used for all reported runs (Python 3.13.18)
 numpy==2.5.3
 pandas==3.0.5
-scikit-learn==1.9.1
 scipy==1.18.1
-# Node.js 22 (for whatwg_check.js; uses the built-in WHATWG URL implementation)
+scikit-learn==1.9.1
+Pillow==13.0.0.post1

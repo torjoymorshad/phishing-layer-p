@@ -1,0 +1,8304 @@
+{
+ "family": [
+  "H1: RF: P vs none, a1A",
+  "H2: RF: P+script guard vs P, a1A",
+  "H3: RF: P vs none, c_a1+a3",
+  "H3: RF: P vs none, c_a1+a4",
+  "H3: RF: P vs none, c_a4+a3",
+  "H3: RF: P vs none, c_a2+a3",
+  "H1: HGB: P vs none, a1A",
+  "H2: HGB: P+script guard vs P, a1A",
+  "H3: HGB: P vs none, c_a1+a3",
+  "H3: HGB: P vs none, c_a1+a4",
+  "H3: HGB: P vs none, c_a4+a3",
+  "H3: HGB: P vs none, c_a2+a3",
+  "H1: CharCNN: P vs none, a1A",
+  "H2: CharCNN: P+script guard vs P, a1A",
+  "H3: CharCNN: P vs none, c_a1+a3",
+  "H3: CharCNN: P vs none, c_a1+a4",
+  "H3: CharCNN: P vs none, c_a4+a3",
+  "H3: CharCNN: P vs none, c_a2+a3",
+  "H4: RF: AT-no-a1 vs none, a1",
+  "H4: RF: AT-no-a3 vs none, a3",
+  "H4: HGB: AT-no-a1 vs none, a1",
+  "H4: HGB: AT-no-a3 vs none, a3"
+ ],
+ "family_size_per_seed": 22,
+ "tests": {
+  "RF: P vs none, a1A": {
+   "hyp": "H1",
+   "per_seed": [
+    {
+     "seed": 42,
+     "n": 5574,
+     "first_only": 26,
+     "second_only": 93,
+     "mcnemar_p": 4.937587209011744e-10,
+     "dom_pos": 24,
+     "dom_neg": 65,
+     "domain_sign_p": 1.6113849200564983e-05,
+     "holm_p": 0.00017725234120621482
+    },
+    {
+     "seed": 123,
+     "n": 5562,
+     "first_only": 16,
+     "second_only": 176,
+     "mcnemar_p": 3.0011268578375543e-35,
+     "dom_pos": 14,
+     "dom_neg": 151,
+     "domain_sign_p": 3.394212270680311e-30,
+     "holm_p": 5.770160860156529e-29
+    },
+    {
+     "seed": 456,
+     "n": 5466,
+     "first_only": 34,
+     "second_only": 98,
+     "mcnemar_p": 2.2257082505241457e-08,
+     "dom_pos": 25,
+     "dom_neg": 89,
+     "domain_sign_p": 1.3151843662610918e-09,
+     "holm_p": 1.57822123951331e-08
+    },
+    {
+     "seed": 789,
+     "n": 5527,
+     "first_only": 32,
+     "second_only": 191,
+     "mcnemar_p": 9.131226411219752e-29,
+     "dom_pos": 24,
+     "dom_neg": 106,
+     "domain_sign_p": 1.7154342149303736e-13,
+     "holm_p": 2.401607900902523e-12
+    },
+    {
+     "seed": 2024,
+     "n": 5438,
+     "first_only": 21,
+     "second_only": 127,
+     "mcnemar_p": 1.1113341249848234e-19,
+     "dom_pos": 18,
+     "dom_neg": 88,
+     "domain_sign_p": 2.9707702557827688e-12,
+     "holm_p": 3.8620013325175994e-11
+    }
+   ],
+   "pooled": {
+    "n": 27567,
+    "first_only": 129,
+    "second_only": 685,
+    "mcnemar_p": 2.9499469852770958e-92,
+    "dom_pos": 81,
+    "dom_neg": 399,
+    "domain_sign_p": 1.6261212151022976e-51
+   },
+   "seeds_sig_unadjusted": 5,
+   "seeds_sig_holm": 5,
+   "direction": "first lower"
+  },
+  "RF: P+script guard vs P, a1A": {
+   "hyp": "H2",
+   "per_seed": [
+    {
+     "seed": 42,
+     "n": 5575,
+     "first_only": 0,
+     "second_only": 73,
+     "mcnemar_p": 2.117582368135751e-22,
+     "dom_pos": 0,
+     "dom_neg": 55,
+     "domain_sign_p": 5.551115123125783e-17,
+     "holm_p": 8.881784197001252e-16
+    },
+    {
+     "seed": 123,
+     "n": 5562,
+     "first_only": 0,
+     "second_only": 93,
+     "mcnemar_p": 2.0194839173657902e-28,
+     "dom_pos": 0,
+     "dom_neg": 66,
+     "domain_sign_p": 2.710505431213761e-20,
+     "holm_p": 4.0657581468206416e-19
+    },
+    {
+     "seed": 456,
+     "n": 5466,
+     "first_only": 0,
+     "second_only": 64,
+     "mcnemar_p": 1.0842021724855044e-19,
+     "dom_pos": 0,
+     "dom_neg": 54,
+     "domain_sign_p": 1.1102230246251565e-16,
+     "holm_p": 1.887379141862766e-15
+    },
+    {
+     "seed": 789,
+     "n": 5528,
+     "first_only": 0,
+     "second_only": 72,
+     "mcnemar_p": 4.235164736271502e-22,
+     "dom_pos": 0,
+     "dom_neg": 65,
+     "domain_sign_p": 5.421010862427522e-20,
+     "holm_p": 9.215718466126788e-19
+    },
+    {
+     "seed": 2024,
+     "n": 5438,
+     "first_only": 0,
+     "second_only": 53,
+     "mcnemar_p": 2.220446049250313e-16,
+     "dom_pos": 0,
+     "dom_neg": 47,
+     "domain_sign_p": 1.4210854715202004e-14,
+     "holm_p": 2.1316282072803006e-13
+    }
+   ],
+   "pooled": {
+    "n": 27569,
+    "first_only": 0,
+    "second_only": 355,
+    "mcnemar_p": 2.7250942976052165e-107,
+    "dom_pos": 0,
+    "dom_neg": 233,
+    "domain_sign_p": 1.448908652612274e-70
+   },
+   "seeds_sig_unadjusted": 5,
+   "seeds_sig_holm": 5,
+   "direction": "first lower"
+  },
+  "RF: P vs none, c_a1+a3": {
+   "hyp": "H3",
+   "per_seed": [
+    {
+     "seed": 42,
+     "n": 5950,
+     "first_only": 0,
+     "second_only": 110,
+     "mcnemar_p": 1.5407439555097887e-33,
+     "dom_pos": 0,
+     "dom_neg": 86,
+     "domain_sign_p": 2.5849394142282115e-26,
+     "holm_p": 4.911384887033602e-25
+    },
+    {
+     "seed": 123,
+     "n": 5976,
+     "first_only": 0,
+     "second_only": 209,
+     "mcnemar_p": 2.4308653429145085e-63,
+     "dom_pos": 0,
+     "dom_neg": 170,
+     "domain_sign_p": 1.3363823550460978e-51,
+     "holm_p": 2.8064029455968054e-50
+    },
+    {
+     "seed": 456,
+     "n": 5882,
+     "first_only": 0,
+     "second_only": 95,
+     "mcnemar_p": 5.048709793414476e-29,
+     "dom_pos": 0,
+     "dom_neg": 84,
+     "domain_sign_p": 1.0339757656912846e-25,
+     "holm_p": 1.9645539548134407e-24
+    },
+    {
+     "seed": 789,
+     "n": 5926,
+     "first_only": 0,
+     "second_only": 159,
+     "mcnemar_p": 2.7369110631344083e-48,
+     "dom_pos": 0,
+     "dom_neg": 104,
+     "domain_sign_p": 9.860761315262648e-32,
+     "holm_p": 1.873544649899903e-30
+    },
+    {
+     "seed": 2024,
+     "n": 5825,
+     "first_only": 0,
+     "second_only": 129,
+     "mcnemar_p": 2.938735877055719e-39,
+     "dom_pos": 0,
+     "dom_neg": 107,
+     "domain_sign_p": 1.232595164407831e-32,
+     "holm_p": 2.465190328815662e-31
+    }
+   ],
+   "pooled": {
+    "n": 29559,
+    "first_only": 0,
+    "second_only": 702,
+    "mcnemar_p": 9.5054578314758e-212,
+    "dom_pos": 0,
+    "dom_neg": 456,
+    "domain_sign_p": 1.0748601772107342e-137
+   },
+   "seeds_sig_unadjusted": 5,
+   "seeds_sig_holm": 5,
+   "direction": "first lower"
+  },
+  "RF: P vs none, c_a1+a4": {
+   "hyp": "H3",
+   "per_seed": [
+    {
+     "seed": 42,
+     "n": 5756,
+     "first_only": 0,
+     "second_only": 3,
+     "mcnemar_p": 0.25,
+     "dom_pos": 0,
+     "dom_neg": 2,
+     "domain_sign_p": 0.5,
+     "holm_p": 1.0
+    },
+    {
+     "seed": 123,
+     "n": 5751,
+     "first_only": 0,
+     "second_only": 14,
+     "mcnemar_p": 0.0001220703125,
+     "dom_pos": 0,
+     "dom_neg": 10,
+     "domain_sign_p": 0.001953125,
+     "holm_p": 0.013671875
+    },
+    {
+     "seed": 456,
+     "n": 5659,
+     "first_only": 0,
+     "second_only": 6,
+     "mcnemar_p": 0.03125,
+     "dom_pos": 0,
+     "dom_neg": 6,
+     "domain_sign_p": 0.03125,
+     "holm_p": 0.1875
+    },
+    {
+     "seed": 789,
+     "n": 5683,
+     "first_only": 0,
+     "second_only": 6,
+     "mcnemar_p": 0.03125,
+     "dom_pos": 0,
+     "dom_neg": 5,
+     "domain_sign_p": 0.0625,
+     "holm_p": 0.3125
+    },
+    {
+     "seed": 2024,
+     "n": 5620,
+     "first_only": 0,
+     "second_only": 3,
+     "mcnemar_p": 0.25,
+     "dom_pos": 0,
+     "dom_neg": 3,
+     "domain_sign_p": 0.25,
+     "holm_p": 1.0
+    }
+   ],
+   "pooled": {
+    "n": 28469,
+    "first_only": 0,
+    "second_only": 32,
+    "mcnemar_p": 4.656612873077393e-10,
+    "dom_pos": 0,
+    "dom_neg": 22,
+    "domain_sign_p": 4.76837158203125e-07
+   },
+   "seeds_sig_unadjusted": 2,
+   "seeds_sig_holm": 1,
+   "direction": "first lower"
+  },
+  "RF: P vs none, c_a4+a3": {
+   "hyp": "H3",
+   "per_seed": [
+    {
+     "seed": 42,
+     "n": 4230,
+     "first_only": 0,
+     "second_only": 2,
+     "mcnemar_p": 0.5,
+     "dom_pos": 0,
+     "dom_neg": 1,
+     "domain_sign_p": 1.0,
+     "holm_p": 1.0
+    },
+    {
+     "seed": 123,
+     "n": 4341,
+     "first_only": 0,
+     "second_only": 3,
+     "mcnemar_p": 0.25,
+     "dom_pos": 0,
+     "dom_neg": 3,
+     "domain_sign_p": 0.25,
+     "holm_p": 1.0
+    },
+    {
+     "seed": 456,
+     "n": 4232,
+     "first_only": 0,
+     "second_only": 4,
+     "mcnemar_p": 0.125,
+     "dom_pos": 0,
+     "dom_neg": 4,
+     "domain_sign_p": 0.125,
+     "holm_p": 0.5
+    },
+    {
+     "seed": 789,
+     "n": 4304,
+     "first_only": 0,
+     "second_only": 0,
+     "mcnemar_p": 1.0,
+     "dom_pos": 0,
+     "dom_neg": 0,
+     "domain_sign_p": 1.0,
+     "holm_p": 1.0
+    },
+    {
+     "seed": 2024,
+     "n": 4168,
+     "first_only": 0,
+     "second_only": 1,
+     "mcnemar_p": 1.0,
+     "dom_pos": 0,
+     "dom_neg": 1,
+     "domain_sign_p": 1.0,
+     "holm_p": 1.0
+    }
+   ],
+   "pooled": {
+    "n": 21275,
+    "first_only": 0,
+    "second_only": 10,
+    "mcnemar_p": 0.001953125,
+    "dom_pos": 0,
+    "dom_neg": 8,
+    "domain_sign_p": 0.0078125
+   },
+   "seeds_sig_unadjusted": 0,
+   "seeds_sig_holm": 0,
+   "direction": "first lower"
+  },
+  "RF: P vs none, c_a2+a3": {
+   "hyp": "H3",
+   "per_seed": [
+    {
+     "seed": 42,
+     "n": 5912,
+     "first_only": 0,
+     "second_only": 28,
+     "mcnemar_p": 7.450580596923828e-09,
+     "dom_pos": 0,
+     "dom_neg": 27,
+     "domain_sign_p": 1.4901161193847656e-08,
+     "holm_p": 1.7881393432617188e-07
+    },
+    {
+     "seed": 123,
+     "n": 5960,
+     "first_only": 0,
+     "second_only": 20,
+     "mcnemar_p": 1.9073486328125e-06,
+     "dom_pos": 0,
+     "dom_neg": 19,
+     "domain_sign_p": 3.814697265625e-06,
+     "holm_p": 3.814697265625e-05
+    },
+    {
+     "seed": 456,
+     "n": 5850,
+     "first_only": 0,
+     "second_only": 27,
+     "mcnemar_p": 1.4901161193847656e-08,
+     "dom_pos": 0,
+     "dom_neg": 22,
+     "domain_sign_p": 4.76837158203125e-07,
+     "holm_p": 5.245208740234375e-06
+    },
+    {
+     "seed": 789,
+     "n": 5902,
+     "first_only": 0,
+     "second_only": 21,
+     "mcnemar_p": 9.5367431640625e-07,
+     "dom_pos": 0,
+     "dom_neg": 19,
+     "domain_sign_p": 3.814697265625e-06,
+     "holm_p": 3.0517578125e-05
+    },
+    {
+     "seed": 2024,
+     "n": 5785,
+     "first_only": 0,
+     "second_only": 22,
+     "mcnemar_p": 4.76837158203125e-07,
+     "dom_pos": 0,
+     "dom_neg": 21,
+     "domain_sign_p": 9.5367431640625e-07,
+     "holm_p": 7.62939453125e-06
+    }
+   ],
+   "pooled": {
+    "n": 29409,
+    "first_only": 0,
+    "second_only": 118,
+    "mcnemar_p": 6.018531076210112e-36,
+    "dom_pos": 0,
+    "dom_neg": 102,
+    "domain_sign_p": 3.944304526105059e-31
+   },
+   "seeds_sig_unadjusted": 5,
+   "seeds_sig_holm": 5,
+   "direction": "first lower"
+  },
+  "HGB: P vs none, a1A": {
+   "hyp": "H1",
+   "per_seed": [
+    {
+     "seed": 42,
+     "n": 5899,
+     "first_only": 22,
+     "second_only": 237,
+     "mcnemar_p": 1.0458337151012122e-46,
+     "dom_pos": 17,
+     "dom_neg": 198,
+     "domain_sign_p": 2.7320201862163823e-40,
+     "holm_p": 5.4640403724327644e-39
+    },
+    {
+     "seed": 123,
+     "n": 5884,
+     "first_only": 26,
+     "second_only": 254,
+     "mcnemar_p": 3.6262723483977063e-48,
+     "dom_pos": 19,
+     "dom_neg": 203,
+     "domain_sign_p": 4.634029945792362e-40,
+     "holm_p": 8.804656897005488e-39
+    },
+    {
+     "seed": 456,
+     "n": 5907,
+     "first_only": 26,
+     "second_only": 198,
+     "mcnemar_p": 5.970951512689934e-34,
+     "dom_pos": 25,
+     "dom_neg": 173,
+     "domain_sign_p": 2.0087036177686032e-28,
+     "holm_p": 4.0174072355372066e-27
+    },
+    {
+     "seed": 789,
+     "n": 5893,
+     "first_only": 23,
+     "second_only": 349,
+     "mcnemar_p": 5.698726592173612e-76,
+     "dom_pos": 18,
+     "dom_neg": 265,
+     "domain_sign_p": 1.6821389094693667e-57,
+     "holm_p": 3.53249170988567e-56
+    },
+    {
+     "seed": 2024,
+     "n": 5900,
+     "first_only": 16,
+     "second_only": 107,
+     "mcnemar_p": 1.0428494776914374e-17,
+     "dom_pos": 14,
+     "dom_neg": 88,
+     "domain_sign_p": 2.7753876825225043e-14,
+     "holm_p": 3.885542755531506e-13
+    }
+   ],
+   "pooled": {
+    "n": 29483,
+    "first_only": 113,
+    "second_only": 1145,
+    "mcnemar_p": 2.0554876013759436e-215,
+    "dom_pos": 79,
+    "dom_neg": 747,
+    "domain_sign_p": 3.2703751503577273e-137
+   },
+   "seeds_sig_unadjusted": 5,
+   "seeds_sig_holm": 5,
+   "direction": "first lower"
+  },
+  "HGB: P+script guard vs P, a1A": {
+   "hyp": "H2",
+   "per_seed": [
+    {
+     "seed": 42,
+     "n": 5899,
+     "first_only": 0,
+     "second_only": 41,
+     "mcnemar_p": 9.094947017729282e-13,
+     "dom_pos": 0,
+     "dom_neg": 32,
+     "domain_sign_p": 4.656612873077393e-10,
+     "holm_p": 6.05359673500061e-09
+    },
+    {
+     "seed": 123,
+     "n": 5884,
+     "first_only": 0,
+     "second_only": 51,
+     "mcnemar_p": 8.881784197001252e-16,
+     "dom_pos": 0,
+     "dom_neg": 40,
+     "domain_sign_p": 1.8189894035458565e-12,
+     "holm_p": 2.546585164964199e-11
+    },
+    {
+     "seed": 456,
+     "n": 5907,
+     "first_only": 0,
+     "second_only": 49,
+     "mcnemar_p": 3.552713678800501e-15,
+     "dom_pos": 0,
+     "dom_neg": 48,
+     "domain_sign_p": 7.105427357601002e-15,
+     "holm_p": 9.947598300641403e-14
+    },
+    {
+     "seed": 789,
+     "n": 5893,
+     "first_only": 0,
+     "second_only": 50,
+     "mcnemar_p": 1.7763568394002505e-15,
+     "dom_pos": 0,
+     "dom_neg": 43,
+     "domain_sign_p": 2.2737367544323206e-13,
+     "holm_p": 2.9558577807620168e-12
+    },
+    {
+     "seed": 2024,
+     "n": 5901,
+     "first_only": 0,
+     "second_only": 35,
+     "mcnemar_p": 5.820766091346741e-11,
+     "dom_pos": 0,
+     "dom_neg": 28,
+     "domain_sign_p": 7.450580596923828e-09,
+     "holm_p": 8.195638656616211e-08
+    }
+   ],
+   "pooled": {
+    "n": 29484,
+    "first_only": 0,
+    "second_only": 226,
+    "mcnemar_p": 1.8546030753437107e-68,
+    "dom_pos": 0,
+    "dom_neg": 161,
+    "domain_sign_p": 6.842277657836021e-49
+   },
+   "seeds_sig_unadjusted": 5,
+   "seeds_sig_holm": 5,
+   "direction": "first lower"
+  },
+  "HGB: P vs none, c_a1+a3": {
+   "hyp": "H3",
+   "per_seed": [
+    {
+     "seed": 42,
+     "n": 6280,
+     "first_only": 0,
+     "second_only": 191,
+     "mcnemar_p": 6.372367644529809e-58,
+     "dom_pos": 0,
+     "dom_neg": 156,
+     "domain_sign_p": 2.1895288505075267e-47,
+     "holm_p": 4.816963471116559e-46
+    },
+    {
+     "seed": 123,
+     "n": 6306,
+     "first_only": 0,
+     "second_only": 231,
+     "mcnemar_p": 5.795634610449096e-70,
+     "dom_pos": 0,
+     "dom_neg": 188,
+     "domain_sign_p": 5.0978941156238473e-57,
+     "holm_p": 1.1215367054372464e-55
+    },
+    {
+     "seed": 456,
+     "n": 6323,
+     "first_only": 0,
+     "second_only": 160,
+     "mcnemar_p": 1.3684555315672042e-48,
+     "dom_pos": 0,
+     "dom_neg": 144,
+     "domain_sign_p": 8.96831017167883e-44,
+     "holm_p": 1.9730282377693424e-42
+    },
+    {
+     "seed": 789,
+     "n": 6294,
+     "first_only": 0,
+     "second_only": 284,
+     "mcnemar_p": 6.434446986835036e-86,
+     "dom_pos": 0,
+     "dom_neg": 223,
+     "domain_sign_p": 1.4836824602749686e-67,
+     "holm_p": 3.264101412604931e-66
+    },
+    {
+     "seed": 2024,
+     "n": 6289,
+     "first_only": 0,
+     "second_only": 77,
+     "mcnemar_p": 1.3234889800848443e-23,
+     "dom_pos": 0,
+     "dom_neg": 68,
+     "domain_sign_p": 6.776263578034403e-21,
+     "holm_p": 1.1519648082658485e-19
+    }
+   ],
+   "pooled": {
+    "n": 31492,
+    "first_only": 0,
+    "second_only": 943,
+    "mcnemar_p": 2.689949238098904e-284,
+    "dom_pos": 0,
+    "dom_neg": 642,
+    "domain_sign_p": 1.0959046745042015e-193
+   },
+   "seeds_sig_unadjusted": 5,
+   "seeds_sig_holm": 5,
+   "direction": "first lower"
+  },
+  "HGB: P vs none, c_a1+a4": {
+   "hyp": "H3",
+   "per_seed": [
+    {
+     "seed": 42,
+     "n": 6085,
+     "first_only": 0,
+     "second_only": 1,
+     "mcnemar_p": 1.0,
+     "dom_pos": 0,
+     "dom_neg": 1,
+     "domain_sign_p": 1.0,
+     "holm_p": 1.0
+    },
+    {
+     "seed": 123,
+     "n": 6081,
+     "first_only": 0,
+     "second_only": 2,
+     "mcnemar_p": 0.5,
+     "dom_pos": 0,
+     "dom_neg": 2,
+     "domain_sign_p": 0.5,
+     "holm_p": 1.0
+    },
+    {
+     "seed": 456,
+     "n": 6099,
+     "first_only": 0,
+     "second_only": 5,
+     "mcnemar_p": 0.0625,
+     "dom_pos": 0,
+     "dom_neg": 5,
+     "domain_sign_p": 0.0625,
+     "holm_p": 0.3125
+    },
+    {
+     "seed": 789,
+     "n": 6051,
+     "first_only": 0,
+     "second_only": 4,
+     "mcnemar_p": 0.125,
+     "dom_pos": 0,
+     "dom_neg": 2,
+     "domain_sign_p": 0.5,
+     "holm_p": 1.0
+    },
+    {
+     "seed": 2024,
+     "n": 6083,
+     "first_only": 0,
+     "second_only": 0,
+     "mcnemar_p": 1.0,
+     "dom_pos": 0,
+     "dom_neg": 0,
+     "domain_sign_p": 1.0,
+     "holm_p": 1.0
+    }
+   ],
+   "pooled": {
+    "n": 30399,
+    "first_only": 0,
+    "second_only": 12,
+    "mcnemar_p": 0.00048828125,
+    "dom_pos": 0,
+    "dom_neg": 10,
+    "domain_sign_p": 0.001953125
+   },
+   "seeds_sig_unadjusted": 0,
+   "seeds_sig_holm": 0,
+   "direction": "first lower"
+  },
+  "HGB: P vs none, c_a4+a3": {
+   "hyp": "H3",
+   "per_seed": [
+    {
+     "seed": 42,
+     "n": 4466,
+     "first_only": 0,
+     "second_only": 0,
+     "mcnemar_p": 1.0,
+     "dom_pos": 0,
+     "dom_neg": 0,
+     "domain_sign_p": 1.0,
+     "holm_p": 1.0
+    },
+    {
+     "seed": 123,
+     "n": 4566,
+     "first_only": 0,
+     "second_only": 0,
+     "mcnemar_p": 1.0,
+     "dom_pos": 0,
+     "dom_neg": 0,
+     "domain_sign_p": 1.0,
+     "holm_p": 1.0
+    },
+    {
+     "seed": 456,
+     "n": 4536,
+     "first_only": 0,
+     "second_only": 0,
+     "mcnemar_p": 1.0,
+     "dom_pos": 0,
+     "dom_neg": 0,
+     "domain_sign_p": 1.0,
+     "holm_p": 1.0
+    },
+    {
+     "seed": 789,
+     "n": 4570,
+     "first_only": 0,
+     "second_only": 3,
+     "mcnemar_p": 0.25,
+     "dom_pos": 0,
+     "dom_neg": 1,
+     "domain_sign_p": 1.0,
+     "holm_p": 1.0
+    },
+    {
+     "seed": 2024,
+     "n": 4492,
+     "first_only": 0,
+     "second_only": 0,
+     "mcnemar_p": 1.0,
+     "dom_pos": 0,
+     "dom_neg": 0,
+     "domain_sign_p": 1.0,
+     "holm_p": 1.0
+    }
+   ],
+   "pooled": {
+    "n": 22630,
+    "first_only": 0,
+    "second_only": 3,
+    "mcnemar_p": 0.25,
+    "dom_pos": 0,
+    "dom_neg": 1,
+    "domain_sign_p": 1.0
+   },
+   "seeds_sig_unadjusted": 0,
+   "seeds_sig_holm": 0,
+   "direction": "first lower"
+  },
+  "HGB: P vs none, c_a2+a3": {
+   "hyp": "H3",
+   "per_seed": [
+    {
+     "seed": 42,
+     "n": 6242,
+     "first_only": 0,
+     "second_only": 41,
+     "mcnemar_p": 9.094947017729282e-13,
+     "dom_pos": 0,
+     "dom_neg": 40,
+     "domain_sign_p": 1.8189894035458565e-12,
+     "holm_p": 2.546585164964199e-11
+    },
+    {
+     "seed": 123,
+     "n": 6290,
+     "first_only": 0,
+     "second_only": 34,
+     "mcnemar_p": 1.1641532182693481e-10,
+     "dom_pos": 0,
+     "dom_neg": 31,
+     "domain_sign_p": 9.313225746154785e-10,
+     "holm_p": 1.210719347000122e-08
+    },
+    {
+     "seed": 456,
+     "n": 6291,
+     "first_only": 0,
+     "second_only": 36,
+     "mcnemar_p": 2.9103830456733704e-11,
+     "dom_pos": 0,
+     "dom_neg": 36,
+     "domain_sign_p": 2.9103830456733704e-11,
+     "holm_p": 3.7834979593753815e-10
+    },
+    {
+     "seed": 789,
+     "n": 6270,
+     "first_only": 0,
+     "second_only": 41,
+     "mcnemar_p": 9.094947017729282e-13,
+     "dom_pos": 0,
+     "dom_neg": 40,
+     "domain_sign_p": 1.8189894035458565e-12,
+     "holm_p": 2.1827872842550278e-11
+    },
+    {
+     "seed": 2024,
+     "n": 6249,
+     "first_only": 0,
+     "second_only": 45,
+     "mcnemar_p": 5.684341886080802e-14,
+     "dom_pos": 0,
+     "dom_neg": 36,
+     "domain_sign_p": 2.9103830456733704e-11,
+     "holm_p": 3.4924596548080444e-10
+    }
+   ],
+   "pooled": {
+    "n": 31342,
+    "first_only": 0,
+    "second_only": 197,
+    "mcnemar_p": 9.956824444577827e-60,
+    "dom_pos": 0,
+    "dom_neg": 165,
+    "domain_sign_p": 4.276423536147513e-50
+   },
+   "seeds_sig_unadjusted": 5,
+   "seeds_sig_holm": 5,
+   "direction": "first lower"
+  },
+  "CharCNN: P vs none, a1A": {
+   "hyp": "H1",
+   "per_seed": [
+    {
+     "seed": 42,
+     "n": 6447,
+     "first_only": 132,
+     "second_only": 40,
+     "mcnemar_p": 1.1114407493324038e-12,
+     "dom_pos": 126,
+     "dom_neg": 36,
+     "domain_sign_p": 6.618361085374904e-13,
+     "holm_p": 9.927541628062357e-12
+    },
+    {
+     "seed": 123,
+     "n": 6172,
+     "first_only": 95,
+     "second_only": 120,
+     "mcnemar_p": 0.10145232764870649,
+     "dom_pos": 86,
+     "dom_neg": 107,
+     "domain_sign_p": 0.14978339555605769,
+     "holm_p": 0.7489169777802884
+    },
+    {
+     "seed": 456,
+     "n": 6461,
+     "first_only": 131,
+     "second_only": 32,
+     "mcnemar_p": 2.0226109201259765e-15,
+     "dom_pos": 120,
+     "dom_neg": 25,
+     "domain_sign_p": 4.36997097460836e-16,
+     "holm_p": 6.991953559373376e-15
+    },
+    {
+     "seed": 789,
+     "n": 6406,
+     "first_only": 116,
+     "second_only": 61,
+     "mcnemar_p": 4.3229892292211766e-05,
+     "dom_pos": 104,
+     "dom_neg": 42,
+     "domain_sign_p": 2.9936392823602585e-07,
+     "holm_p": 2.9936392823602584e-06
+    },
+    {
+     "seed": 2024,
+     "n": 6193,
+     "first_only": 122,
+     "second_only": 217,
+     "mcnemar_p": 2.7805416817500183e-07,
+     "dom_pos": 108,
+     "dom_neg": 121,
+     "domain_sign_p": 0.4278515825603118,
+     "holm_p": 1.0
+    }
+   ],
+   "pooled": {
+    "n": 31679,
+    "first_only": 596,
+    "second_only": 470,
+    "mcnemar_p": 0.00012677937303952095,
+    "dom_pos": 469,
+    "dom_neg": 293,
+    "domain_sign_p": 1.9240571430376022e-10
+   },
+   "seeds_sig_unadjusted": 3,
+   "seeds_sig_holm": 3,
+   "direction": "first higher"
+  },
+  "CharCNN: P+script guard vs P, a1A": {
+   "hyp": "H2",
+   "per_seed": [
+    {
+     "seed": 42,
+     "n": 6447,
+     "first_only": 0,
+     "second_only": 147,
+     "mcnemar_p": 1.1210387714598537e-44,
+     "dom_pos": 0,
+     "dom_neg": 140,
+     "domain_sign_p": 1.4349296274686127e-42,
+     "holm_p": 3.0133522176840866e-41
+    },
+    {
+     "seed": 123,
+     "n": 6175,
+     "first_only": 0,
+     "second_only": 143,
+     "mcnemar_p": 1.793662034335766e-43,
+     "dom_pos": 0,
+     "dom_neg": 140,
+     "domain_sign_p": 1.4349296274686127e-42,
+     "holm_p": 2.8698592549372254e-41
+    },
+    {
+     "seed": 456,
+     "n": 6461,
+     "first_only": 0,
+     "second_only": 145,
+     "mcnemar_p": 4.484155085839415e-44,
+     "dom_pos": 0,
+     "dom_neg": 133,
+     "domain_sign_p": 1.8367099231598242e-40,
+     "holm_p": 3.857090838635631e-39
+    },
+    {
+     "seed": 789,
+     "n": 6406,
+     "first_only": 0,
+     "second_only": 128,
+     "mcnemar_p": 5.877471754111438e-39,
+     "dom_pos": 0,
+     "dom_neg": 113,
+     "domain_sign_p": 1.925929944387236e-34,
+     "holm_p": 3.851859888774472e-33
+    },
+    {
+     "seed": 2024,
+     "n": 6193,
+     "first_only": 0,
+     "second_only": 207,
+     "mcnemar_p": 9.723461371658034e-63,
+     "dom_pos": 0,
+     "dom_neg": 160,
+     "domain_sign_p": 1.3684555315672042e-48,
+     "holm_p": 3.010602169447849e-47
+    }
+   ],
+   "pooled": {
+    "n": 31682,
+    "first_only": 0,
+    "second_only": 770,
+    "mcnemar_p": 3.220574384798567e-232,
+    "dom_pos": 0,
+    "dom_neg": 607,
+    "domain_sign_p": 3.7654997892232564e-183
+   },
+   "seeds_sig_unadjusted": 5,
+   "seeds_sig_holm": 5,
+   "direction": "first lower"
+  },
+  "CharCNN: P vs none, c_a1+a3": {
+   "hyp": "H3",
+   "per_seed": [
+    {
+     "seed": 42,
+     "n": 6839,
+     "first_only": 0,
+     "second_only": 70,
+     "mcnemar_p": 1.6940658945086007e-21,
+     "dom_pos": 0,
+     "dom_neg": 66,
+     "domain_sign_p": 2.710505431213761e-20,
+     "holm_p": 4.87890977618477e-19
+    },
+    {
+     "seed": 123,
+     "n": 6595,
+     "first_only": 0,
+     "second_only": 122,
+     "mcnemar_p": 3.76158192263132e-37,
+     "dom_pos": 0,
+     "dom_neg": 115,
+     "domain_sign_p": 4.81482486096809e-35,
+     "holm_p": 8.666684749742561e-34
+    },
+    {
+     "seed": 456,
+     "n": 6888,
+     "first_only": 0,
+     "second_only": 50,
+     "mcnemar_p": 1.7763568394002505e-15,
+     "dom_pos": 0,
+     "dom_neg": 49,
+     "domain_sign_p": 3.552713678800501e-15,
+     "holm_p": 5.3290705182007514e-14
+    },
+    {
+     "seed": 789,
+     "n": 6821,
+     "first_only": 0,
+     "second_only": 82,
+     "mcnemar_p": 4.1359030627651384e-25,
+     "dom_pos": 0,
+     "dom_neg": 76,
+     "domain_sign_p": 2.6469779601696886e-23,
+     "holm_p": 4.764560328305439e-22
+    },
+    {
+     "seed": 2024,
+     "n": 6580,
+     "first_only": 0,
+     "second_only": 182,
+     "mcnemar_p": 3.2626522339992623e-55,
+     "dom_pos": 0,
+     "dom_neg": 142,
+     "domain_sign_p": 3.587324068671532e-43,
+     "holm_p": 7.533380544210217e-42
+    }
+   ],
+   "pooled": {
+    "n": 33723,
+    "first_only": 0,
+    "second_only": 506,
+    "mcnemar_p": 9.546676135936265e-153,
+    "dom_pos": 0,
+    "dom_neg": 419,
+    "domain_sign_p": 1.4772765788457177e-126
+   },
+   "seeds_sig_unadjusted": 5,
+   "seeds_sig_holm": 5,
+   "direction": "first lower"
+  },
+  "CharCNN: P vs none, c_a1+a4": {
+   "hyp": "H3",
+   "per_seed": [
+    {
+     "seed": 42,
+     "n": 6641,
+     "first_only": 0,
+     "second_only": 5,
+     "mcnemar_p": 0.0625,
+     "dom_pos": 0,
+     "dom_neg": 5,
+     "domain_sign_p": 0.0625,
+     "holm_p": 0.4375
+    },
+    {
+     "seed": 123,
+     "n": 6371,
+     "first_only": 0,
+     "second_only": 14,
+     "mcnemar_p": 0.0001220703125,
+     "dom_pos": 0,
+     "dom_neg": 14,
+     "domain_sign_p": 0.0001220703125,
+     "holm_p": 0.0009765625
+    },
+    {
+     "seed": 456,
+     "n": 6665,
+     "first_only": 0,
+     "second_only": 11,
+     "mcnemar_p": 0.0009765625,
+     "dom_pos": 0,
+     "dom_neg": 11,
+     "domain_sign_p": 0.0009765625,
+     "holm_p": 0.0087890625
+    },
+    {
+     "seed": 789,
+     "n": 6577,
+     "first_only": 0,
+     "second_only": 62,
+     "mcnemar_p": 4.336808689942018e-19,
+     "dom_pos": 0,
+     "dom_neg": 56,
+     "domain_sign_p": 2.7755575615628914e-17,
+     "holm_p": 4.440892098500626e-16
+    },
+    {
+     "seed": 2024,
+     "n": 6375,
+     "first_only": 0,
+     "second_only": 89,
+     "mcnemar_p": 3.2311742677852644e-27,
+     "dom_pos": 0,
+     "dom_neg": 76,
+     "domain_sign_p": 2.6469779601696886e-23,
+     "holm_p": 4.764560328305439e-22
+    }
+   ],
+   "pooled": {
+    "n": 32629,
+    "first_only": 0,
+    "second_only": 181,
+    "mcnemar_p": 6.525304467998525e-55,
+    "dom_pos": 0,
+    "dom_neg": 150,
+    "domain_sign_p": 1.401298464324817e-45
+   },
+   "seeds_sig_unadjusted": 4,
+   "seeds_sig_holm": 4,
+   "direction": "first lower"
+  },
+  "CharCNN: P vs none, c_a4+a3": {
+   "hyp": "H3",
+   "per_seed": [
+    {
+     "seed": 42,
+     "n": 4842,
+     "first_only": 0,
+     "second_only": 2,
+     "mcnemar_p": 0.5,
+     "dom_pos": 0,
+     "dom_neg": 2,
+     "domain_sign_p": 0.5,
+     "holm_p": 1.0
+    },
+    {
+     "seed": 123,
+     "n": 4788,
+     "first_only": 0,
+     "second_only": 5,
+     "mcnemar_p": 0.0625,
+     "dom_pos": 0,
+     "dom_neg": 5,
+     "domain_sign_p": 0.0625,
+     "holm_p": 0.375
+    },
+    {
+     "seed": 456,
+     "n": 4930,
+     "first_only": 0,
+     "second_only": 4,
+     "mcnemar_p": 0.125,
+     "dom_pos": 0,
+     "dom_neg": 3,
+     "domain_sign_p": 0.25,
+     "holm_p": 0.75
+    },
+    {
+     "seed": 789,
+     "n": 4945,
+     "first_only": 0,
+     "second_only": 26,
+     "mcnemar_p": 2.9802322387695312e-08,
+     "dom_pos": 0,
+     "dom_neg": 25,
+     "domain_sign_p": 5.960464477539063e-08,
+     "holm_p": 6.556510925292969e-07
+    },
+    {
+     "seed": 2024,
+     "n": 4669,
+     "first_only": 0,
+     "second_only": 31,
+     "mcnemar_p": 9.313225746154785e-10,
+     "dom_pos": 0,
+     "dom_neg": 26,
+     "domain_sign_p": 2.9802322387695312e-08,
+     "holm_p": 2.980232238769531e-07
+    }
+   ],
+   "pooled": {
+    "n": 24174,
+    "first_only": 0,
+    "second_only": 68,
+    "mcnemar_p": 6.776263578034403e-21,
+    "dom_pos": 0,
+    "dom_neg": 58,
+    "domain_sign_p": 6.938893903907228e-18
+   },
+   "seeds_sig_unadjusted": 2,
+   "seeds_sig_holm": 2,
+   "direction": "first lower"
+  },
+  "CharCNN: P vs none, c_a2+a3": {
+   "hyp": "H3",
+   "per_seed": [
+    {
+     "seed": 42,
+     "n": 6802,
+     "first_only": 0,
+     "second_only": 64,
+     "mcnemar_p": 1.0842021724855044e-19,
+     "dom_pos": 0,
+     "dom_neg": 61,
+     "domain_sign_p": 8.673617379884035e-19,
+     "holm_p": 1.474514954580286e-17
+    },
+    {
+     "seed": 123,
+     "n": 6581,
+     "first_only": 0,
+     "second_only": 81,
+     "mcnemar_p": 8.271806125530277e-25,
+     "dom_pos": 0,
+     "dom_neg": 80,
+     "domain_sign_p": 1.6543612251060553e-24,
+     "holm_p": 2.6469779601696886e-23
+    },
+    {
+     "seed": 456,
+     "n": 6859,
+     "first_only": 0,
+     "second_only": 69,
+     "mcnemar_p": 3.3881317890172014e-21,
+     "dom_pos": 0,
+     "dom_neg": 65,
+     "domain_sign_p": 5.421010862427522e-20,
+     "holm_p": 9.75781955236954e-19
+    },
+    {
+     "seed": 789,
+     "n": 6800,
+     "first_only": 0,
+     "second_only": 60,
+     "mcnemar_p": 1.734723475976807e-18,
+     "dom_pos": 0,
+     "dom_neg": 53,
+     "domain_sign_p": 2.220446049250313e-16,
+     "holm_p": 3.3306690738754696e-15
+    },
+    {
+     "seed": 2024,
+     "n": 6548,
+     "first_only": 0,
+     "second_only": 110,
+     "mcnemar_p": 1.5407439555097887e-33,
+     "dom_pos": 0,
+     "dom_neg": 98,
+     "domain_sign_p": 6.310887241768095e-30,
+     "holm_p": 1.199068575935938e-28
+    }
+   ],
+   "pooled": {
+    "n": 33590,
+    "first_only": 0,
+    "second_only": 384,
+    "mcnemar_p": 5.075883674631299e-116,
+    "dom_pos": 0,
+    "dom_neg": 335,
+    "domain_sign_p": 2.8574684782056875e-101
+   },
+   "seeds_sig_unadjusted": 5,
+   "seeds_sig_holm": 5,
+   "direction": "first lower"
+  },
+  "RF: AT-no-a1 vs none, a1": {
+   "hyp": "H4",
+   "per_seed": [
+    {
+     "seed": 42,
+     "n": 4580,
+     "first_only": 54,
+     "second_only": 27,
+     "mcnemar_p": 0.003596347718824061,
+     "dom_pos": 41,
+     "dom_neg": 23,
+     "domain_sign_p": 0.0327657590988232,
+     "holm_p": 0.2621260727905856
+    },
+    {
+     "seed": 123,
+     "n": 4532,
+     "first_only": 12,
+     "second_only": 75,
+     "mcnemar_p": 2.7135450099873087e-12,
+     "dom_pos": 12,
+     "dom_neg": 63,
+     "domain_sign_p": 1.693839376410126e-09,
+     "holm_p": 2.0326072516921512e-08
+    },
+    {
+     "seed": 456,
+     "n": 4546,
+     "first_only": 33,
+     "second_only": 53,
+     "mcnemar_p": 0.03985362856053515,
+     "dom_pos": 30,
+     "dom_neg": 51,
+     "domain_sign_p": 0.02565435797169624,
+     "holm_p": 0.17958050580187368
+    },
+    {
+     "seed": 789,
+     "n": 4487,
+     "first_only": 18,
+     "second_only": 110,
+     "mcnemar_p": 2.6541438130652234e-17,
+     "dom_pos": 18,
+     "dom_neg": 59,
+     "domain_sign_p": 3.0550570254445797e-06,
+     "holm_p": 2.7495513229001216e-05
+    },
+    {
+     "seed": 2024,
+     "n": 4547,
+     "first_only": 8,
+     "second_only": 40,
+     "mcnemar_p": 3.3052667092192682e-06,
+     "dom_pos": 8,
+     "dom_neg": 37,
+     "domain_sign_p": 1.5374090196473844e-05,
+     "holm_p": 0.00010761863137531691
+    }
+   ],
+   "pooled": {
+    "n": 22692,
+    "first_only": 125,
+    "second_only": 305,
+    "mcnemar_p": 1.891778177973294e-18,
+    "dom_pos": 87,
+    "dom_neg": 186,
+    "domain_sign_p": 2.0199309020563643e-09
+   },
+   "seeds_sig_unadjusted": 5,
+   "seeds_sig_holm": 3,
+   "direction": "first lower"
+  },
+  "RF: AT-no-a3 vs none, a3": {
+   "hyp": "H4",
+   "per_seed": [
+    {
+     "seed": 42,
+     "n": 5726,
+     "first_only": 10,
+     "second_only": 6,
+     "mcnemar_p": 0.454498291015625,
+     "dom_pos": 9,
+     "dom_neg": 6,
+     "domain_sign_p": 0.6072387695312499,
+     "holm_p": 1.0
+    },
+    {
+     "seed": 123,
+     "n": 5732,
+     "first_only": 6,
+     "second_only": 12,
+     "mcnemar_p": 0.237884521484375,
+     "dom_pos": 6,
+     "dom_neg": 11,
+     "domain_sign_p": 0.332305908203125,
+     "holm_p": 1.0
+    },
+    {
+     "seed": 456,
+     "n": 5683,
+     "first_only": 9,
+     "second_only": 7,
+     "mcnemar_p": 0.803619384765625,
+     "dom_pos": 9,
+     "dom_neg": 7,
+     "domain_sign_p": 0.803619384765625,
+     "holm_p": 1.0
+    },
+    {
+     "seed": 789,
+     "n": 5686,
+     "first_only": 11,
+     "second_only": 6,
+     "mcnemar_p": 0.332305908203125,
+     "dom_pos": 11,
+     "dom_neg": 6,
+     "domain_sign_p": 0.332305908203125,
+     "holm_p": 1.0
+    },
+    {
+     "seed": 2024,
+     "n": 5645,
+     "first_only": 8,
+     "second_only": 11,
+     "mcnemar_p": 0.6476058959960938,
+     "dom_pos": 8,
+     "dom_neg": 11,
+     "domain_sign_p": 0.6476058959960938,
+     "holm_p": 1.0
+    }
+   ],
+   "pooled": {
+    "n": 28472,
+    "first_only": 44,
+    "second_only": 42,
+    "mcnemar_p": 0.91421163708245,
+    "dom_pos": 42,
+    "dom_neg": 40,
+    "domain_sign_p": 0.9121566075526032
+   },
+   "seeds_sig_unadjusted": 0,
+   "seeds_sig_holm": 0,
+   "direction": "first higher"
+  },
+  "HGB: AT-no-a1 vs none, a1": {
+   "hyp": "H4",
+   "per_seed": [
+    {
+     "seed": 42,
+     "n": 4629,
+     "first_only": 116,
+     "second_only": 66,
+     "mcnemar_p": 0.000259247718235992,
+     "dom_pos": 96,
+     "dom_neg": 61,
+     "domain_sign_p": 0.006472872563071097,
+     "holm_p": 0.06472872563071097
+    },
+    {
+     "seed": 123,
+     "n": 4733,
+     "first_only": 169,
+     "second_only": 99,
+     "mcnemar_p": 2.261613669766899e-05,
+     "dom_pos": 145,
+     "dom_neg": 75,
+     "domain_sign_p": 2.7358976524710404e-06,
+     "holm_p": 3.0094874177181445e-05
+    },
+    {
+     "seed": 456,
+     "n": 4768,
+     "first_only": 109,
+     "second_only": 46,
+     "mcnemar_p": 4.4716361506140023e-07,
+     "dom_pos": 93,
+     "dom_neg": 42,
+     "domain_sign_p": 1.3469767191590464e-05,
+     "holm_p": 0.00013469767191590464
+    },
+    {
+     "seed": 789,
+     "n": 4637,
+     "first_only": 124,
+     "second_only": 76,
+     "mcnemar_p": 0.0008450699446919163,
+     "dom_pos": 108,
+     "dom_neg": 65,
+     "domain_sign_p": 0.0013382290107702656,
+     "holm_p": 0.008029374064621593
+    },
+    {
+     "seed": 2024,
+     "n": 4840,
+     "first_only": 140,
+     "second_only": 24,
+     "mcnemar_p": 4.048513040311289e-21,
+     "dom_pos": 111,
+     "dom_neg": 22,
+     "domain_sign_p": 1.7102147522338878e-15,
+     "holm_p": 2.7363436035742205e-14
+    }
+   ],
+   "pooled": {
+    "n": 23607,
+    "first_only": 658,
+    "second_only": 311,
+    "mcnemar_p": 2.6529527823194116e-29,
+    "dom_pos": 480,
+    "dom_neg": 221,
+    "domain_sign_p": 6.262797634118037e-23
+   },
+   "seeds_sig_unadjusted": 5,
+   "seeds_sig_holm": 4,
+   "direction": "first higher"
+  },
+  "HGB: AT-no-a3 vs none, a3": {
+   "hyp": "H4",
+   "per_seed": [
+    {
+     "seed": 42,
+     "n": 5966,
+     "first_only": 29,
+     "second_only": 12,
+     "mcnemar_p": 0.011507789735333063,
+     "dom_pos": 29,
+     "dom_neg": 12,
+     "domain_sign_p": 0.011507789735333063,
+     "holm_p": 0.10357010761799756
+    },
+    {
+     "seed": 123,
+     "n": 5974,
+     "first_only": 37,
+     "second_only": 10,
+     "mcnemar_p": 9.848878492846323e-05,
+     "dom_pos": 37,
+     "dom_neg": 9,
+     "domain_sign_p": 4.0560361327379724e-05,
+     "holm_p": 0.0003650432519464175
+    },
+    {
+     "seed": 456,
+     "n": 6043,
+     "first_only": 32,
+     "second_only": 14,
+     "mcnemar_p": 0.011351591436778108,
+     "dom_pos": 32,
+     "dom_neg": 14,
+     "domain_sign_p": 0.011351591436778108,
+     "holm_p": 0.09081273149422486
+    },
+    {
+     "seed": 789,
+     "n": 5947,
+     "first_only": 33,
+     "second_only": 5,
+     "mcnemar_p": 4.255962267052382e-06,
+     "dom_pos": 29,
+     "dom_neg": 5,
+     "domain_sign_p": 3.8558151572942734e-05,
+     "holm_p": 0.00026990706101059914
+    },
+    {
+     "seed": 2024,
+     "n": 6003,
+     "first_only": 37,
+     "second_only": 3,
+     "mcnemar_p": 1.946500560734421e-08,
+     "dom_pos": 36,
+     "dom_neg": 3,
+     "domain_sign_p": 3.608874976634979e-08,
+     "holm_p": 3.2479874789714813e-07
+    }
+   ],
+   "pooled": {
+    "n": 29933,
+    "first_only": 168,
+    "second_only": 44,
+    "mcnemar_p": 2.8861451935451892e-18,
+    "dom_pos": 144,
+    "dom_neg": 41,
+    "domain_sign_p": 1.2566577633860153e-14
+   },
+   "seeds_sig_unadjusted": 5,
+   "seeds_sig_holm": 3,
+   "direction": "first higher"
+  }
+ },
+ "pooled": {
+  "CharCNN": {
+   "a1_idn": {
+    "P": {
+     "evaded": 0,
+     "detected": 26890,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00013717465369833683,
+     "per_seed": {
+      "42": [
+       0,
+       5467
+      ],
+      "123": [
+       0,
+       5208
+      ],
+      "456": [
+       0,
+       5535
+      ],
+      "789": [
+       0,
+       5363
+      ],
+      "2024": [
+       0,
+       5317
+      ]
+     },
+     "domain_event_bound": 0.001045943244925603,
+     "min_seed_domains": 3525
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 26890,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00013717465369833683,
+     "per_seed": {
+      "42": [
+       0,
+       5467
+      ],
+      "123": [
+       0,
+       5208
+      ],
+      "456": [
+       0,
+       5535
+      ],
+      "789": [
+       0,
+       5363
+      ],
+      "2024": [
+       0,
+       5317
+      ]
+     },
+     "domain_event_bound": 0.001045943244925603,
+     "min_seed_domains": 3525
+    },
+    "P+guard_mixed_script": {
+     "evaded": 0,
+     "detected": 26890,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00013717465369833683,
+     "per_seed": {
+      "42": [
+       0,
+       5467
+      ],
+      "123": [
+       0,
+       5208
+      ],
+      "456": [
+       0,
+       5535
+      ],
+      "789": [
+       0,
+       5363
+      ],
+      "2024": [
+       0,
+       5317
+      ]
+     },
+     "domain_event_bound": 0.001045943244925603,
+     "min_seed_domains": 3525
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 26890,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00013717465369833683,
+     "per_seed": {
+      "42": [
+       0,
+       5467
+      ],
+      "123": [
+       0,
+       5208
+      ],
+      "456": [
+       0,
+       5535
+      ],
+      "789": [
+       0,
+       5363
+      ],
+      "2024": [
+       0,
+       5317
+      ]
+     },
+     "domain_event_bound": 0.001045943244925603,
+     "min_seed_domains": 3525
+    },
+    "browser": {
+     "evaded": 589,
+     "detected": 26777,
+     "asr": 0.021996489524592,
+     "cp_lo": 0.020273068332214577,
+     "cp_hi": 0.023824688110433378,
+     "per_seed": {
+      "42": [
+       94,
+       5446
+      ],
+      "123": [
+       151,
+       5184
+      ],
+      "456": [
+       49,
+       5518
+      ],
+      "789": [
+       78,
+       5343
+      ],
+      "2024": [
+       217,
+       5286
+      ]
+     }
+    },
+    "none": {
+     "evaded": 461,
+     "detected": 26890,
+     "asr": 0.017143919672740794,
+     "cp_lo": 0.01562616633189125,
+     "cp_hi": 0.018767253857059015,
+     "per_seed": {
+      "42": [
+       57,
+       5467
+      ],
+      "123": [
+       119,
+       5207
+      ],
+      "456": [
+       38,
+       5535
+      ],
+      "789": [
+       63,
+       5363
+      ],
+      "2024": [
+       184,
+       5318
+      ]
+     }
+    }
+   },
+   "a3_noise": {
+    "P": {
+     "evaded": 0,
+     "detected": 33477,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00011018538758178344,
+     "per_seed": {
+      "42": [
+       0,
+       6783
+      ],
+      "123": [
+       0,
+       6557
+      ],
+      "456": [
+       0,
+       6839
+      ],
+      "789": [
+       0,
+       6763
+      ],
+      "2024": [
+       0,
+       6535
+      ]
+     },
+     "domain_event_bound": 0.0008844442095238403,
+     "min_seed_domains": 4169
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 33477,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00011018538758178344,
+     "per_seed": {
+      "42": [
+       0,
+       6783
+      ],
+      "123": [
+       0,
+       6557
+      ],
+      "456": [
+       0,
+       6839
+      ],
+      "789": [
+       0,
+       6763
+      ],
+      "2024": [
+       0,
+       6535
+      ]
+     },
+     "domain_event_bound": 0.0008844442095238403,
+     "min_seed_domains": 4169
+    },
+    "P+guard_mixed_script": {
+     "evaded": 0,
+     "detected": 33477,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00011018538758178344,
+     "per_seed": {
+      "42": [
+       0,
+       6783
+      ],
+      "123": [
+       0,
+       6557
+      ],
+      "456": [
+       0,
+       6839
+      ],
+      "789": [
+       0,
+       6763
+      ],
+      "2024": [
+       0,
+       6535
+      ]
+     },
+     "domain_event_bound": 0.0008844442095238403,
+     "min_seed_domains": 4169
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 33477,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00011018538758178344,
+     "per_seed": {
+      "42": [
+       0,
+       6783
+      ],
+      "123": [
+       0,
+       6557
+      ],
+      "456": [
+       0,
+       6839
+      ],
+      "789": [
+       0,
+       6763
+      ],
+      "2024": [
+       0,
+       6535
+      ]
+     },
+     "domain_event_bound": 0.0008844442095238403,
+     "min_seed_domains": 4169
+    },
+    "browser": {
+     "evaded": 73,
+     "detected": 33373,
+     "asr": 0.0021873969975728883,
+     "cp_lo": 0.0017149499991165617,
+     "cp_hi": 0.0027495489426782294,
+     "per_seed": {
+      "42": [
+       13,
+       6768
+      ],
+      "123": [
+       7,
+       6534
+      ],
+      "456": [
+       8,
+       6825
+      ],
+      "789": [
+       14,
+       6746
+      ],
+      "2024": [
+       31,
+       6500
+      ]
+     }
+    },
+    "none": {
+     "evaded": 340,
+     "detected": 33477,
+     "asr": 0.010156226663082116,
+     "cp_lo": 0.009109908446534084,
+     "cp_hi": 0.01128879227126372,
+     "per_seed": {
+      "42": [
+       57,
+       6783
+      ],
+      "123": [
+       62,
+       6556
+      ],
+      "456": [
+       59,
+       6839
+      ],
+      "789": [
+       61,
+       6762
+      ],
+      "2024": [
+       101,
+       6537
+      ]
+     }
+    }
+   },
+   "a1A_adaptive": {
+    "P": {
+     "evaded": 770,
+     "detected": 31682,
+     "asr": 0.024304021210782147,
+     "cp_lo": 0.022636305897937112,
+     "cp_hi": 0.026059714833384,
+     "per_seed": {
+      "42": [
+       147,
+       6447
+      ],
+      "123": [
+       143,
+       6175
+      ],
+      "456": [
+       145,
+       6461
+      ],
+      "789": [
+       128,
+       6406
+      ],
+      "2024": [
+       207,
+       6193
+      ]
+     }
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 31682,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00011642777305525879,
+     "per_seed": {
+      "42": [
+       0,
+       6447
+      ],
+      "123": [
+       0,
+       6175
+      ],
+      "456": [
+       0,
+       6461
+      ],
+      "789": [
+       0,
+       6406
+      ],
+      "2024": [
+       0,
+       6193
+      ]
+     },
+     "domain_event_bound": 0.0009360631308982204,
+     "min_seed_domains": 3939
+    },
+    "P+guard_mixed_script": {
+     "evaded": 111,
+     "detected": 31682,
+     "asr": 0.0035035666940218422,
+     "cp_lo": 0.002883034108701692,
+     "cp_hi": 0.004217687422527171,
+     "per_seed": {
+      "42": [
+       18,
+       6447
+      ],
+      "123": [
+       15,
+       6175
+      ],
+      "456": [
+       22,
+       6461
+      ],
+      "789": [
+       10,
+       6406
+      ],
+      "2024": [
+       46,
+       6193
+      ]
+     }
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 31682,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00011642777305525879,
+     "per_seed": {
+      "42": [
+       0,
+       6447
+      ],
+      "123": [
+       0,
+       6175
+      ],
+      "456": [
+       0,
+       6461
+      ],
+      "789": [
+       0,
+       6406
+      ],
+      "2024": [
+       0,
+       6193
+      ]
+     },
+     "domain_event_bound": 0.0009360631308982204,
+     "min_seed_domains": 3939
+    },
+    "browser": {
+     "evaded": 703,
+     "detected": 31547,
+     "asr": 0.022284210859986688,
+     "cp_lo": 0.020683640429586418,
+     "cp_hi": 0.023973559933968304,
+     "per_seed": {
+      "42": [
+       62,
+       6423
+      ],
+      "123": [
+       178,
+       6144
+      ],
+      "456": [
+       53,
+       6441
+      ],
+      "789": [
+       89,
+       6381
+      ],
+      "2024": [
+       321,
+       6158
+      ]
+     }
+    },
+    "none": {
+     "evaded": 643,
+     "detected": 31682,
+     "asr": 0.020295435894198598,
+     "cp_lo": 0.01877105232622406,
+     "cp_hi": 0.021908637693659062,
+     "per_seed": {
+      "42": [
+       55,
+       6447
+      ],
+      "123": [
+       167,
+       6174
+      ],
+      "456": [
+       46,
+       6461
+      ],
+      "789": [
+       73,
+       6406
+      ],
+      "2024": [
+       302,
+       6194
+      ]
+     }
+    }
+   },
+   "c_a1+a3": {
+    "P": {
+     "evaded": 0,
+     "detected": 33729,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00010936220280606093,
+     "per_seed": {
+      "42": [
+       0,
+       6839
+      ],
+      "123": [
+       0,
+       6600
+      ],
+      "456": [
+       0,
+       6888
+      ],
+      "789": [
+       0,
+       6822
+      ],
+      "2024": [
+       0,
+       6580
+      ]
+     },
+     "domain_event_bound": 0.0008760426253908893,
+     "min_seed_domains": 4209
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 33729,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00010936220280606093,
+     "per_seed": {
+      "42": [
+       0,
+       6839
+      ],
+      "123": [
+       0,
+       6600
+      ],
+      "456": [
+       0,
+       6888
+      ],
+      "789": [
+       0,
+       6822
+      ],
+      "2024": [
+       0,
+       6580
+      ]
+     },
+     "domain_event_bound": 0.0008760426253908893,
+     "min_seed_domains": 4209
+    },
+    "P+guard_mixed_script": {
+     "evaded": 0,
+     "detected": 33729,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00010936220280606093,
+     "per_seed": {
+      "42": [
+       0,
+       6839
+      ],
+      "123": [
+       0,
+       6600
+      ],
+      "456": [
+       0,
+       6888
+      ],
+      "789": [
+       0,
+       6822
+      ],
+      "2024": [
+       0,
+       6580
+      ]
+     },
+     "domain_event_bound": 0.0008760426253908893,
+     "min_seed_domains": 4209
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 33729,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00010936220280606093,
+     "per_seed": {
+      "42": [
+       0,
+       6839
+      ],
+      "123": [
+       0,
+       6600
+      ],
+      "456": [
+       0,
+       6888
+      ],
+      "789": [
+       0,
+       6822
+      ],
+      "2024": [
+       0,
+       6580
+      ]
+     },
+     "domain_event_bound": 0.0008760426253908893,
+     "min_seed_domains": 4209
+    },
+    "browser": {
+     "evaded": 526,
+     "detected": 33595,
+     "asr": 0.01565709182914124,
+     "cp_lo": 0.01435669489382411,
+     "cp_hi": 0.017042174071104834,
+     "per_seed": {
+      "42": [
+       93,
+       6818
+      ],
+      "123": [
+       124,
+       6569
+      ],
+      "456": [
+       34,
+       6870
+      ],
+      "789": [
+       86,
+       6797
+      ],
+      "2024": [
+       189,
+       6541
+      ]
+     }
+    },
+    "none": {
+     "evaded": 507,
+     "detected": 33728,
+     "asr": 0.015032020872865275,
+     "cp_lo": 0.013760497259028448,
+     "cp_hi": 0.016388027019133333,
+     "per_seed": {
+      "42": [
+       70,
+       6839
+      ],
+      "123": [
+       123,
+       6598
+      ],
+      "456": [
+       50,
+       6888
+      ],
+      "789": [
+       82,
+       6821
+      ],
+      "2024": [
+       182,
+       6582
+      ]
+     }
+    }
+   },
+   "c_a1+a4": {
+    "P": {
+     "evaded": 0,
+     "detected": 32635,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00011302806731205348,
+     "per_seed": {
+      "42": [
+       0,
+       6641
+      ],
+      "123": [
+       0,
+       6376
+      ],
+      "456": [
+       0,
+       6665
+      ],
+      "789": [
+       0,
+       6578
+      ],
+      "2024": [
+       0,
+       6375
+      ]
+     },
+     "domain_event_bound": 0.0009104197493445864,
+     "min_seed_domains": 4050
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 32635,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00011302806731205348,
+     "per_seed": {
+      "42": [
+       0,
+       6641
+      ],
+      "123": [
+       0,
+       6376
+      ],
+      "456": [
+       0,
+       6665
+      ],
+      "789": [
+       0,
+       6578
+      ],
+      "2024": [
+       0,
+       6375
+      ]
+     },
+     "domain_event_bound": 0.0009104197493445864,
+     "min_seed_domains": 4050
+    },
+    "P+guard_mixed_script": {
+     "evaded": 0,
+     "detected": 32635,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00011302806731205348,
+     "per_seed": {
+      "42": [
+       0,
+       6641
+      ],
+      "123": [
+       0,
+       6376
+      ],
+      "456": [
+       0,
+       6665
+      ],
+      "789": [
+       0,
+       6578
+      ],
+      "2024": [
+       0,
+       6375
+      ]
+     },
+     "domain_event_bound": 0.0009104197493445864,
+     "min_seed_domains": 4050
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 32635,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00011302806731205348,
+     "per_seed": {
+      "42": [
+       0,
+       6641
+      ],
+      "123": [
+       0,
+       6376
+      ],
+      "456": [
+       0,
+       6665
+      ],
+      "789": [
+       0,
+       6578
+      ],
+      "2024": [
+       0,
+       6375
+      ]
+     },
+     "domain_event_bound": 0.0009104197493445864,
+     "min_seed_domains": 4050
+    },
+    "browser": {
+     "evaded": 603,
+     "detected": 32490,
+     "asr": 0.0185595567867036,
+     "cp_lo": 0.017119793276814163,
+     "cp_hi": 0.02008627945885878,
+     "per_seed": {
+      "42": [
+       99,
+       6616
+      ],
+      "123": [
+       140,
+       6344
+      ],
+      "456": [
+       46,
+       6644
+      ],
+      "789": [
+       90,
+       6552
+      ],
+      "2024": [
+       228,
+       6334
+      ]
+     }
+    },
+    "none": {
+     "evaded": 181,
+     "detected": 32634,
+     "asr": 0.005546362689219832,
+     "cp_lo": 0.004769541290193676,
+     "cp_hi": 0.006413074756966346,
+     "per_seed": {
+      "42": [
+       5,
+       6641
+      ],
+      "123": [
+       14,
+       6374
+      ],
+      "456": [
+       11,
+       6665
+      ],
+      "789": [
+       62,
+       6577
+      ],
+      "2024": [
+       89,
+       6377
+      ]
+     }
+    }
+   },
+   "c_a4+a3": {
+    "P": {
+     "evaded": 0,
+     "detected": 24177,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001525664080495519,
+     "per_seed": {
+      "42": [
+       0,
+       4842
+      ],
+      "123": [
+       0,
+       4790
+      ],
+      "456": [
+       0,
+       4930
+      ],
+      "789": [
+       0,
+       4946
+      ],
+      "2024": [
+       0,
+       4669
+      ]
+     },
+     "domain_event_bound": 0.0011503143094232114,
+     "min_seed_domains": 3205
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 24177,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001525664080495519,
+     "per_seed": {
+      "42": [
+       0,
+       4842
+      ],
+      "123": [
+       0,
+       4790
+      ],
+      "456": [
+       0,
+       4930
+      ],
+      "789": [
+       0,
+       4946
+      ],
+      "2024": [
+       0,
+       4669
+      ]
+     },
+     "domain_event_bound": 0.0011503143094232114,
+     "min_seed_domains": 3205
+    },
+    "P+guard_mixed_script": {
+     "evaded": 0,
+     "detected": 24177,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001525664080495519,
+     "per_seed": {
+      "42": [
+       0,
+       4842
+      ],
+      "123": [
+       0,
+       4790
+      ],
+      "456": [
+       0,
+       4930
+      ],
+      "789": [
+       0,
+       4946
+      ],
+      "2024": [
+       0,
+       4669
+      ]
+     },
+     "domain_event_bound": 0.0011503143094232114,
+     "min_seed_domains": 3205
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 24177,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001525664080495519,
+     "per_seed": {
+      "42": [
+       0,
+       4842
+      ],
+      "123": [
+       0,
+       4790
+      ],
+      "456": [
+       0,
+       4930
+      ],
+      "789": [
+       0,
+       4946
+      ],
+      "2024": [
+       0,
+       4669
+      ]
+     },
+     "domain_event_bound": 0.0011503143094232114,
+     "min_seed_domains": 3205
+    },
+    "browser": {
+     "evaded": 75,
+     "detected": 24074,
+     "asr": 0.003115394201212927,
+     "cp_lo": 0.002451219747861815,
+     "cp_hi": 0.003903630741288889,
+     "per_seed": {
+      "42": [
+       17,
+       4827
+      ],
+      "123": [
+       10,
+       4768
+      ],
+      "456": [
+       6,
+       4915
+      ],
+      "789": [
+       18,
+       4925
+      ],
+      "2024": [
+       24,
+       4639
+      ]
+     }
+    },
+    "none": {
+     "evaded": 68,
+     "detected": 24178,
+     "asr": 0.0028124741500537677,
+     "cp_lo": 0.00218463794912095,
+     "cp_hi": 0.003564138156946933,
+     "per_seed": {
+      "42": [
+       2,
+       4842
+      ],
+      "123": [
+       5,
+       4791
+      ],
+      "456": [
+       4,
+       4930
+      ],
+      "789": [
+       26,
+       4945
+      ],
+      "2024": [
+       31,
+       4670
+      ]
+     }
+    }
+   },
+   "c_a2+a3": {
+    "P": {
+     "evaded": 0,
+     "detected": 33596,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00010979512263132327,
+     "per_seed": {
+      "42": [
+       0,
+       6802
+      ],
+      "123": [
+       0,
+       6586
+      ],
+      "456": [
+       0,
+       6859
+      ],
+      "789": [
+       0,
+       6801
+      ],
+      "2024": [
+       0,
+       6548
+      ]
+     },
+     "domain_event_bound": 0.0008812747985214939,
+     "min_seed_domains": 4184
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 33596,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00010979512263132327,
+     "per_seed": {
+      "42": [
+       0,
+       6802
+      ],
+      "123": [
+       0,
+       6586
+      ],
+      "456": [
+       0,
+       6859
+      ],
+      "789": [
+       0,
+       6801
+      ],
+      "2024": [
+       0,
+       6548
+      ]
+     },
+     "domain_event_bound": 0.0008812747985214939,
+     "min_seed_domains": 4184
+    },
+    "P+guard_mixed_script": {
+     "evaded": 0,
+     "detected": 33596,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00010979512263132327,
+     "per_seed": {
+      "42": [
+       0,
+       6802
+      ],
+      "123": [
+       0,
+       6586
+      ],
+      "456": [
+       0,
+       6859
+      ],
+      "789": [
+       0,
+       6801
+      ],
+      "2024": [
+       0,
+       6548
+      ]
+     },
+     "domain_event_bound": 0.0008812747985214939,
+     "min_seed_domains": 4184
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 33596,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00010979512263132327,
+     "per_seed": {
+      "42": [
+       0,
+       6802
+      ],
+      "123": [
+       0,
+       6586
+      ],
+      "456": [
+       0,
+       6859
+      ],
+      "789": [
+       0,
+       6801
+      ],
+      "2024": [
+       0,
+       6548
+      ]
+     },
+     "domain_event_bound": 0.0008812747985214939,
+     "min_seed_domains": 4184
+    },
+    "browser": {
+     "evaded": 79,
+     "detected": 33498,
+     "asr": 0.0023583497522240136,
+     "cp_lo": 0.001867558753995848,
+     "cp_hi": 0.00293835349832056,
+     "per_seed": {
+      "42": [
+       11,
+       6791
+      ],
+      "123": [
+       10,
+       6564
+      ],
+      "456": [
+       6,
+       6844
+      ],
+      "789": [
+       18,
+       6781
+      ],
+      "2024": [
+       34,
+       6518
+      ]
+     }
+    },
+    "none": {
+     "evaded": 385,
+     "detected": 33595,
+     "asr": 0.011460038696234558,
+     "cp_lo": 0.010349393292668947,
+     "cp_hi": 0.012656308646143198,
+     "per_seed": {
+      "42": [
+       64,
+       6802
+      ],
+      "123": [
+       81,
+       6584
+      ],
+      "456": [
+       69,
+       6859
+      ],
+      "789": [
+       60,
+       6800
+      ],
+      "2024": [
+       111,
+       6550
+      ]
+     }
+    }
+   },
+   "c_a5+a1": {
+    "P": {
+     "evaded": 17,
+     "detected": 32636,
+     "asr": 0.0005208971687706826,
+     "cp_lo": 0.0003034701457335408,
+     "cp_hi": 0.0008338762572394783,
+     "per_seed": {
+      "42": [
+       1,
+       6641
+      ],
+      "123": [
+       0,
+       6376
+      ],
+      "456": [
+       1,
+       6665
+      ],
+      "789": [
+       1,
+       6579
+      ],
+      "2024": [
+       14,
+       6375
+      ]
+     }
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 17,
+     "detected": 32636,
+     "asr": 0.0005208971687706826,
+     "cp_lo": 0.0003034701457335408,
+     "cp_hi": 0.0008338762572394783,
+     "per_seed": {
+      "42": [
+       1,
+       6641
+      ],
+      "123": [
+       0,
+       6376
+      ],
+      "456": [
+       1,
+       6665
+      ],
+      "789": [
+       1,
+       6579
+      ],
+      "2024": [
+       14,
+       6375
+      ]
+     }
+    },
+    "P+guard_mixed_script": {
+     "evaded": 17,
+     "detected": 32636,
+     "asr": 0.0005208971687706826,
+     "cp_lo": 0.0003034701457335408,
+     "cp_hi": 0.0008338762572394783,
+     "per_seed": {
+      "42": [
+       1,
+       6641
+      ],
+      "123": [
+       0,
+       6376
+      ],
+      "456": [
+       1,
+       6665
+      ],
+      "789": [
+       1,
+       6579
+      ],
+      "2024": [
+       14,
+       6375
+      ]
+     }
+    },
+    "P+guard_non_ascii": {
+     "evaded": 17,
+     "detected": 32636,
+     "asr": 0.0005208971687706826,
+     "cp_lo": 0.0003034701457335408,
+     "cp_hi": 0.0008338762572394783,
+     "per_seed": {
+      "42": [
+       1,
+       6641
+      ],
+      "123": [
+       0,
+       6376
+      ],
+      "456": [
+       1,
+       6665
+      ],
+      "789": [
+       1,
+       6579
+      ],
+      "2024": [
+       14,
+       6375
+      ]
+     }
+    },
+    "browser": {
+     "evaded": 101,
+     "detected": 32491,
+     "asr": 0.003108553137792004,
+     "cp_lo": 0.0025326592469307814,
+     "cp_hi": 0.00377591043524039,
+     "per_seed": {
+      "42": [
+       9,
+       6616
+      ],
+      "123": [
+       32,
+       6344
+      ],
+      "456": [
+       8,
+       6644
+      ],
+      "789": [
+       9,
+       6553
+      ],
+      "2024": [
+       43,
+       6334
+      ]
+     }
+    },
+    "none": {
+     "evaded": 85,
+     "detected": 32635,
+     "asr": 0.002604565650375364,
+     "cp_lo": 0.0020809482985836426,
+     "cp_hi": 0.003219593367069508,
+     "per_seed": {
+      "42": [
+       8,
+       6641
+      ],
+      "123": [
+       27,
+       6374
+      ],
+      "456": [
+       7,
+       6665
+      ],
+      "789": [
+       7,
+       6578
+      ],
+      "2024": [
+       36,
+       6377
+      ]
+     }
+    }
+   },
+   "c_a1A+a3": {
+    "P": {
+     "evaded": 765,
+     "detected": 33676,
+     "asr": 0.02271647464069367,
+     "cp_lo": 0.02115153447035822,
+     "cp_hi": 0.02436446271196846,
+     "per_seed": {
+      "42": [
+       154,
+       6830
+      ],
+      "123": [
+       134,
+       6601
+      ],
+      "456": [
+       136,
+       6867
+      ],
+      "789": [
+       117,
+       6807
+      ],
+      "2024": [
+       224,
+       6571
+      ]
+     }
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 33676,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00010953430992376891,
+     "per_seed": {
+      "42": [
+       0,
+       6830
+      ],
+      "123": [
+       0,
+       6601
+      ],
+      "456": [
+       0,
+       6867
+      ],
+      "789": [
+       0,
+       6807
+      ],
+      "2024": [
+       0,
+       6571
+      ]
+     },
+     "domain_event_bound": 0.0008781280216140356,
+     "min_seed_domains": 4199
+    },
+    "P+guard_mixed_script": {
+     "evaded": 112,
+     "detected": 33676,
+     "asr": 0.003325810666349923,
+     "cp_lo": 0.0027392265660298207,
+     "cp_hi": 0.004000461037111914,
+     "per_seed": {
+      "42": [
+       17,
+       6830
+      ],
+      "123": [
+       12,
+       6601
+      ],
+      "456": [
+       17,
+       6867
+      ],
+      "789": [
+       13,
+       6807
+      ],
+      "2024": [
+       53,
+       6571
+      ]
+     }
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 33676,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00010953430992376891,
+     "per_seed": {
+      "42": [
+       0,
+       6830
+      ],
+      "123": [
+       0,
+       6601
+      ],
+      "456": [
+       0,
+       6867
+      ],
+      "789": [
+       0,
+       6807
+      ],
+      "2024": [
+       0,
+       6571
+      ]
+     },
+     "domain_event_bound": 0.0008781280216140356,
+     "min_seed_domains": 4199
+    },
+    "browser": {
+     "evaded": 621,
+     "detected": 33535,
+     "asr": 0.018517966303861638,
+     "cp_lo": 0.01710197206241028,
+     "cp_hi": 0.020018200620420656,
+     "per_seed": {
+      "42": [
+       54,
+       6805
+      ],
+      "123": [
+       175,
+       6569
+      ],
+      "456": [
+       39,
+       6846
+      ],
+      "789": [
+       82,
+       6782
+      ],
+      "2024": [
+       271,
+       6533
+      ]
+     }
+    },
+    "none": {
+     "evaded": 608,
+     "detected": 33677,
+     "asr": 0.018053864655402797,
+     "cp_lo": 0.0166586647366902,
+     "cp_hi": 0.019533041987262655,
+     "per_seed": {
+      "42": [
+       60,
+       6830
+      ],
+      "123": [
+       175,
+       6600
+      ],
+      "456": [
+       44,
+       6867
+      ],
+      "789": [
+       72,
+       6807
+      ],
+      "2024": [
+       257,
+       6573
+      ]
+     }
+    }
+   }
+  },
+  "HGB": {
+   "a1_idn": {
+    "P": {
+     "evaded": 0,
+     "detected": 24863,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00014835723007595647,
+     "per_seed": {
+      "42": [
+       0,
+       4971
+      ],
+      "123": [
+       0,
+       4944
+      ],
+      "456": [
+       0,
+       5027
+      ],
+      "789": [
+       0,
+       4877
+      ],
+      "2024": [
+       0,
+       5044
+      ]
+     },
+     "domain_event_bound": 0.0010979315112712837,
+     "min_seed_domains": 3358
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 24864,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00014835126377025183,
+     "per_seed": {
+      "42": [
+       0,
+       4971
+      ],
+      "123": [
+       0,
+       4944
+      ],
+      "456": [
+       0,
+       5028
+      ],
+      "789": [
+       0,
+       4877
+      ],
+      "2024": [
+       0,
+       5044
+      ]
+     },
+     "domain_event_bound": 0.0010979315112712837,
+     "min_seed_domains": 3358
+    },
+    "P+guard_mixed_script": {
+     "evaded": 0,
+     "detected": 24864,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00014835126377025183,
+     "per_seed": {
+      "42": [
+       0,
+       4971
+      ],
+      "123": [
+       0,
+       4944
+      ],
+      "456": [
+       0,
+       5028
+      ],
+      "789": [
+       0,
+       4877
+      ],
+      "2024": [
+       0,
+       5044
+      ]
+     },
+     "domain_event_bound": 0.0010979315112712837,
+     "min_seed_domains": 3358
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 24864,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00014835126377025183,
+     "per_seed": {
+      "42": [
+       0,
+       4971
+      ],
+      "123": [
+       0,
+       4944
+      ],
+      "456": [
+       0,
+       5028
+      ],
+      "789": [
+       0,
+       4877
+      ],
+      "2024": [
+       0,
+       5044
+      ]
+     },
+     "domain_event_bound": 0.0010979315112712837,
+     "min_seed_domains": 3358
+    },
+    "browser": {
+     "evaded": 1116,
+     "detected": 24688,
+     "asr": 0.04520414776409592,
+     "cp_lo": 0.042646073597466326,
+     "cp_hi": 0.04786995318108965,
+     "per_seed": {
+      "42": [
+       239,
+       4914
+      ],
+      "123": [
+       259,
+       4925
+      ],
+      "456": [
+       188,
+       4990
+      ],
+      "789": [
+       347,
+       4863
+      ],
+      "2024": [
+       83,
+       4996
+      ]
+     }
+    },
+    "none": {
+     "evaded": 1027,
+     "detected": 24867,
+     "asr": 0.041299714481039126,
+     "cp_lo": 0.03886019133511054,
+     "cp_hi": 0.043847155886847865,
+     "per_seed": {
+      "42": [
+       221,
+       4971
+      ],
+      "123": [
+       243,
+       4946
+      ],
+      "456": [
+       170,
+       5027
+      ],
+      "789": [
+       310,
+       4878
+      ],
+      "2024": [
+       83,
+       5045
+      ]
+     }
+    }
+   },
+   "a3_noise": {
+    "P": {
+     "evaded": 0,
+     "detected": 31227,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00011812410980957145,
+     "per_seed": {
+      "42": [
+       0,
+       6224
+      ],
+      "123": [
+       0,
+       6258
+      ],
+      "456": [
+       0,
+       6270
+      ],
+      "789": [
+       0,
+       6234
+      ],
+      "2024": [
+       0,
+       6241
+      ]
+     },
+     "domain_event_bound": 0.0009063931695869281,
+     "min_seed_domains": 4068
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 31229,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00011811654522964067,
+     "per_seed": {
+      "42": [
+       0,
+       6224
+      ],
+      "123": [
+       0,
+       6258
+      ],
+      "456": [
+       0,
+       6271
+      ],
+      "789": [
+       0,
+       6235
+      ],
+      "2024": [
+       0,
+       6241
+      ]
+     },
+     "domain_event_bound": 0.0009063931695869281,
+     "min_seed_domains": 4068
+    },
+    "P+guard_mixed_script": {
+     "evaded": 0,
+     "detected": 31229,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00011811654522964067,
+     "per_seed": {
+      "42": [
+       0,
+       6224
+      ],
+      "123": [
+       0,
+       6258
+      ],
+      "456": [
+       0,
+       6271
+      ],
+      "789": [
+       0,
+       6235
+      ],
+      "2024": [
+       0,
+       6241
+      ]
+     },
+     "domain_event_bound": 0.0009063931695869281,
+     "min_seed_domains": 4068
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 31229,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00011811654522964067,
+     "per_seed": {
+      "42": [
+       0,
+       6224
+      ],
+      "123": [
+       0,
+       6258
+      ],
+      "456": [
+       0,
+       6271
+      ],
+      "789": [
+       0,
+       6235
+      ],
+      "2024": [
+       0,
+       6241
+      ]
+     },
+     "domain_event_bound": 0.0009063931695869281,
+     "min_seed_domains": 4068
+    },
+    "browser": {
+     "evaded": 114,
+     "detected": 31132,
+     "asr": 0.0036618270589746883,
+     "cp_lo": 0.003021476806464568,
+     "cp_hi": 0.0043973504893249325,
+     "per_seed": {
+      "42": [
+       19,
+       6194
+      ],
+      "123": [
+       18,
+       6248
+      ],
+      "456": [
+       14,
+       6250
+      ],
+      "789": [
+       30,
+       6229
+      ],
+      "2024": [
+       33,
+       6211
+      ]
+     }
+    },
+    "none": {
+     "evaded": 188,
+     "detected": 31233,
+     "asr": 0.006019274485320014,
+     "cp_lo": 0.005191637378193607,
+     "cp_hi": 0.00694070252779738,
+     "per_seed": {
+      "42": [
+       37,
+       6224
+      ],
+      "123": [
+       39,
+       6261
+      ],
+      "456": [
+       31,
+       6271
+      ],
+      "789": [
+       40,
+       6236
+      ],
+      "2024": [
+       41,
+       6241
+      ]
+     }
+    }
+   },
+   "a1A_adaptive": {
+    "P": {
+     "evaded": 226,
+     "detected": 29484,
+     "asr": 0.0076651743318409985,
+     "cp_lo": 0.006701461583243336,
+     "cp_hi": 0.008727706249597516,
+     "per_seed": {
+      "42": [
+       41,
+       5899
+      ],
+      "123": [
+       51,
+       5884
+      ],
+      "456": [
+       49,
+       5907
+      ],
+      "789": [
+       50,
+       5893
+      ],
+      "2024": [
+       35,
+       5901
+      ]
+     }
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 29486,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012509830811278493,
+     "per_seed": {
+      "42": [
+       0,
+       5899
+      ],
+      "123": [
+       0,
+       5884
+      ],
+      "456": [
+       0,
+       5908
+      ],
+      "789": [
+       0,
+       5894
+      ],
+      "2024": [
+       0,
+       5901
+      ]
+     },
+     "domain_event_bound": 0.000964199989388214,
+     "min_seed_domains": 3824
+    },
+    "P+guard_mixed_script": {
+     "evaded": 25,
+     "detected": 29486,
+     "asr": 0.000847860001356576,
+     "cp_lo": 0.0005487630825594486,
+     "cp_hi": 0.0012513559333771163,
+     "per_seed": {
+      "42": [
+       4,
+       5899
+      ],
+      "123": [
+       8,
+       5884
+      ],
+      "456": [
+       4,
+       5908
+      ],
+      "789": [
+       3,
+       5894
+      ],
+      "2024": [
+       6,
+       5901
+      ]
+     }
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 29486,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012509830811278493,
+     "per_seed": {
+      "42": [
+       0,
+       5899
+      ],
+      "123": [
+       0,
+       5884
+      ],
+      "456": [
+       0,
+       5908
+      ],
+      "789": [
+       0,
+       5894
+      ],
+      "2024": [
+       0,
+       5901
+      ]
+     },
+     "domain_event_bound": 0.000964199989388214,
+     "min_seed_domains": 3824
+    },
+    "browser": {
+     "evaded": 1318,
+     "detected": 29384,
+     "asr": 0.044854342499319355,
+     "cp_lo": 0.042515802039212694,
+     "cp_hi": 0.047283393868073245,
+     "per_seed": {
+      "42": [
+       277,
+       5875
+      ],
+      "123": [
+       282,
+       5865
+      ],
+      "456": [
+       240,
+       5894
+      ],
+      "789": [
+       394,
+       5873
+      ],
+      "2024": [
+       125,
+       5877
+      ]
+     }
+    },
+    "none": {
+     "evaded": 1260,
+     "detected": 29488,
+     "asr": 0.04272924579489962,
+     "cp_lo": 0.04044907195640602,
+     "cp_hi": 0.04510005081347364,
+     "per_seed": {
+      "42": [
+       256,
+       5899
+      ],
+      "123": [
+       280,
+       5886
+      ],
+      "456": [
+       221,
+       5907
+      ],
+      "789": [
+       377,
+       5895
+      ],
+      "2024": [
+       126,
+       5901
+      ]
+     }
+    }
+   },
+   "c_a1+a3": {
+    "P": {
+     "evaded": 0,
+     "detected": 31494,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00011712273525341091,
+     "per_seed": {
+      "42": [
+       0,
+       6281
+      ],
+      "123": [
+       0,
+       6306
+      ],
+      "456": [
+       0,
+       6323
+      ],
+      "789": [
+       0,
+       6294
+      ],
+      "2024": [
+       0,
+       6290
+      ]
+     },
+     "domain_event_bound": 0.000895610227919076,
+     "min_seed_domains": 4117
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 31496,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.000117115298380376,
+     "per_seed": {
+      "42": [
+       0,
+       6281
+      ],
+      "123": [
+       0,
+       6306
+      ],
+      "456": [
+       0,
+       6324
+      ],
+      "789": [
+       0,
+       6295
+      ],
+      "2024": [
+       0,
+       6290
+      ]
+     },
+     "domain_event_bound": 0.000895610227919076,
+     "min_seed_domains": 4117
+    },
+    "P+guard_mixed_script": {
+     "evaded": 0,
+     "detected": 31496,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.000117115298380376,
+     "per_seed": {
+      "42": [
+       0,
+       6281
+      ],
+      "123": [
+       0,
+       6306
+      ],
+      "456": [
+       0,
+       6324
+      ],
+      "789": [
+       0,
+       6295
+      ],
+      "2024": [
+       0,
+       6290
+      ]
+     },
+     "domain_event_bound": 0.000895610227919076,
+     "min_seed_domains": 4117
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 31496,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.000117115298380376,
+     "per_seed": {
+      "42": [
+       0,
+       6281
+      ],
+      "123": [
+       0,
+       6306
+      ],
+      "456": [
+       0,
+       6324
+      ],
+      "789": [
+       0,
+       6295
+      ],
+      "2024": [
+       0,
+       6290
+      ]
+     },
+     "domain_event_bound": 0.000895610227919076,
+     "min_seed_domains": 4117
+    },
+    "browser": {
+     "evaded": 1095,
+     "detected": 31295,
+     "asr": 0.03498961495446557,
+     "cp_lo": 0.03298104618337394,
+     "cp_hi": 0.03708508429585051,
+     "per_seed": {
+      "42": [
+       224,
+       6222
+      ],
+      "123": [
+       264,
+       6284
+      ],
+      "456": [
+       196,
+       6282
+      ],
+      "789": [
+       327,
+       6272
+      ],
+      "2024": [
+       84,
+       6235
+      ]
+     }
+    },
+    "none": {
+     "evaded": 945,
+     "detected": 31500,
+     "asr": 0.03,
+     "cp_lo": 0.02814375019106342,
+     "cp_hi": 0.031943576898964175,
+     "per_seed": {
+      "42": [
+       191,
+       6281
+      ],
+      "123": [
+       232,
+       6309
+      ],
+      "456": [
+       160,
+       6324
+      ],
+      "789": [
+       285,
+       6296
+      ],
+      "2024": [
+       77,
+       6290
+      ]
+     }
+    }
+   },
+   "c_a1+a4": {
+    "P": {
+     "evaded": 0,
+     "detected": 30401,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012133336592571808,
+     "per_seed": {
+      "42": [
+       0,
+       6086
+      ],
+      "123": [
+       0,
+       6081
+      ],
+      "456": [
+       0,
+       6099
+      ],
+      "789": [
+       0,
+       6051
+      ],
+      "2024": [
+       0,
+       6084
+      ]
+     },
+     "domain_event_bound": 0.000933457589840504,
+     "min_seed_domains": 3950
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 30403,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012132538473930757,
+     "per_seed": {
+      "42": [
+       0,
+       6086
+      ],
+      "123": [
+       0,
+       6081
+      ],
+      "456": [
+       0,
+       6100
+      ],
+      "789": [
+       0,
+       6052
+      ],
+      "2024": [
+       0,
+       6084
+      ]
+     },
+     "domain_event_bound": 0.0009332214415507167,
+     "min_seed_domains": 3951
+    },
+    "P+guard_mixed_script": {
+     "evaded": 0,
+     "detected": 30403,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012132538473930757,
+     "per_seed": {
+      "42": [
+       0,
+       6086
+      ],
+      "123": [
+       0,
+       6081
+      ],
+      "456": [
+       0,
+       6100
+      ],
+      "789": [
+       0,
+       6052
+      ],
+      "2024": [
+       0,
+       6084
+      ]
+     },
+     "domain_event_bound": 0.0009332214415507167,
+     "min_seed_domains": 3951
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 30403,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012132538473930757,
+     "per_seed": {
+      "42": [
+       0,
+       6086
+      ],
+      "123": [
+       0,
+       6081
+      ],
+      "456": [
+       0,
+       6100
+      ],
+      "789": [
+       0,
+       6052
+      ],
+      "2024": [
+       0,
+       6084
+      ]
+     },
+     "domain_event_bound": 0.0009332214415507167,
+     "min_seed_domains": 3951
+    },
+    "browser": {
+     "evaded": 1079,
+     "detected": 30185,
+     "asr": 0.035746231571972834,
+     "cp_lo": 0.033680031637518384,
+     "cp_hi": 0.03790238809595528,
+     "per_seed": {
+      "42": [
+       238,
+       6021
+      ],
+      "123": [
+       236,
+       6057
+      ],
+      "456": [
+       188,
+       6055
+      ],
+      "789": [
+       333,
+       6027
+      ],
+      "2024": [
+       84,
+       6025
+      ]
+     }
+    },
+    "none": {
+     "evaded": 12,
+     "detected": 30407,
+     "asr": 0.00039464596967803465,
+     "cp_lo": 0.00020393542712682675,
+     "cp_hi": 0.0006892655032929225,
+     "per_seed": {
+      "42": [
+       1,
+       6086
+      ],
+      "123": [
+       2,
+       6084
+      ],
+      "456": [
+       5,
+       6100
+      ],
+      "789": [
+       4,
+       6053
+      ],
+      "2024": [
+       0,
+       6084
+      ]
+     }
+    }
+   },
+   "c_a4+a3": {
+    "P": {
+     "evaded": 0,
+     "detected": 22631,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001629878849638523,
+     "per_seed": {
+      "42": [
+       0,
+       4467
+      ],
+      "123": [
+       0,
+       4566
+      ],
+      "456": [
+       0,
+       4536
+      ],
+      "789": [
+       0,
+       4570
+      ],
+      "2024": [
+       0,
+       4492
+      ]
+     },
+     "domain_event_bound": 0.001177109808375036,
+     "min_seed_domains": 3132
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 22633,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001629734834613656,
+     "per_seed": {
+      "42": [
+       0,
+       4467
+      ],
+      "123": [
+       0,
+       4566
+      ],
+      "456": [
+       0,
+       4537
+      ],
+      "789": [
+       0,
+       4571
+      ],
+      "2024": [
+       0,
+       4492
+      ]
+     },
+     "domain_event_bound": 0.001177109808375036,
+     "min_seed_domains": 3132
+    },
+    "P+guard_mixed_script": {
+     "evaded": 0,
+     "detected": 22633,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001629734834613656,
+     "per_seed": {
+      "42": [
+       0,
+       4467
+      ],
+      "123": [
+       0,
+       4566
+      ],
+      "456": [
+       0,
+       4537
+      ],
+      "789": [
+       0,
+       4571
+      ],
+      "2024": [
+       0,
+       4492
+      ]
+     },
+     "domain_event_bound": 0.001177109808375036,
+     "min_seed_domains": 3132
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 22633,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001629734834613656,
+     "per_seed": {
+      "42": [
+       0,
+       4467
+      ],
+      "123": [
+       0,
+       4566
+      ],
+      "456": [
+       0,
+       4537
+      ],
+      "789": [
+       0,
+       4571
+      ],
+      "2024": [
+       0,
+       4492
+      ]
+     },
+     "domain_event_bound": 0.001177109808375036,
+     "min_seed_domains": 3132
+    },
+    "browser": {
+     "evaded": 122,
+     "detected": 22469,
+     "asr": 0.005429703146557479,
+     "cp_lo": 0.004511018943123074,
+     "cp_hi": 0.006479655264139088,
+     "per_seed": {
+      "42": [
+       23,
+       4417
+      ],
+      "123": [
+       14,
+       4544
+      ],
+      "456": [
+       15,
+       4504
+      ],
+      "789": [
+       32,
+       4551
+      ],
+      "2024": [
+       38,
+       4453
+      ]
+     }
+    },
+    "none": {
+     "evaded": 3,
+     "detected": 22636,
+     "asr": 0.00013253224951404843,
+     "cp_lo": 2.7332170024122838e-05,
+     "cp_hi": 0.00038726613601404247,
+     "per_seed": {
+      "42": [
+       0,
+       4467
+      ],
+      "123": [
+       0,
+       4568
+      ],
+      "456": [
+       0,
+       4537
+      ],
+      "789": [
+       3,
+       4572
+      ],
+      "2024": [
+       0,
+       4492
+      ]
+     }
+    }
+   },
+   "c_a2+a3": {
+    "P": {
+     "evaded": 0,
+     "detected": 31344,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00011768320540700124,
+     "per_seed": {
+      "42": [
+       0,
+       6243
+      ],
+      "123": [
+       0,
+       6290
+      ],
+      "456": [
+       0,
+       6291
+      ],
+      "789": [
+       0,
+       6270
+      ],
+      "2024": [
+       0,
+       6250
+      ]
+     },
+     "domain_event_bound": 0.0009024020502886255,
+     "min_seed_domains": 4086
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 31346,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001176756971902649,
+     "per_seed": {
+      "42": [
+       0,
+       6243
+      ],
+      "123": [
+       0,
+       6290
+      ],
+      "456": [
+       0,
+       6292
+      ],
+      "789": [
+       0,
+       6271
+      ],
+      "2024": [
+       0,
+       6250
+      ]
+     },
+     "domain_event_bound": 0.0009024020502886255,
+     "min_seed_domains": 4086
+    },
+    "P+guard_mixed_script": {
+     "evaded": 0,
+     "detected": 31346,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001176756971902649,
+     "per_seed": {
+      "42": [
+       0,
+       6243
+      ],
+      "123": [
+       0,
+       6290
+      ],
+      "456": [
+       0,
+       6292
+      ],
+      "789": [
+       0,
+       6271
+      ],
+      "2024": [
+       0,
+       6250
+      ]
+     },
+     "domain_event_bound": 0.0009024020502886255,
+     "min_seed_domains": 4086
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 31346,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001176756971902649,
+     "per_seed": {
+      "42": [
+       0,
+       6243
+      ],
+      "123": [
+       0,
+       6290
+      ],
+      "456": [
+       0,
+       6292
+      ],
+      "789": [
+       0,
+       6271
+      ],
+      "2024": [
+       0,
+       6250
+      ]
+     },
+     "domain_event_bound": 0.0009024020502886255,
+     "min_seed_domains": 4086
+    },
+    "browser": {
+     "evaded": 124,
+     "detected": 31248,
+     "asr": 0.003968253968253968,
+     "cp_lo": 0.003301638665744901,
+     "cp_hi": 0.004729514413972854,
+     "per_seed": {
+      "42": [
+       29,
+       6213
+      ],
+      "123": [
+       13,
+       6283
+      ],
+      "456": [
+       20,
+       6273
+      ],
+      "789": [
+       29,
+       6260
+      ],
+      "2024": [
+       33,
+       6219
+      ]
+     }
+    },
+    "none": {
+     "evaded": 197,
+     "detected": 31350,
+     "asr": 0.006283891547049442,
+     "cp_lo": 0.005439209878359915,
+     "cp_hi": 0.007221913368319786,
+     "per_seed": {
+      "42": [
+       41,
+       6243
+      ],
+      "123": [
+       34,
+       6293
+      ],
+      "456": [
+       36,
+       6292
+      ],
+      "789": [
+       41,
+       6272
+      ],
+      "2024": [
+       45,
+       6250
+      ]
+     }
+    }
+   },
+   "c_a5+a1": {
+    "P": {
+     "evaded": 27,
+     "detected": 30402,
+     "asr": 0.0008880994671403197,
+     "cp_lo": 0.0005853421643614995,
+     "cp_hi": 0.001291877041141243,
+     "per_seed": {
+      "42": [
+       1,
+       6086
+      ],
+      "123": [
+       4,
+       6081
+      ],
+      "456": [
+       3,
+       6099
+      ],
+      "789": [
+       3,
+       6052
+      ],
+      "2024": [
+       16,
+       6084
+      ]
+     }
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 27,
+     "detected": 30404,
+     "asr": 0.0008880410472306275,
+     "cp_lo": 0.0005853036548756426,
+     "cp_hi": 0.001291792077584993,
+     "per_seed": {
+      "42": [
+       1,
+       6086
+      ],
+      "123": [
+       4,
+       6081
+      ],
+      "456": [
+       3,
+       6100
+      ],
+      "789": [
+       3,
+       6053
+      ],
+      "2024": [
+       16,
+       6084
+      ]
+     }
+    },
+    "P+guard_mixed_script": {
+     "evaded": 27,
+     "detected": 30404,
+     "asr": 0.0008880410472306275,
+     "cp_lo": 0.0005853036548756426,
+     "cp_hi": 0.001291792077584993,
+     "per_seed": {
+      "42": [
+       1,
+       6086
+      ],
+      "123": [
+       4,
+       6081
+      ],
+      "456": [
+       3,
+       6100
+      ],
+      "789": [
+       3,
+       6053
+      ],
+      "2024": [
+       16,
+       6084
+      ]
+     }
+    },
+    "P+guard_non_ascii": {
+     "evaded": 27,
+     "detected": 30404,
+     "asr": 0.0008880410472306275,
+     "cp_lo": 0.0005853036548756426,
+     "cp_hi": 0.001291792077584993,
+     "per_seed": {
+      "42": [
+       1,
+       6086
+      ],
+      "123": [
+       4,
+       6081
+      ],
+      "456": [
+       3,
+       6100
+      ],
+      "789": [
+       3,
+       6053
+      ],
+      "2024": [
+       16,
+       6084
+      ]
+     }
+    },
+    "browser": {
+     "evaded": 221,
+     "detected": 30186,
+     "asr": 0.007321274763135229,
+     "cp_lo": 0.006390659111600943,
+     "cp_hi": 0.008348502154284624,
+     "per_seed": {
+      "42": [
+       19,
+       6021
+      ],
+      "123": [
+       81,
+       6057
+      ],
+      "456": [
+       22,
+       6055
+      ],
+      "789": [
+       58,
+       6028
+      ],
+      "2024": [
+       41,
+       6025
+      ]
+     }
+    },
+    "none": {
+     "evaded": 205,
+     "detected": 30408,
+     "asr": 0.006741646935017101,
+     "cp_lo": 0.005852832016916094,
+     "cp_hi": 0.00772656091639263,
+     "per_seed": {
+      "42": [
+       19,
+       6086
+      ],
+      "123": [
+       78,
+       6084
+      ],
+      "456": [
+       20,
+       6100
+      ],
+      "789": [
+       47,
+       6054
+      ],
+      "2024": [
+       41,
+       6084
+      ]
+     }
+    }
+   },
+   "c_a1A+a3": {
+    "P": {
+     "evaded": 227,
+     "detected": 31443,
+     "asr": 0.007219412905893204,
+     "cp_lo": 0.006313507159222897,
+     "cp_hi": 0.008218060369218334,
+     "per_seed": {
+      "42": [
+       41,
+       6273
+      ],
+      "123": [
+       56,
+       6308
+      ],
+      "456": [
+       45,
+       6302
+      ],
+      "789": [
+       52,
+       6280
+      ],
+      "2024": [
+       33,
+       6280
+      ]
+     }
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 31445,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00011730523413736931,
+     "per_seed": {
+      "42": [
+       0,
+       6273
+      ],
+      "123": [
+       0,
+       6308
+      ],
+      "456": [
+       0,
+       6303
+      ],
+      "789": [
+       0,
+       6281
+      ],
+      "2024": [
+       0,
+       6280
+      ]
+     },
+     "domain_event_bound": 0.000898008495752349,
+     "min_seed_domains": 4106
+    },
+    "P+guard_mixed_script": {
+     "evaded": 24,
+     "detected": 31445,
+     "asr": 0.000763237398632533,
+     "cp_lo": 0.0004890798923940339,
+     "cp_hi": 0.0011354252826779668,
+     "per_seed": {
+      "42": [
+       2,
+       6273
+      ],
+      "123": [
+       9,
+       6308
+      ],
+      "456": [
+       6,
+       6303
+      ],
+      "789": [
+       2,
+       6281
+      ],
+      "2024": [
+       5,
+       6280
+      ]
+     }
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 31445,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00011730523413736931,
+     "per_seed": {
+      "42": [
+       0,
+       6273
+      ],
+      "123": [
+       0,
+       6308
+      ],
+      "456": [
+       0,
+       6303
+      ],
+      "789": [
+       0,
+       6281
+      ],
+      "2024": [
+       0,
+       6280
+      ]
+     },
+     "domain_event_bound": 0.000898008495752349,
+     "min_seed_domains": 4106
+    },
+    "browser": {
+     "evaded": 1281,
+     "detected": 31278,
+     "asr": 0.040955304047573374,
+     "cp_lo": 0.03878568683590262,
+     "cp_hi": 0.04321068993212867,
+     "per_seed": {
+      "42": [
+       271,
+       6224
+      ],
+      "123": [
+       304,
+       6286
+      ],
+      "456": [
+       248,
+       6276
+      ],
+      "789": [
+       352,
+       6258
+      ],
+      "2024": [
+       106,
+       6234
+      ]
+     }
+    },
+    "none": {
+     "evaded": 1151,
+     "detected": 31449,
+     "asr": 0.03659893796305129,
+     "cp_lo": 0.03455062955898956,
+     "cp_hi": 0.0387334011757575,
+     "per_seed": {
+      "42": [
+       238,
+       6273
+      ],
+      "123": [
+       280,
+       6311
+      ],
+      "456": [
+       216,
+       6303
+      ],
+      "789": [
+       314,
+       6282
+      ],
+      "2024": [
+       103,
+       6280
+      ]
+     }
+    }
+   }
+  },
+  "HGB-AT-all": {
+   "a1_idn": {
+    "none": {
+     "evaded": 0,
+     "detected": 24173,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00015259165187816683,
+     "per_seed": {
+      "42": [
+       0,
+       4785
+      ],
+      "123": [
+       0,
+       4829
+      ],
+      "456": [
+       0,
+       4805
+      ],
+      "789": [
+       0,
+       4770
+      ],
+      "2024": [
+       0,
+       4984
+      ]
+     },
+     "domain_event_bound": 0.0011407101122629965,
+     "min_seed_domains": 3232
+    }
+   },
+   "a3_noise": {
+    "none": {
+     "evaded": 0,
+     "detected": 30384,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012140124843001256,
+     "per_seed": {
+      "42": [
+       0,
+       6001
+      ],
+      "123": [
+       0,
+       6112
+      ],
+      "456": [
+       0,
+       6012
+      ],
+      "789": [
+       0,
+       6101
+      ],
+      "2024": [
+       0,
+       6158
+      ]
+     },
+     "domain_event_bound": 0.0009454193359580817,
+     "min_seed_domains": 3900
+    }
+   },
+   "a1A_adaptive": {
+    "none": {
+     "evaded": 0,
+     "detected": 28651,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012874391779071423,
+     "per_seed": {
+      "42": [
+       0,
+       5681
+      ],
+      "123": [
+       0,
+       5746
+      ],
+      "456": [
+       0,
+       5646
+      ],
+      "789": [
+       0,
+       5760
+      ],
+      "2024": [
+       0,
+       5818
+      ]
+     },
+     "domain_event_bound": 0.0010071077827262583,
+     "min_seed_domains": 3661
+    }
+   },
+   "c_a1+a3": {
+    "none": {
+     "evaded": 0,
+     "detected": 30649,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012035164176031034,
+     "per_seed": {
+      "42": [
+       0,
+       6056
+      ],
+      "123": [
+       0,
+       6160
+      ],
+      "456": [
+       0,
+       6065
+      ],
+      "789": [
+       0,
+       6161
+      ],
+      "2024": [
+       0,
+       6207
+      ]
+     },
+     "domain_event_bound": 0.0009341667523321734,
+     "min_seed_domains": 3947
+    }
+   },
+   "c_a1+a4": {
+    "none": {
+     "evaded": 0,
+     "detected": 29556,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012480204559056382,
+     "per_seed": {
+      "42": [
+       0,
+       5861
+      ],
+      "123": [
+       0,
+       5935
+      ],
+      "456": [
+       0,
+       5841
+      ],
+      "789": [
+       0,
+       5918
+      ],
+      "2024": [
+       0,
+       6001
+      ]
+     },
+     "domain_event_bound": 0.0009736158929867332,
+     "min_seed_domains": 3787
+    }
+   },
+   "c_a4+a3": {
+    "none": {
+     "evaded": 0,
+     "detected": 22044,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00016732765467848636,
+     "per_seed": {
+      "42": [
+       0,
+       4297
+      ],
+      "123": [
+       0,
+       4476
+      ],
+      "456": [
+       0,
+       4358
+      ],
+      "789": [
+       0,
+       4483
+      ],
+      "2024": [
+       0,
+       4430
+      ]
+     },
+     "domain_event_bound": 0.0012284615683425988,
+     "min_seed_domains": 3001
+    }
+   },
+   "c_a2+a3": {
+    "none": {
+     "evaded": 0,
+     "detected": 30504,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012092369568418357,
+     "per_seed": {
+      "42": [
+       0,
+       6019
+      ],
+      "123": [
+       0,
+       6145
+      ],
+      "456": [
+       0,
+       6034
+      ],
+      "789": [
+       0,
+       6137
+      ],
+      "2024": [
+       0,
+       6169
+      ]
+     },
+     "domain_event_bound": 0.0009413180947432045,
+     "min_seed_domains": 3917
+    }
+   },
+   "c_a5+a1": {
+    "none": {
+     "evaded": 0,
+     "detected": 29557,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001247978234348053,
+     "per_seed": {
+      "42": [
+       0,
+       5861
+      ],
+      "123": [
+       0,
+       5935
+      ],
+      "456": [
+       0,
+       5841
+      ],
+      "789": [
+       0,
+       5919
+      ],
+      "2024": [
+       0,
+       6001
+      ]
+     },
+     "domain_event_bound": 0.0009736158929867332,
+     "min_seed_domains": 3787
+    }
+   },
+   "c_a1A+a3": {
+    "none": {
+     "evaded": 0,
+     "detected": 30598,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012055222884914373,
+     "per_seed": {
+      "42": [
+       0,
+       6048
+      ],
+      "123": [
+       0,
+       6162
+      ],
+      "456": [
+       0,
+       6044
+      ],
+      "789": [
+       0,
+       6147
+      ],
+      "2024": [
+       0,
+       6197
+      ]
+     },
+     "domain_event_bound": 0.0009367762593685863,
+     "min_seed_domains": 3936
+    }
+   }
+  },
+  "HGB-AT-no-a1": {
+   "a1_idn": {
+    "none": {
+     "evaded": 1226,
+     "detected": 24255,
+     "asr": 0.05054627911770769,
+     "cp_lo": 0.047822703326911804,
+     "cp_hi": 0.05337817355983623,
+     "per_seed": {
+      "42": [
+       226,
+       4739
+      ],
+      "123": [
+       290,
+       4846
+      ],
+      "456": [
+       204,
+       4904
+      ],
+      "789": [
+       311,
+       4781
+      ],
+      "2024": [
+       195,
+       4985
+      ]
+     }
+    }
+   },
+   "a3_noise": {
+    "none": {
+     "evaded": 0,
+     "detected": 30484,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012100302672953363,
+     "per_seed": {
+      "42": [
+       0,
+       5956
+      ],
+      "123": [
+       0,
+       6123
+      ],
+      "456": [
+       0,
+       6132
+      ],
+      "789": [
+       0,
+       6115
+      ],
+      "2024": [
+       0,
+       6158
+      ]
+     },
+     "domain_event_bound": 0.0009532370698891764,
+     "min_seed_domains": 3868
+    }
+   },
+   "a1A_adaptive": {
+    "none": {
+     "evaded": 1652,
+     "detected": 28748,
+     "asr": 0.05746486712119104,
+     "cp_lo": 0.054802042523856835,
+     "cp_hi": 0.06021755662924475,
+     "per_seed": {
+      "42": [
+       324,
+       5636
+      ],
+      "123": [
+       383,
+       5754
+      ],
+      "456": [
+       270,
+       5768
+      ],
+      "789": [
+       425,
+       5773
+      ],
+      "2024": [
+       250,
+       5817
+      ]
+     }
+    }
+   },
+   "c_a1+a3": {
+    "none": {
+     "evaded": 4,
+     "detected": 30746,
+     "asr": 0.00013009822415924023,
+     "cp_lo": 3.5448488586569034e-05,
+     "cp_hi": 0.0003330693153321122,
+     "per_seed": {
+      "42": [
+       1,
+       6010
+      ],
+      "123": [
+       1,
+       6171
+      ],
+      "456": [
+       2,
+       6185
+      ],
+      "789": [
+       0,
+       6175
+      ],
+      "2024": [
+       0,
+       6205
+      ]
+     }
+    }
+   },
+   "c_a1+a4": {
+    "none": {
+     "evaded": 0,
+     "detected": 29653,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001243938222928286,
+     "per_seed": {
+      "42": [
+       0,
+       5815
+      ],
+      "123": [
+       0,
+       5946
+      ],
+      "456": [
+       0,
+       5961
+      ],
+      "789": [
+       0,
+       5932
+      ],
+      "2024": [
+       0,
+       5999
+      ]
+     },
+     "domain_event_bound": 0.0009821703791581518,
+     "min_seed_domains": 3754
+    }
+   },
+   "c_a4+a3": {
+    "none": {
+     "evaded": 0,
+     "detected": 22093,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00016695657014501186,
+     "per_seed": {
+      "42": [
+       0,
+       4265
+      ],
+      "123": [
+       0,
+       4483
+      ],
+      "456": [
+       0,
+       4433
+      ],
+      "789": [
+       0,
+       4480
+      ],
+      "2024": [
+       0,
+       4432
+      ]
+     },
+     "domain_event_bound": 0.0012375281762017469,
+     "min_seed_domains": 2979
+    }
+   },
+   "c_a2+a3": {
+    "none": {
+     "evaded": 0,
+     "detected": 30600,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012054435009341746,
+     "per_seed": {
+      "42": [
+       0,
+       5973
+      ],
+      "123": [
+       0,
+       6155
+      ],
+      "456": [
+       0,
+       6153
+      ],
+      "789": [
+       0,
+       6151
+      ],
+      "2024": [
+       0,
+       6168
+      ]
+     },
+     "domain_event_bound": 0.0009493121081317982,
+     "min_seed_domains": 3884
+    }
+   },
+   "c_a5+a1": {
+    "none": {
+     "evaded": 490,
+     "detected": 29654,
+     "asr": 0.01652390908477777,
+     "cp_lo": 0.015103637059683594,
+     "cp_hi": 0.018039999425355946,
+     "per_seed": {
+      "42": [
+       48,
+       5815
+      ],
+      "123": [
+       163,
+       5946
+      ],
+      "456": [
+       16,
+       5961
+      ],
+      "789": [
+       125,
+       5933
+      ],
+      "2024": [
+       138,
+       5999
+      ]
+     }
+    }
+   },
+   "c_a1A+a3": {
+    "none": {
+     "evaded": 7,
+     "detected": 30695,
+     "asr": 0.00022805017103762827,
+     "cp_lo": 9.169275476588062e-05,
+     "cp_hi": 0.0004698137013727283,
+     "per_seed": {
+      "42": [
+       4,
+       6002
+      ],
+      "123": [
+       2,
+       6173
+      ],
+      "456": [
+       1,
+       6164
+      ],
+      "789": [
+       0,
+       6161
+      ],
+      "2024": [
+       0,
+       6195
+      ]
+     }
+    }
+   }
+  },
+  "HGB-AT-no-a3": {
+   "a1_idn": {
+    "none": {
+     "evaded": 0,
+     "detected": 24500,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00015055517376334141,
+     "per_seed": {
+      "42": [
+       0,
+       4916
+      ],
+      "123": [
+       0,
+       4845
+      ],
+      "456": [
+       0,
+       4966
+      ],
+      "789": [
+       0,
+       4799
+      ],
+      "2024": [
+       0,
+       4974
+      ]
+     },
+     "domain_event_bound": 0.001106162264668178,
+     "min_seed_domains": 3333
+    }
+   },
+   "a3_noise": {
+    "none": {
+     "evaded": 310,
+     "detected": 30735,
+     "asr": 0.010086220920774361,
+     "cp_lo": 0.008999342495193872,
+     "cp_hi": 0.011267133364378111,
+     "per_seed": {
+      "42": [
+       59,
+       6138
+      ],
+      "123": [
+       61,
+       6128
+      ],
+      "456": [
+       46,
+       6190
+      ],
+      "789": [
+       75,
+       6129
+      ],
+      "2024": [
+       69,
+       6150
+      ]
+     }
+    }
+   },
+   "a1A_adaptive": {
+    "none": {
+     "evaded": 0,
+     "detected": 28999,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012719903576623656,
+     "per_seed": {
+      "42": [
+       0,
+       5819
+      ],
+      "123": [
+       0,
+       5759
+      ],
+      "456": [
+       0,
+       5823
+      ],
+      "789": [
+       0,
+       5789
+      ],
+      "2024": [
+       0,
+       5809
+      ]
+     },
+     "domain_event_bound": 0.0009798224648852516,
+     "min_seed_domains": 3763
+    }
+   },
+   "c_a1+a3": {
+    "none": {
+     "evaded": 98,
+     "detected": 31002,
+     "asr": 0.0031610863815237727,
+     "cp_lo": 0.0025670452342975614,
+     "cp_hi": 0.0038510195805267003,
+     "per_seed": {
+      "42": [
+       19,
+       6195
+      ],
+      "123": [
+       19,
+       6176
+      ],
+      "456": [
+       15,
+       6243
+      ],
+      "789": [
+       26,
+       6189
+      ],
+      "2024": [
+       19,
+       6199
+      ]
+     }
+    }
+   },
+   "c_a1+a4": {
+    "none": {
+     "evaded": 0,
+     "detected": 29909,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001233291643394214,
+     "per_seed": {
+      "42": [
+       0,
+       6000
+      ],
+      "123": [
+       0,
+       5951
+      ],
+      "456": [
+       0,
+       6019
+      ],
+      "789": [
+       0,
+       5946
+      ],
+      "2024": [
+       0,
+       5993
+      ]
+     },
+     "domain_event_bound": 0.0009454193359580817,
+     "min_seed_domains": 3900
+    }
+   },
+   "c_a4+a3": {
+    "none": {
+     "evaded": 0,
+     "detected": 22281,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001655479602555444,
+     "per_seed": {
+      "42": [
+       0,
+       4397
+      ],
+      "123": [
+       0,
+       4478
+      ],
+      "456": [
+       0,
+       4477
+      ],
+      "789": [
+       0,
+       4507
+      ],
+      "2024": [
+       0,
+       4422
+      ]
+     },
+     "domain_event_bound": 0.001191943275002654,
+     "min_seed_domains": 3093
+    }
+   },
+   "c_a2+a3": {
+    "none": {
+     "evaded": 295,
+     "detected": 30852,
+     "asr": 0.009561778814987683,
+     "cp_lo": 0.008506048075386076,
+     "cp_hi": 0.010711330654688545,
+     "per_seed": {
+      "42": [
+       67,
+       6157
+      ],
+      "123": [
+       45,
+       6160
+      ],
+      "456": [
+       48,
+       6211
+      ],
+      "789": [
+       70,
+       6165
+      ],
+      "2024": [
+       65,
+       6159
+      ]
+     }
+    }
+   },
+   "c_a5+a1": {
+    "none": {
+     "evaded": 0,
+     "detected": 29910,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012332504125151637,
+     "per_seed": {
+      "42": [
+       0,
+       6000
+      ],
+      "123": [
+       0,
+       5951
+      ],
+      "456": [
+       0,
+       6019
+      ],
+      "789": [
+       0,
+       5947
+      ],
+      "2024": [
+       0,
+       5993
+      ]
+     },
+     "domain_event_bound": 0.0009454193359580817,
+     "min_seed_domains": 3900
+    }
+   },
+   "c_a1A+a3": {
+    "none": {
+     "evaded": 71,
+     "detected": 30951,
+     "asr": 0.002293948499240735,
+     "cp_lo": 0.0017920141910898837,
+     "cp_hi": 0.002892636182159895,
+     "per_seed": {
+      "42": [
+       16,
+       6187
+      ],
+      "123": [
+       13,
+       6178
+      ],
+      "456": [
+       20,
+       6222
+      ],
+      "789": [
+       16,
+       6175
+      ],
+      "2024": [
+       6,
+       6189
+      ]
+     }
+    }
+   }
+  },
+  "RF": {
+   "a1_idn": {
+    "P": {
+     "evaded": 0,
+     "detected": 23105,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00015964444889482327,
+     "per_seed": {
+      "42": [
+       0,
+       4668
+      ],
+      "123": [
+       0,
+       4649
+      ],
+      "456": [
+       0,
+       4621
+      ],
+      "789": [
+       0,
+       4546
+      ],
+      "2024": [
+       0,
+       4621
+      ]
+     },
+     "domain_event_bound": 0.001173365636040279,
+     "min_seed_domains": 3142
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 23105,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00015964444889482327,
+     "per_seed": {
+      "42": [
+       0,
+       4668
+      ],
+      "123": [
+       0,
+       4649
+      ],
+      "456": [
+       0,
+       4621
+      ],
+      "789": [
+       0,
+       4546
+      ],
+      "2024": [
+       0,
+       4621
+      ]
+     },
+     "domain_event_bound": 0.001173365636040279,
+     "min_seed_domains": 3142
+    },
+    "P+guard_mixed_script": {
+     "evaded": 0,
+     "detected": 23105,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00015964444889482327,
+     "per_seed": {
+      "42": [
+       0,
+       4668
+      ],
+      "123": [
+       0,
+       4649
+      ],
+      "456": [
+       0,
+       4621
+      ],
+      "789": [
+       0,
+       4546
+      ],
+      "2024": [
+       0,
+       4621
+      ]
+     },
+     "domain_event_bound": 0.001173365636040279,
+     "min_seed_domains": 3142
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 23105,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00015964444889482327,
+     "per_seed": {
+      "42": [
+       0,
+       4668
+      ],
+      "123": [
+       0,
+       4649
+      ],
+      "456": [
+       0,
+       4621
+      ],
+      "789": [
+       0,
+       4546
+      ],
+      "2024": [
+       0,
+       4621
+      ]
+     },
+     "domain_event_bound": 0.001173365636040279,
+     "min_seed_domains": 3142
+    },
+    "browser": {
+     "evaded": 826,
+     "detected": 22880,
+     "asr": 0.036101398601398604,
+     "cp_lo": 0.03372151433712873,
+     "cp_hi": 0.038600042324699366,
+     "per_seed": {
+      "42": [
+       111,
+       4590
+      ],
+      "123": [
+       260,
+       4633
+      ],
+      "456": [
+       143,
+       4607
+      ],
+      "789": [
+       192,
+       4494
+      ],
+      "2024": [
+       120,
+       4556
+      ]
+     }
+    },
+    "none": {
+     "evaded": 727,
+     "detected": 23105,
+     "asr": 0.031465050854793335,
+     "cp_lo": 0.029251553288448966,
+     "cp_hi": 0.033797415092591876,
+     "per_seed": {
+      "42": [
+       110,
+       4668
+      ],
+      "123": [
+       211,
+       4649
+      ],
+      "456": [
+       101,
+       4621
+      ],
+      "789": [
+       186,
+       4546
+      ],
+      "2024": [
+       119,
+       4621
+      ]
+     }
+    }
+   },
+   "a3_noise": {
+    "P": {
+     "evaded": 0,
+     "detected": 29295,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001259138832111803,
+     "per_seed": {
+      "42": [
+       0,
+       5895
+      ],
+      "123": [
+       0,
+       5928
+      ],
+      "456": [
+       0,
+       5829
+      ],
+      "789": [
+       0,
+       5867
+      ],
+      "2024": [
+       0,
+       5776
+      ]
+     },
+     "domain_event_bound": 0.0009649566509695886,
+     "min_seed_domains": 3821
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 29295,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001259138832111803,
+     "per_seed": {
+      "42": [
+       0,
+       5895
+      ],
+      "123": [
+       0,
+       5928
+      ],
+      "456": [
+       0,
+       5829
+      ],
+      "789": [
+       0,
+       5867
+      ],
+      "2024": [
+       0,
+       5776
+      ]
+     },
+     "domain_event_bound": 0.0009649566509695886,
+     "min_seed_domains": 3821
+    },
+    "P+guard_mixed_script": {
+     "evaded": 0,
+     "detected": 29295,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001259138832111803,
+     "per_seed": {
+      "42": [
+       0,
+       5895
+      ],
+      "123": [
+       0,
+       5928
+      ],
+      "456": [
+       0,
+       5829
+      ],
+      "789": [
+       0,
+       5867
+      ],
+      "2024": [
+       0,
+       5776
+      ]
+     },
+     "domain_event_bound": 0.0009649566509695886,
+     "min_seed_domains": 3821
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 29295,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001259138832111803,
+     "per_seed": {
+      "42": [
+       0,
+       5895
+      ],
+      "123": [
+       0,
+       5928
+      ],
+      "456": [
+       0,
+       5829
+      ],
+      "789": [
+       0,
+       5867
+      ],
+      "2024": [
+       0,
+       5776
+      ]
+     },
+     "domain_event_bound": 0.0009649566509695886,
+     "min_seed_domains": 3821
+    },
+    "browser": {
+     "evaded": 51,
+     "detected": 29168,
+     "asr": 0.0017484914975315414,
+     "cp_lo": 0.0013021353309479262,
+     "cp_hi": 0.0022983105317336766,
+     "per_seed": {
+      "42": [
+       11,
+       5852
+      ],
+      "123": [
+       6,
+       5918
+      ],
+      "456": [
+       10,
+       5823
+      ],
+      "789": [
+       12,
+       5838
+      ],
+      "2024": [
+       12,
+       5737
+      ]
+     }
+    },
+    "none": {
+     "evaded": 121,
+     "detected": 29293,
+     "asr": 0.004130679684566279,
+     "cp_lo": 0.003428676477199623,
+     "cp_hi": 0.004933647182865157,
+     "per_seed": {
+      "42": [
+       22,
+       5894
+      ],
+      "123": [
+       28,
+       5928
+      ],
+      "456": [
+       23,
+       5829
+      ],
+      "789": [
+       24,
+       5866
+      ],
+      "2024": [
+       24,
+       5776
+      ]
+     }
+    }
+   },
+   "a1A_adaptive": {
+    "P": {
+     "evaded": 355,
+     "detected": 27569,
+     "asr": 0.012876781892705575,
+     "cp_lo": 0.01157933309232662,
+     "cp_hi": 0.014278341019555007,
+     "per_seed": {
+      "42": [
+       73,
+       5575
+      ],
+      "123": [
+       93,
+       5562
+      ],
+      "456": [
+       64,
+       5466
+      ],
+      "789": [
+       72,
+       5528
+      ],
+      "2024": [
+       53,
+       5438
+      ]
+     }
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 27569,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001337963897578414,
+     "per_seed": {
+      "42": [
+       0,
+       5575
+      ],
+      "123": [
+       0,
+       5562
+      ],
+      "456": [
+       0,
+       5466
+      ],
+      "789": [
+       0,
+       5528
+      ],
+      "2024": [
+       0,
+       5438
+      ]
+     },
+     "domain_event_bound": 0.0010255876206001424,
+     "min_seed_domains": 3595
+    },
+    "P+guard_mixed_script": {
+     "evaded": 36,
+     "detected": 27569,
+     "asr": 0.0013058145017954949,
+     "cp_lo": 0.0009147388192235944,
+     "cp_hi": 0.0018073438818982618,
+     "per_seed": {
+      "42": [
+       7,
+       5575
+      ],
+      "123": [
+       10,
+       5562
+      ],
+      "456": [
+       5,
+       5466
+      ],
+      "789": [
+       8,
+       5528
+      ],
+      "2024": [
+       6,
+       5438
+      ]
+     }
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 27569,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001337963897578414,
+     "per_seed": {
+      "42": [
+       0,
+       5575
+      ],
+      "123": [
+       0,
+       5562
+      ],
+      "456": [
+       0,
+       5466
+      ],
+      "789": [
+       0,
+       5528
+      ],
+      "2024": [
+       0,
+       5438
+      ]
+     },
+     "domain_event_bound": 0.0010255876206001424,
+     "min_seed_domains": 3595
+    },
+    "browser": {
+     "evaded": 952,
+     "detected": 27404,
+     "asr": 0.034739454094292806,
+     "cp_lo": 0.03260257963616382,
+     "cp_hi": 0.036975693932831254,
+     "per_seed": {
+      "42": [
+       142,
+       5529
+      ],
+      "123": [
+       271,
+       5540
+      ],
+      "456": [
+       139,
+       5448
+      ],
+      "789": [
+       238,
+       5489
+      ],
+      "2024": [
+       162,
+       5398
+      ]
+     }
+    },
+    "none": {
+     "evaded": 911,
+     "detected": 27568,
+     "asr": 0.033045560069645964,
+     "cp_lo": 0.030966647589390137,
+     "cp_hi": 0.03522362961639188,
+     "per_seed": {
+      "42": [
+       141,
+       5575
+      ],
+      "123": [
+       253,
+       5562
+      ],
+      "456": [
+       128,
+       5466
+      ],
+      "789": [
+       230,
+       5527
+      ],
+      "2024": [
+       159,
+       5438
+      ]
+     }
+    }
+   },
+   "c_a1+a3": {
+    "P": {
+     "evaded": 0,
+     "detected": 29562,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012477671694045787,
+     "per_seed": {
+      "42": [
+       0,
+       5952
+      ],
+      "123": [
+       0,
+       5976
+      ],
+      "456": [
+       0,
+       5882
+      ],
+      "789": [
+       0,
+       5927
+      ],
+      "2024": [
+       0,
+       5825
+      ]
+     },
+     "domain_event_bound": 0.0009539766162609902,
+     "min_seed_domains": 3865
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 29562,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012477671694045787,
+     "per_seed": {
+      "42": [
+       0,
+       5952
+      ],
+      "123": [
+       0,
+       5976
+      ],
+      "456": [
+       0,
+       5882
+      ],
+      "789": [
+       0,
+       5927
+      ],
+      "2024": [
+       0,
+       5825
+      ]
+     },
+     "domain_event_bound": 0.0009539766162609902,
+     "min_seed_domains": 3865
+    },
+    "P+guard_mixed_script": {
+     "evaded": 0,
+     "detected": 29562,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012477671694045787,
+     "per_seed": {
+      "42": [
+       0,
+       5952
+      ],
+      "123": [
+       0,
+       5976
+      ],
+      "456": [
+       0,
+       5882
+      ],
+      "789": [
+       0,
+       5927
+      ],
+      "2024": [
+       0,
+       5825
+      ]
+     },
+     "domain_event_bound": 0.0009539766162609902,
+     "min_seed_domains": 3865
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 29562,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012477671694045787,
+     "per_seed": {
+      "42": [
+       0,
+       5952
+      ],
+      "123": [
+       0,
+       5976
+      ],
+      "456": [
+       0,
+       5882
+      ],
+      "789": [
+       0,
+       5927
+      ],
+      "2024": [
+       0,
+       5825
+      ]
+     },
+     "domain_event_bound": 0.0009539766162609902,
+     "min_seed_domains": 3865
+    },
+    "browser": {
+     "evaded": 825,
+     "detected": 29310,
+     "asr": 0.028147389969293755,
+     "cp_lo": 0.026283741723852578,
+     "cp_hi": 0.0301053313020691,
+     "per_seed": {
+      "42": [
+       127,
+       5872
+      ],
+      "123": [
+       254,
+       5955
+      ],
+      "456": [
+       139,
+       5868
+      ],
+      "789": [
+       172,
+       5862
+      ],
+      "2024": [
+       133,
+       5753
+      ]
+     }
+    },
+    "none": {
+     "evaded": 703,
+     "detected": 29560,
+     "asr": 0.02378213802435724,
+     "cp_lo": 0.02207516898494906,
+     "cp_hi": 0.02558355687606021,
+     "per_seed": {
+      "42": [
+       111,
+       5951
+      ],
+      "123": [
+       209,
+       5976
+      ],
+      "456": [
+       95,
+       5882
+      ],
+      "789": [
+       159,
+       5926
+      ],
+      "2024": [
+       129,
+       5825
+      ]
+     }
+    }
+   },
+   "c_a1+a4": {
+    "P": {
+     "evaded": 0,
+     "detected": 28472,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012955326270615232,
+     "per_seed": {
+      "42": [
+       0,
+       5758
+      ],
+      "123": [
+       0,
+       5751
+      ],
+      "456": [
+       0,
+       5659
+      ],
+      "789": [
+       0,
+       5684
+      ],
+      "2024": [
+       0,
+       5620
+      ]
+     },
+     "domain_event_bound": 0.0009948850901533724,
+     "min_seed_domains": 3706
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 28472,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012955326270615232,
+     "per_seed": {
+      "42": [
+       0,
+       5758
+      ],
+      "123": [
+       0,
+       5751
+      ],
+      "456": [
+       0,
+       5659
+      ],
+      "789": [
+       0,
+       5684
+      ],
+      "2024": [
+       0,
+       5620
+      ]
+     },
+     "domain_event_bound": 0.0009948850901533724,
+     "min_seed_domains": 3706
+    },
+    "P+guard_mixed_script": {
+     "evaded": 0,
+     "detected": 28472,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012955326270615232,
+     "per_seed": {
+      "42": [
+       0,
+       5758
+      ],
+      "123": [
+       0,
+       5751
+      ],
+      "456": [
+       0,
+       5659
+      ],
+      "789": [
+       0,
+       5684
+      ],
+      "2024": [
+       0,
+       5620
+      ]
+     },
+     "domain_event_bound": 0.0009948850901533724,
+     "min_seed_domains": 3706
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 28472,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012955326270615232,
+     "per_seed": {
+      "42": [
+       0,
+       5758
+      ],
+      "123": [
+       0,
+       5751
+      ],
+      "456": [
+       0,
+       5659
+      ],
+      "789": [
+       0,
+       5684
+      ],
+      "2024": [
+       0,
+       5620
+      ]
+     },
+     "domain_event_bound": 0.0009948850901533724,
+     "min_seed_domains": 3706
+    },
+    "browser": {
+     "evaded": 779,
+     "detected": 28202,
+     "asr": 0.0276221544571307,
+     "cp_lo": 0.025740479930283878,
+     "cp_hi": 0.029601968615853066,
+     "per_seed": {
+      "42": [
+       111,
+       5671
+      ],
+      "123": [
+       229,
+       5729
+      ],
+      "456": [
+       133,
+       5641
+      ],
+      "789": [
+       181,
+       5616
+      ],
+      "2024": [
+       125,
+       5545
+      ]
+     }
+    },
+    "none": {
+     "evaded": 32,
+     "detected": 28470,
+     "asr": 0.0011239901650860556,
+     "cp_lo": 0.0007689315212294196,
+     "cp_hi": 0.0015863715734298863,
+     "per_seed": {
+      "42": [
+       3,
+       5757
+      ],
+      "123": [
+       14,
+       5751
+      ],
+      "456": [
+       6,
+       5659
+      ],
+      "789": [
+       6,
+       5683
+      ],
+      "2024": [
+       3,
+       5620
+      ]
+     }
+    }
+   },
+   "c_a4+a3": {
+    "P": {
+     "evaded": 0,
+     "detected": 21277,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00017335901182620112,
+     "per_seed": {
+      "42": [
+       0,
+       4231
+      ],
+      "123": [
+       0,
+       4341
+      ],
+      "456": [
+       0,
+       4232
+      ],
+      "789": [
+       0,
+       4305
+      ],
+      "2024": [
+       0,
+       4168
+      ]
+     },
+     "domain_event_bound": 0.001247572894195399,
+     "min_seed_domains": 2955
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 21277,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00017335901182620112,
+     "per_seed": {
+      "42": [
+       0,
+       4231
+      ],
+      "123": [
+       0,
+       4341
+      ],
+      "456": [
+       0,
+       4232
+      ],
+      "789": [
+       0,
+       4305
+      ],
+      "2024": [
+       0,
+       4168
+      ]
+     },
+     "domain_event_bound": 0.001247572894195399,
+     "min_seed_domains": 2955
+    },
+    "P+guard_mixed_script": {
+     "evaded": 0,
+     "detected": 21277,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00017335901182620112,
+     "per_seed": {
+      "42": [
+       0,
+       4231
+      ],
+      "123": [
+       0,
+       4341
+      ],
+      "456": [
+       0,
+       4232
+      ],
+      "789": [
+       0,
+       4305
+      ],
+      "2024": [
+       0,
+       4168
+      ]
+     },
+     "domain_event_bound": 0.001247572894195399,
+     "min_seed_domains": 2955
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 21277,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00017335901182620112,
+     "per_seed": {
+      "42": [
+       0,
+       4231
+      ],
+      "123": [
+       0,
+       4341
+      ],
+      "456": [
+       0,
+       4232
+      ],
+      "789": [
+       0,
+       4305
+      ],
+      "2024": [
+       0,
+       4168
+      ]
+     },
+     "domain_event_bound": 0.001247572894195399,
+     "min_seed_domains": 2955
+    },
+    "browser": {
+     "evaded": 47,
+     "detected": 21076,
+     "asr": 0.002230024672613399,
+     "cp_lo": 0.0016389843034646198,
+     "cp_hi": 0.002964369298477083,
+     "per_seed": {
+      "42": [
+       11,
+       4165
+      ],
+      "123": [
+       5,
+       4324
+      ],
+      "456": [
+       11,
+       4217
+      ],
+      "789": [
+       9,
+       4253
+      ],
+      "2024": [
+       11,
+       4117
+      ]
+     }
+    },
+    "none": {
+     "evaded": 10,
+     "detected": 21276,
+     "asr": 0.0004700131603684903,
+     "cp_lo": 0.00022541185482281235,
+     "cp_hi": 0.0008642005046278125,
+     "per_seed": {
+      "42": [
+       2,
+       4231
+      ],
+      "123": [
+       3,
+       4341
+      ],
+      "456": [
+       4,
+       4232
+      ],
+      "789": [
+       0,
+       4304
+      ],
+      "2024": [
+       1,
+       4168
+      ]
+     }
+    }
+   },
+   "c_a2+a3": {
+    "P": {
+     "evaded": 0,
+     "detected": 29412,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001254130332006624,
+     "per_seed": {
+      "42": [
+       0,
+       5914
+      ],
+      "123": [
+       0,
+       5960
+      ],
+      "456": [
+       0,
+       5850
+      ],
+      "789": [
+       0,
+       5903
+      ],
+      "2024": [
+       0,
+       5785
+      ]
+     },
+     "domain_event_bound": 0.0009624390520509012,
+     "min_seed_domains": 3831
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 29412,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001254130332006624,
+     "per_seed": {
+      "42": [
+       0,
+       5914
+      ],
+      "123": [
+       0,
+       5960
+      ],
+      "456": [
+       0,
+       5850
+      ],
+      "789": [
+       0,
+       5903
+      ],
+      "2024": [
+       0,
+       5785
+      ]
+     },
+     "domain_event_bound": 0.0009624390520509012,
+     "min_seed_domains": 3831
+    },
+    "P+guard_mixed_script": {
+     "evaded": 0,
+     "detected": 29412,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001254130332006624,
+     "per_seed": {
+      "42": [
+       0,
+       5914
+      ],
+      "123": [
+       0,
+       5960
+      ],
+      "456": [
+       0,
+       5850
+      ],
+      "789": [
+       0,
+       5903
+      ],
+      "2024": [
+       0,
+       5785
+      ]
+     },
+     "domain_event_bound": 0.0009624390520509012,
+     "min_seed_domains": 3831
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 29412,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001254130332006624,
+     "per_seed": {
+      "42": [
+       0,
+       5914
+      ],
+      "123": [
+       0,
+       5960
+      ],
+      "456": [
+       0,
+       5850
+      ],
+      "789": [
+       0,
+       5903
+      ],
+      "2024": [
+       0,
+       5785
+      ]
+     },
+     "domain_event_bound": 0.0009624390520509012,
+     "min_seed_domains": 3831
+    },
+    "browser": {
+     "evaded": 43,
+     "detected": 29279,
+     "asr": 0.0014686293930803649,
+     "cp_lo": 0.0010630519629738831,
+     "cp_hi": 0.0019777300044959154,
+     "per_seed": {
+      "42": [
+       13,
+       5875
+      ],
+      "123": [
+       6,
+       5951
+      ],
+      "456": [
+       6,
+       5840
+      ],
+      "789": [
+       6,
+       5864
+      ],
+      "2024": [
+       12,
+       5749
+      ]
+     }
+    },
+    "none": {
+     "evaded": 118,
+     "detected": 29410,
+     "asr": 0.004012240734444067,
+     "cp_lo": 0.003322130365503066,
+     "cp_hi": 0.004802974509567553,
+     "per_seed": {
+      "42": [
+       28,
+       5913
+      ],
+      "123": [
+       20,
+       5960
+      ],
+      "456": [
+       27,
+       5850
+      ],
+      "789": [
+       21,
+       5902
+      ],
+      "2024": [
+       22,
+       5785
+      ]
+     }
+    }
+   },
+   "c_a5+a1": {
+    "P": {
+     "evaded": 8,
+     "detected": 28473,
+     "asr": 0.00028096793453447126,
+     "cp_lo": 0.00012130956625682568,
+     "cp_hi": 0.0005535433692831949,
+     "per_seed": {
+      "42": [
+       1,
+       5758
+      ],
+      "123": [
+       2,
+       5751
+      ],
+      "456": [
+       1,
+       5659
+      ],
+      "789": [
+       0,
+       5685
+      ],
+      "2024": [
+       4,
+       5620
+      ]
+     }
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 8,
+     "detected": 28473,
+     "asr": 0.00028096793453447126,
+     "cp_lo": 0.00012130956625682568,
+     "cp_hi": 0.0005535433692831949,
+     "per_seed": {
+      "42": [
+       1,
+       5758
+      ],
+      "123": [
+       2,
+       5751
+      ],
+      "456": [
+       1,
+       5659
+      ],
+      "789": [
+       0,
+       5685
+      ],
+      "2024": [
+       4,
+       5620
+      ]
+     }
+    },
+    "P+guard_mixed_script": {
+     "evaded": 8,
+     "detected": 28473,
+     "asr": 0.00028096793453447126,
+     "cp_lo": 0.00012130956625682568,
+     "cp_hi": 0.0005535433692831949,
+     "per_seed": {
+      "42": [
+       1,
+       5758
+      ],
+      "123": [
+       2,
+       5751
+      ],
+      "456": [
+       1,
+       5659
+      ],
+      "789": [
+       0,
+       5685
+      ],
+      "2024": [
+       4,
+       5620
+      ]
+     }
+    },
+    "P+guard_non_ascii": {
+     "evaded": 8,
+     "detected": 28473,
+     "asr": 0.00028096793453447126,
+     "cp_lo": 0.00012130956625682568,
+     "cp_hi": 0.0005535433692831949,
+     "per_seed": {
+      "42": [
+       1,
+       5758
+      ],
+      "123": [
+       2,
+       5751
+      ],
+      "456": [
+       1,
+       5659
+      ],
+      "789": [
+       0,
+       5685
+      ],
+      "2024": [
+       4,
+       5620
+      ]
+     }
+    },
+    "browser": {
+     "evaded": 156,
+     "detected": 28203,
+     "asr": 0.005531326454632486,
+     "cp_lo": 0.004699269718378735,
+     "cp_hi": 0.006467591864683018,
+     "per_seed": {
+      "42": [
+       14,
+       5671
+      ],
+      "123": [
+       52,
+       5729
+      ],
+      "456": [
+       8,
+       5641
+      ],
+      "789": [
+       33,
+       5617
+      ],
+      "2024": [
+       49,
+       5545
+      ]
+     }
+    },
+    "none": {
+     "evaded": 146,
+     "detected": 28471,
+     "asr": 0.005128025007902778,
+     "cp_lo": 0.004331623861349729,
+     "cp_hi": 0.0060278273167338565,
+     "per_seed": {
+      "42": [
+       14,
+       5757
+      ],
+      "123": [
+       44,
+       5751
+      ],
+      "456": [
+       7,
+       5659
+      ],
+      "789": [
+       32,
+       5684
+      ],
+      "2024": [
+       49,
+       5620
+      ]
+     }
+    }
+   },
+   "c_a1A+a3": {
+    "P": {
+     "evaded": 331,
+     "detected": 29511,
+     "asr": 0.011216156687336925,
+     "cp_lo": 0.01004600698428968,
+     "cp_hi": 0.012483956791298921,
+     "per_seed": {
+      "42": [
+       69,
+       5944
+      ],
+      "123": [
+       93,
+       5978
+      ],
+      "456": [
+       62,
+       5861
+      ],
+      "789": [
+       59,
+       5913
+      ],
+      "2024": [
+       48,
+       5815
+      ]
+     }
+    },
+    "P+guard_latin_ext_or_mixed": {
+     "evaded": 0,
+     "detected": 29511,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012499233873727934,
+     "per_seed": {
+      "42": [
+       0,
+       5944
+      ],
+      "123": [
+       0,
+       5978
+      ],
+      "456": [
+       0,
+       5861
+      ],
+      "789": [
+       0,
+       5913
+      ],
+      "2024": [
+       0,
+       5815
+      ]
+     },
+     "domain_event_bound": 0.000956698131960927,
+     "min_seed_domains": 3854
+    },
+    "P+guard_mixed_script": {
+     "evaded": 38,
+     "detected": 29511,
+     "asr": 0.0012876554505099793,
+     "cp_lo": 0.0009113777727955338,
+     "cp_hi": 0.0017669836884170158,
+     "per_seed": {
+      "42": [
+       9,
+       5944
+      ],
+      "123": [
+       13,
+       5978
+      ],
+      "456": [
+       5,
+       5861
+      ],
+      "789": [
+       7,
+       5913
+      ],
+      "2024": [
+       4,
+       5815
+      ]
+     }
+    },
+    "P+guard_non_ascii": {
+     "evaded": 0,
+     "detected": 29511,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012499233873727934,
+     "per_seed": {
+      "42": [
+       0,
+       5944
+      ],
+      "123": [
+       0,
+       5978
+      ],
+      "456": [
+       0,
+       5861
+      ],
+      "789": [
+       0,
+       5913
+      ],
+      "2024": [
+       0,
+       5815
+      ]
+     },
+     "domain_event_bound": 0.000956698131960927,
+     "min_seed_domains": 3854
+    },
+    "browser": {
+     "evaded": 903,
+     "detected": 29285,
+     "asr": 0.030834898412156395,
+     "cp_lo": 0.028884568933842655,
+     "cp_hi": 0.03287901693110208,
+     "per_seed": {
+      "42": [
+       124,
+       5873
+      ],
+      "123": [
+       269,
+       5956
+      ],
+      "456": [
+       134,
+       5843
+      ],
+      "789": [
+       224,
+       5860
+      ],
+      "2024": [
+       152,
+       5753
+      ]
+     }
+    },
+    "none": {
+     "evaded": 814,
+     "detected": 29509,
+     "asr": 0.027584804635873802,
+     "cp_lo": 0.02574581911980382,
+     "cp_hi": 0.029517566116361214,
+     "per_seed": {
+      "42": [
+       111,
+       5943
+      ],
+      "123": [
+       241,
+       5978
+      ],
+      "456": [
+       116,
+       5861
+      ],
+      "789": [
+       200,
+       5912
+      ],
+      "2024": [
+       146,
+       5815
+      ]
+     }
+    }
+   }
+  },
+  "RF-AT-all": {
+   "a1_idn": {
+    "none": {
+     "evaded": 0,
+     "detected": 23730,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00015544006518560948,
+     "per_seed": {
+      "42": [
+       0,
+       4769
+      ],
+      "123": [
+       0,
+       4740
+      ],
+      "456": [
+       0,
+       4787
+      ],
+      "789": [
+       0,
+       4667
+      ],
+      "2024": [
+       0,
+       4767
+      ]
+     },
+     "domain_event_bound": 0.0011463820327510456,
+     "min_seed_domains": 3216
+    }
+   },
+   "a3_noise": {
+    "none": {
+     "evaded": 0,
+     "detected": 30025,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012285271790309906,
+     "per_seed": {
+      "42": [
+       0,
+       6010
+      ],
+      "123": [
+       0,
+       6043
+      ],
+      "456": [
+       0,
+       6022
+      ],
+      "789": [
+       0,
+       6006
+      ],
+      "2024": [
+       0,
+       5944
+      ]
+     },
+     "domain_event_bound": 0.0009410779530819323,
+     "min_seed_domains": 3918
+    }
+   },
+   "a1A_adaptive": {
+    "none": {
+     "evaded": 0,
+     "detected": 28299,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001303452077815941,
+     "per_seed": {
+      "42": [
+       0,
+       5687
+      ],
+      "123": [
+       0,
+       5679
+      ],
+      "456": [
+       0,
+       5658
+      ],
+      "789": [
+       0,
+       5669
+      ],
+      "2024": [
+       0,
+       5606
+      ]
+     },
+     "domain_event_bound": 0.001002455186750953,
+     "min_seed_domains": 3678
+    }
+   },
+   "c_a1+a3": {
+    "none": {
+     "evaded": 0,
+     "detected": 30292,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.000121769934380395,
+     "per_seed": {
+      "42": [
+       0,
+       6067
+      ],
+      "123": [
+       0,
+       6091
+      ],
+      "456": [
+       0,
+       6075
+      ],
+      "789": [
+       0,
+       6066
+      ],
+      "2024": [
+       0,
+       5993
+      ]
+     },
+     "domain_event_bound": 0.000930631674336519,
+     "min_seed_domains": 3962
+    }
+   },
+   "c_a1+a4": {
+    "none": {
+     "evaded": 0,
+     "detected": 29201,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012631918294199422,
+     "per_seed": {
+      "42": [
+       0,
+       5872
+      ],
+      "123": [
+       0,
+       5867
+      ],
+      "456": [
+       0,
+       5852
+      ],
+      "789": [
+       0,
+       5823
+      ],
+      "2024": [
+       0,
+       5787
+      ]
+     },
+     "domain_event_bound": 0.0009697765571960951,
+     "min_seed_domains": 3802
+    }
+   },
+   "c_a4+a3": {
+    "none": {
+     "evaded": 0,
+     "detected": 21811,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00016911501182316946,
+     "per_seed": {
+      "42": [
+       0,
+       4302
+      ],
+      "123": [
+       0,
+       4443
+      ],
+      "456": [
+       0,
+       4358
+      ],
+      "789": [
+       0,
+       4416
+      ],
+      "2024": [
+       0,
+       4292
+      ]
+     },
+     "domain_event_bound": 0.001217916294897617,
+     "min_seed_domains": 3027
+    }
+   },
+   "c_a2+a3": {
+    "none": {
+     "evaded": 0,
+     "detected": 30142,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012237587866026613,
+     "per_seed": {
+      "42": [
+       0,
+       6029
+      ],
+      "123": [
+       0,
+       6075
+      ],
+      "456": [
+       0,
+       6043
+      ],
+      "789": [
+       0,
+       6042
+      ],
+      "2024": [
+       0,
+       5953
+      ]
+     },
+     "domain_event_bound": 0.0009382057810136674,
+     "min_seed_domains": 3930
+    }
+   },
+   "c_a5+a1": {
+    "none": {
+     "evaded": 0,
+     "detected": 29202,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001263148575120712,
+     "per_seed": {
+      "42": [
+       0,
+       5872
+      ],
+      "123": [
+       0,
+       5867
+      ],
+      "456": [
+       0,
+       5852
+      ],
+      "789": [
+       0,
+       5824
+      ],
+      "2024": [
+       0,
+       5787
+      ]
+     },
+     "domain_event_bound": 0.0009697765571960951,
+     "min_seed_domains": 3802
+    }
+   },
+   "c_a1A+a3": {
+    "none": {
+     "evaded": 0,
+     "detected": 30241,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012197528102529772,
+     "per_seed": {
+      "42": [
+       0,
+       6059
+      ],
+      "123": [
+       0,
+       6093
+      ],
+      "456": [
+       0,
+       6054
+      ],
+      "789": [
+       0,
+       6052
+      ],
+      "2024": [
+       0,
+       5983
+      ]
+     },
+     "domain_event_bound": 0.0009332214415507167,
+     "min_seed_domains": 3951
+    }
+   }
+  },
+  "RF-AT-no-a1": {
+   "a1_idn": {
+    "none": {
+     "evaded": 510,
+     "detected": 23553,
+     "asr": 0.02165329257419437,
+     "cp_lo": 0.019832469104617893,
+     "cp_hi": 0.02359344222171454,
+     "per_seed": {
+      "42": [
+       134,
+       4734
+      ],
+      "123": [
+       116,
+       4706
+      ],
+      "456": [
+       83,
+       4730
+      ],
+      "789": [
+       98,
+       4666
+      ],
+      "2024": [
+       79,
+       4717
+      ]
+     }
+    }
+   },
+   "a3_noise": {
+    "none": {
+     "evaded": 0,
+     "detected": 29818,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012370552290658253,
+     "per_seed": {
+      "42": [
+       0,
+       5976
+      ],
+      "123": [
+       0,
+       5995
+      ],
+      "456": [
+       0,
+       5953
+      ],
+      "789": [
+       0,
+       6013
+      ],
+      "2024": [
+       0,
+       5881
+      ]
+     },
+     "domain_event_bound": 0.0009446929926608457,
+     "min_seed_domains": 3903
+    }
+   },
+   "a1A_adaptive": {
+    "none": {
+     "evaded": 604,
+     "detected": 28097,
+     "asr": 0.02149695697049507,
+     "cp_lo": 0.01983293005985944,
+     "cp_hi": 0.023260925917131196,
+     "per_seed": {
+      "42": [
+       149,
+       5659
+      ],
+      "123": [
+       146,
+       5633
+      ],
+      "456": [
+       91,
+       5588
+      ],
+      "789": [
+       113,
+       5673
+      ],
+      "2024": [
+       105,
+       5544
+      ]
+     }
+    }
+   },
+   "c_a1+a3": {
+    "none": {
+     "evaded": 0,
+     "detected": 30085,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012260772168654787,
+     "per_seed": {
+      "42": [
+       0,
+       6033
+      ],
+      "123": [
+       0,
+       6043
+      ],
+      "456": [
+       0,
+       6006
+      ],
+      "789": [
+       0,
+       6073
+      ],
+      "2024": [
+       0,
+       5930
+      ]
+     },
+     "domain_event_bound": 0.0009341667523321734,
+     "min_seed_domains": 3947
+    }
+   },
+   "c_a1+a4": {
+    "none": {
+     "evaded": 0,
+     "detected": 28993,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012722535748746963,
+     "per_seed": {
+      "42": [
+       0,
+       5838
+      ],
+      "123": [
+       0,
+       5819
+      ],
+      "456": [
+       0,
+       5782
+      ],
+      "789": [
+       0,
+       5830
+      ],
+      "2024": [
+       0,
+       5724
+      ]
+     },
+     "domain_event_bound": 0.0009743874110094931,
+     "min_seed_domains": 3784
+    }
+   },
+   "c_a4+a3": {
+    "none": {
+     "evaded": 0,
+     "detected": 21659,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00017030173756439398,
+     "per_seed": {
+      "42": [
+       0,
+       4272
+      ],
+      "123": [
+       0,
+       4405
+      ],
+      "456": [
+       0,
+       4315
+      ],
+      "789": [
+       0,
+       4419
+      ],
+      "2024": [
+       0,
+       4248
+      ]
+     },
+     "domain_event_bound": 0.0012284615683425988,
+     "min_seed_domains": 3001
+    }
+   },
+   "c_a2+a3": {
+    "none": {
+     "evaded": 0,
+     "detected": 29935,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00012322205357592186,
+     "per_seed": {
+      "42": [
+       0,
+       5995
+      ],
+      "123": [
+       0,
+       6027
+      ],
+      "456": [
+       0,
+       5974
+      ],
+      "789": [
+       0,
+       6049
+      ],
+      "2024": [
+       0,
+       5890
+      ]
+     },
+     "domain_event_bound": 0.0009420392556345219,
+     "min_seed_domains": 3914
+    }
+   },
+   "c_a5+a1": {
+    "none": {
+     "evaded": 59,
+     "detected": 28994,
+     "asr": 0.002034903773194454,
+     "cp_lo": 0.0015494128567519472,
+     "cp_hi": 0.002624103076770016,
+     "per_seed": {
+      "42": [
+       11,
+       5838
+      ],
+      "123": [
+       22,
+       5819
+      ],
+      "456": [
+       5,
+       5782
+      ],
+      "789": [
+       6,
+       5831
+      ],
+      "2024": [
+       15,
+       5724
+      ]
+     }
+    }
+   },
+   "c_a1A+a3": {
+    "none": {
+     "evaded": 0,
+     "detected": 30034,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001228159060711372,
+     "per_seed": {
+      "42": [
+       0,
+       6025
+      ],
+      "123": [
+       0,
+       6045
+      ],
+      "456": [
+       0,
+       5985
+      ],
+      "789": [
+       0,
+       6059
+      ],
+      "2024": [
+       0,
+       5920
+      ]
+     },
+     "domain_event_bound": 0.0009367762593685863,
+     "min_seed_domains": 3936
+    }
+   }
+  },
+  "RF-AT-no-a3": {
+   "a1_idn": {
+    "none": {
+     "evaded": 0,
+     "detected": 22980,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.0001605127671918477,
+     "per_seed": {
+      "42": [
+       0,
+       4623
+      ],
+      "123": [
+       0,
+       4590
+      ],
+      "456": [
+       0,
+       4637
+      ],
+      "789": [
+       0,
+       4508
+      ],
+      "2024": [
+       0,
+       4622
+      ]
+     },
+     "domain_event_bound": 0.0011820131043403887,
+     "min_seed_domains": 3119
+    }
+   },
+   "a3_noise": {
+    "none": {
+     "evaded": 102,
+     "detected": 29127,
+     "asr": 0.003501905448552889,
+     "cp_lo": 0.0028562603698364837,
+     "cp_hi": 0.004249480940111624,
+     "per_seed": {
+      "42": [
+       24,
+       5842
+      ],
+      "123": [
+       18,
+       5871
+      ],
+      "456": [
+       21,
+       5841
+      ],
+      "789": [
+       21,
+       5800
+      ],
+      "2024": [
+       18,
+       5773
+      ]
+     }
+    }
+   },
+   "a1A_adaptive": {
+    "none": {
+     "evaded": 0,
+     "detected": 27413,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00013455773774890146,
+     "per_seed": {
+      "42": [
+       0,
+       5524
+      ],
+      "123": [
+       0,
+       5510
+      ],
+      "456": [
+       0,
+       5477
+      ],
+      "789": [
+       0,
+       5467
+      ],
+      "2024": [
+       0,
+       5435
+      ]
+     },
+     "domain_event_bound": 0.001033055118514517,
+     "min_seed_domains": 3569
+    }
+   },
+   "c_a1+a3": {
+    "none": {
+     "evaded": 24,
+     "detected": 29394,
+     "asr": 0.0008164931618697694,
+     "cp_lo": 0.0005232104287690654,
+     "cp_hi": 0.001214635095734366,
+     "per_seed": {
+      "42": [
+       7,
+       5899
+      ],
+      "123": [
+       5,
+       5919
+      ],
+      "456": [
+       2,
+       5894
+      ],
+      "789": [
+       4,
+       5860
+      ],
+      "2024": [
+       6,
+       5822
+      ]
+     }
+    }
+   },
+   "c_a1+a4": {
+    "none": {
+     "evaded": 0,
+     "detected": 28302,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00013033139214523875,
+     "per_seed": {
+      "42": [
+       0,
+       5704
+      ],
+      "123": [
+       0,
+       5694
+      ],
+      "456": [
+       0,
+       5670
+      ],
+      "789": [
+       0,
+       5618
+      ],
+      "2024": [
+       0,
+       5616
+      ]
+     },
+     "domain_event_bound": 0.0009983855092471953,
+     "min_seed_domains": 3693
+    }
+   },
+   "c_a4+a3": {
+    "none": {
+     "evaded": 0,
+     "detected": 21151,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00017439165003435968,
+     "per_seed": {
+      "42": [
+       0,
+       4187
+      ],
+      "123": [
+       0,
+       4308
+      ],
+      "456": [
+       0,
+       4227
+      ],
+      "789": [
+       0,
+       4259
+      ],
+      "2024": [
+       0,
+       4170
+      ]
+     },
+     "domain_event_bound": 0.0012539340696076714,
+     "min_seed_domains": 2940
+    }
+   },
+   "c_a2+a3": {
+    "none": {
+     "evaded": 102,
+     "detected": 29244,
+     "asr": 0.003487894952810833,
+     "cp_lo": 0.002844829493796671,
+     "cp_hi": 0.004232485881852967,
+     "per_seed": {
+      "42": [
+       27,
+       5861
+      ],
+      "123": [
+       21,
+       5903
+      ],
+      "456": [
+       19,
+       5862
+      ],
+      "789": [
+       16,
+       5836
+      ],
+      "2024": [
+       19,
+       5782
+      ]
+     }
+    }
+   },
+   "c_a5+a1": {
+    "none": {
+     "evaded": 0,
+     "detected": 28303,
+     "asr": 0.0,
+     "cp_lo": 0.0,
+     "cp_hi": 0.00013032678758392226,
+     "per_seed": {
+      "42": [
+       0,
+       5704
+      ],
+      "123": [
+       0,
+       5694
+      ],
+      "456": [
+       0,
+       5670
+      ],
+      "789": [
+       0,
+       5619
+      ],
+      "2024": [
+       0,
+       5616
+      ]
+     },
+     "domain_event_bound": 0.000998115371972856,
+     "min_seed_domains": 3694
+    }
+   },
+   "c_a1A+a3": {
+    "none": {
+     "evaded": 7,
+     "detected": 29343,
+     "asr": 0.00023855774801485874,
+     "cp_lo": 9.591779428944941e-05,
+     "cp_hi": 0.0004914579701901195,
+     "per_seed": {
+      "42": [
+       1,
+       5891
+      ],
+      "123": [
+       2,
+       5921
+      ],
+      "456": [
+       1,
+       5873
+      ],
+      "789": [
+       2,
+       5846
+      ],
+      "2024": [
+       1,
+       5812
+      ]
+     }
+    }
+   }
+  }
+ },
+ "note": "Sign test over registrable domains per seed; Holm within each seed over the 22 hypotheses; pooled McNemar is descriptive."
+}

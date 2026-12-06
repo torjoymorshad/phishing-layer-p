@@ -1,0 +1,62 @@
+{
+ "V1_v9": {
+  "checked": 60,
+  "mismatches": []
+ },
+ "V2_round10": {
+  "checked": 375,
+  "mismatches": []
+ },
+ "V3_round11": {
+  "checked": 189,
+  "mismatches": []
+ },
+ "V4_round12_stats": {
+  "checked": 216,
+  "mismatches": []
+ },
+ "V5_clopper_pearson": {
+  "checked": 300,
+  "max_abs_difference": 8.568458442770321e-13,
+  "mismatches": []
+ },
+ "V6_exact_tests": {
+  "checked": 264,
+  "max_abs_difference": 1.3877787807814457e-15,
+  "mismatches": []
+ },
+ "V7_rerun_seed42": {
+  "checked": 189,
+  "mismatches": []
+ },
+ "summary": {
+  "V1_v9": {
+   "checked": 60,
+   "mismatches": 0
+  },
+  "V2_round10": {
+   "checked": 375,
+   "mismatches": 0
+  },
+  "V3_round11": {
+   "checked": 189,
+   "mismatches": 0
+  },
+  "V4_round12_stats": {
+   "checked": 216,
+   "mismatches": 0
+  },
+  "V5_clopper_pearson": {
+   "checked": 300,
+   "mismatches": 0
+  },
+  "V6_exact_tests": {
+   "checked": 264,
+   "mismatches": 0
+  },
+  "V7_rerun_seed42": {
+   "checked": 189,
+   "mismatches": 0
+  }
+ }
+}

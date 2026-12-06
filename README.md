@@ -36,6 +36,12 @@ The data files are not included in full: download the source datasets as describ
 | round10_analysis.py | Round 10: browser-canonicalization and adversarial-training baselines, CharCNN, PhiUSIIL (2024), recall at fixed FPR, corrected unseen-domain subset, Holm; re-derives all v9 RF/HGB counts (→ results/results_round10.json) |
 | round11_analysis.py | Round 11: adaptive homoglyphs outside P's table, combined tactics, held-out-tactic adversarial training, host-script guards (→ results/results_round11.json) |
 | round11b_guard.py | Adds the mixed-script-or-non-ASCII-Latin guard to results_round11.json without retraining |
+| guards.py | Host-script guards G1 (mixed-script), G2 (v13 script guard), G3 (UTS #39-aligned) |
+| round12_stats.py | Exact intervals, McNemar and per-seed domain sign tests with Holm for the 22 Round 11 hypotheses |
+| round12_pipeline.py | Complete pipeline latency, incremental false positives, multilingual (Tranco IDN) per-script analysis |
+| round12b_guard_attacks.py | Attack-side evaluation of G1–G3 |
+| verify_all.py | Recomputes every reported count from raw predictions, re-implements the statistics, optional seed re-execution (RERUN=1) |
+| ENVIRONMENT.md / requirements.txt | Exact versions, data sources, run order and wall times |
 | charcnn.py | Character-level CNN (NumPy only) |
 | whatwg_canon.js | Browser-canonicalization baseline (Node WHATWG URL serialization) |
 | verify_round10.py | Recomputes all 375 pooled Round 10 counts from the released per-URL outcome files (no data needed) |

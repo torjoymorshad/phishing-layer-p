@@ -1,0 +1,112 @@
+"""
+verify_all.py -- independent verification of every pooled attack count reported in the manuscript, from raw
+per-URL predictions, plus independent re-implementations of the statistics and an optional re-execution check.
+
+ V1  v9 (Kaggle, within-external): evaded/detected recomputed from predictions_v9.csv.gz vs results_v9.json
+ V2  Round 10 (Kaggle, PhiUSIIL, cross-dataset): from predictions/round10/*.csv.gz vs results_round10.json
+ V3  Round 11 (adaptive, combined, held-out AT): from predictions/round11/*.csv.gz vs results_round11.json
+ V4  Round 12 statistics: pooled counts in results_round12_stats.json vs Round 11 raw outcomes
+ V5  Exact Clopper-Pearson bounds re-implemented by bisection on the binomial CDF (math only, no SciPy)
+     and compared with the SciPy beta-quantile values stored in the results files
+ V6  Exact McNemar / sign-test p-values re-implemented with exact binomial sums (fractions) vs stored values
+ V7  (RERUN=1) re-execution of round11_analysis.py for seed 42 in a scratch directory; per-seed counts compared
+Writes results/verification_report.json and prints a summary. Exit code 1 on any mismatch.
+"""
+import os, json, math, subprocess, sys, shutil, tempfile
+from fractions import Fraction
+import pandas as pd
+HERE = os.path.dirname(os.path.abspath(__file__))
+J = lambda f: json.load(open(os.path.join(HERE, 'results', f)))
+REP = {}; BAD = []
+def chk(section, key, got, ref):
+    ok = tuple(got) == tuple(ref)
+    REP.setdefault(section, {'checked': 0, 'mismatches': []})
+    REP[section]['checked'] += 1
+    if not ok: REP[section]['mismatches'].append({'key': key, 'recomputed': list(got), 'reported': list(ref)}); BAD.append((section, key))
+
+# V1 -------------------------------------------------------------------------------------------------------
+V9 = J('results_v9.json'); P9 = pd.read_csv(os.path.join(HERE, 'predictions', 'predictions_v9.csv.gz'), low_memory=False)
+P9 = P9[P9.attack != 'clean']
+for (st, m, a, c), g in P9.groupby(['set', 'model', 'attack', 'cond']):
+    s = g[(g.applicable == True) & (g.detected_clean == True)]
+    chk('V1_v9', f'{st}/{m}/{a}/{c}', (int((s.pred_attacked == 0).sum()), len(s)), (V9[st]['asr'][m][a][c]['evaded'], V9[st]['asr'][m][a][c]['detected']))
+# V2 -------------------------------------------------------------------------------------------------------
+R10 = J('results_round10.json')['asr']
+for st in ('kaggle', 'phi_within', 'cross_as_is', 'cross_scheme_stripped', 'cross_phi'):
+    O = pd.read_csv(os.path.join(HERE, 'predictions', 'round10', f'outcomes_{st}.csv.gz'))
+    for (m, c, a), g in O[O.detected == 1].groupby(['model', 'cond', 'attack']):
+        chk('V2_round10', f'{st}/{m}/{a}/{c}', (int(g.evaded.sum()), len(g)), (R10[st][m][a][c]['evaded'], R10[st][m][a][c]['detected']))
+# V3 -------------------------------------------------------------------------------------------------------
+R11 = J('results_round11.json')['asr']; O11 = pd.read_csv(os.path.join(HERE, 'predictions', 'round11', 'outcomes_kaggle_round11.csv.gz'))
+for (m, c, a), g in O11[O11.detected == 1].groupby(['model', 'cond', 'attack']):
+    chk('V3_round11', f'{m}/{a}/{c}', (int(g.evaded.sum()), len(g)), (R11[m][a][c]['evaded'], R11[m][a][c]['detected']))
+# V4 -------------------------------------------------------------------------------------------------------
+ST = J('results_round12_stats.json')['pooled']
+for m in ST:
+    for a in ST[m]:
+        for c, d in ST[m][a].items():
+            if c in R11.get(m, {}).get(a, {}):
+                chk('V4_round12_stats', f'{m}/{a}/{c}', (d['evaded'], d['detected']), (R11[m][a][c]['evaded'], R11[m][a][c]['detected']))
+# V5: Clopper-Pearson by bisection --------------------------------------------------------------------------
+def binom_cdf(k, n, p):
+    if p <= 0: return 1.0
+    if p >= 1: return 1.0 if k >= n else 0.0
+    lp, lq = math.log(p), math.log1p(-p); s = 0.0
+    for i in range(0, k + 1): s += math.exp(math.lgamma(n + 1) - math.lgamma(i + 1) - math.lgamma(n - i + 1) + i * lp + (n - i) * lq)
+    return min(s, 1.0)
+def cp_bisect(k, n, alpha=0.05):
+    def solve(f):
+        lo, hi = 0.0, 1.0
+        for _ in range(80):
+            mid = (lo + hi) / 2
+            if f(mid): hi = mid
+            else: lo = mid
+        return (lo + hi) / 2
+    lower = 0.0 if k == 0 else solve(lambda p: 1 - binom_cdf(k - 1, n, p) >= alpha / 2)
+    upper = 1.0 if k == n else solve(lambda p: binom_cdf(k, n, p) <= alpha / 2)
+    return lower, upper
+maxdiff = 0.0; n_cp = 0
+for st in ('kaggle', 'cross_as_is_unseen', 'phi_within', 'cross_phi'):
+    for m, d in R10[st].items():
+        for a, dd in d.items():
+            for c, x in dd.items():
+                if x['detected'] and x['detected'] <= 60000:
+                    lo, hi = cp_bisect(x['evaded'], x['detected']); maxdiff = max(maxdiff, abs(lo - x['cp_lo']), abs(hi - x['cp_hi'])); n_cp += 1
+REP['V5_clopper_pearson'] = {'checked': n_cp, 'max_abs_difference': maxdiff, 'mismatches': [] if maxdiff < 1e-6 else ['difference > 1e-6']}
+if maxdiff >= 1e-6: BAD.append(('V5', maxdiff))
+# V6: exact two-sided binomial test (McNemar / sign) with fractions -----------------------------------------
+def exact_two_sided(b, c):
+    n = b + c
+    if n == 0: return 1.0
+    k = min(b, c); tail = sum(Fraction(math.comb(n, i), 2 ** n) for i in range(0, k + 1))
+    return float(min(Fraction(1), 2 * tail)) if b != c else 1.0
+S12 = J('results_round12_stats.json')['tests']; n6 = 0; md6 = 0.0
+for lab, e in S12.items():
+    for x in e['per_seed'] + [e['pooled']]:
+        if x['dom_pos'] + x['dom_neg'] <= 3000:
+            md6 = max(md6, abs(exact_two_sided(x['dom_pos'], x['dom_neg']) - x['domain_sign_p'])); n6 += 1
+        if x['first_only'] + x['second_only'] <= 3000:
+            md6 = max(md6, abs(exact_two_sided(x['first_only'], x['second_only']) - x['mcnemar_p'])); n6 += 1
+REP['V6_exact_tests'] = {'checked': n6, 'max_abs_difference': md6, 'mismatches': [] if md6 < 1e-9 else ['difference > 1e-9']}
+if md6 >= 1e-9: BAD.append(('V6', md6))
+# V7: re-execution ------------------------------------------------------------------------------------------
+if os.environ.get('RERUN') == '1':
+    tmp = tempfile.mkdtemp(prefix='verify_rerun_')
+    for f in ('round11_analysis.py', 'common.py', 'charcnn.py', 'url_preprocessor.py', 'whatwg_canon.js', 'whatwg_check.js'):
+        shutil.copy(os.path.join(HERE, f), tmp)
+    os.makedirs(os.path.join(tmp, 'results')); os.makedirs(os.path.join(tmp, 'predictions'))
+    subprocess.run([sys.executable, 'round11_analysis.py'], cwd=tmp, env={**os.environ, 'SEEDS': '42'}, check=True, capture_output=True)
+    RR = json.load(open(os.path.join(tmp, 'results', 'results_round11.json')))['asr']
+    for m in RR:
+        for a in RR[m]:
+            for c, x in RR[m][a].items():
+                ref = O11[(O11.model == m) & (O11.attack == a) & (O11.cond == c) & (O11.seed == 42) & (O11.detected == 1)]
+                chk('V7_rerun_seed42', f'{m}/{a}/{c}', (x['evaded'], x['detected']), (int(ref.evaded.sum()), len(ref)))
+    shutil.rmtree(tmp)
+else:
+    REP['V7_rerun_seed42'] = {'checked': 0, 'note': 'not run (set RERUN=1)', 'mismatches': []}
+REP['summary'] = {k: {'checked': v['checked'], 'mismatches': len(v['mismatches'])} for k, v in REP.items() if isinstance(v, dict) and 'checked' in v}
+json.dump(REP, open(os.path.join(HERE, 'results', 'verification_report.json'), 'w'), indent=1, default=float)
+for k, v in REP['summary'].items(): print(f'{k:22s} checked {v["checked"]:5d}  mismatches {v["mismatches"]}')
+print('V5 max |CP difference|', REP['V5_clopper_pearson']['max_abs_difference'], '  V6 max |p difference|', REP['V6_exact_tests']['max_abs_difference'])
+sys.exit(1 if BAD else 0)
