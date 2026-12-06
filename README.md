@@ -29,6 +29,8 @@ The data files are not included in full: download the source datasets as describ
 | run_experiments_v9.py | Main harness: 5 seeds, Clopper–Pearson ASR, McNemar tests, WHATWG validity filter, external validation |
 | whatwg_check.js | Parses original/attacked URL pairs with Node's WHATWG URL implementation |
 | run_experiments_v8.py | Earlier harness; source of latency, idempotency and dataset-artifact diagnostic (results_v8.json) |
+| round8_analysis.py | Overlap after normalization, dependence-robust statistics, paired clean differences, unseen-domain results, RF+HGB latency (→ results/results_round8.json) |
+| scripts/build_v10.py | Regenerates every table of manuscript v10 |
 | scripts/build_v9.py | Regenerates every manuscript table from the results files |
 | results/results_v9.json | All Section 5–6 numbers (Kaggle; external if run) incl. per-seed counts |
 | results/results_v8.json | Latency, idempotency, format statistics, prefix-rule diagnostic |

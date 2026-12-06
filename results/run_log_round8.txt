@@ -1,0 +1,61 @@
+overlap {
+"kaggle_sample_50k": {
+"raw_exact": {
+"external_urls_matched": 0,
+"label_agree": 0,
+"label_conflict": 0
+},
+"scheme_case_www_slash_normalized": {
+"external_urls_matched": 102,
+"label_agree": 102,
+"label_conflict": 0
+},
+"P_canonical_then_normalized": {
+"external_urls_matched": 106,
+"label_agree": 106,
+"label_conflict": 0
+},
+"registrable_domain": {
+"external_domains": 6621,
+"shared_domains": 558,
+"external_urls_on_shared_domains": 2663,
+"external_phish_on_shared": 1074,
+"external_benign_on_shared": 1589
+}
+},
+"kaggle_full_deduplicated": {
+"raw_exact": {
+"external_urls_matched": 0,
+"label_agree": 0,
+"label_conflict": 0
+},
+"scheme_case_www_slash_normalized": {
+"external_urls_matched": 388,
+"label_agree": 387,
+"label_conflict": 1
+},
+"P_canonical_then_normalized": {
+"external_urls_matched": 388,
+"label_agree": 387,
+"label_conflict": 1
+},
+"registrable_domain": {
+"external_domains": 6621,
+"shared_domains": 1174,
+"external_urls_on_shared_domains": 3974,
+"external_phish_on_shared": 1760,
+"external_benign_on_shared": 2214
+}
+}
+}
+(15s)
+robust done (21s)
+clean paired (kaggle, within) done (74s)
+  cross seed 42 done (103s)
+  cross seed 123 done (123s)
+  cross seed 456 done (143s)
+  cross seed 789 done (163s)
+  cross seed 2024 done (183s)
+cross done {"cross_scheme_stripped": {"RF": {"f1_all": 0.7479421747773511, "f1_unseen_domains": 0.7516233518048028, "fpr_unseen_domains": 0.31468734852157054, "n_unseen": 8766, "n_all": 11429}, "HGB": {"f1_all": 0.7379326065451651, "f1_unseen_domains": 0.733201824057991, "fpr_unseen_domains": 0.46897721764420747, "n_unseen": 8766, "n_all": 11429}}, "cross_as_is": {"RF": {"f1_all": 0.751346121596369, "f1_unseen_domains": 0.7546542353788631, "fpr_unseen_domains": 0.3165293262239457, "n_unseen": 8766, "n_all": 11429}, "HGB": {"f1_all": 0.7793489765216745, "f1_unseen_domains": 0.780651858233269, "fpr_unseen_domains": 0.3781386330586525, "n_unseen": 8766, "n_all": 11429}}}
+latency {"P": {"mean": 0.06679119250031818, "p50": 0.06341099998508071, "p99": 0.10153304002642471}, "naive": {"mean": 0.002139739500421456, "p50": 0.0014500000133921276, "p99": 0.020939320023671826}, "features": {"mean": 0.5520849379992683, "p50": 0.528411999994205, "p99": 0.8822177099744977}, "rf_infer": {"mean": 4.23948844250117, "p50": 4.166711500005249, "p99": 5.945610779970707}, "hgb_infer": {"mean": 1.2815691049991642, "p50": 1.2466580000136673, "p99": 2.051901390002513}, "full_rf": {"mean": 4.858364573000756, "p50": 4.7713500000270415, "p99": 6.771405399924788}, "full_hgb": {"mean": 1.9004452354987507, "p50": 1.852192000001196, "p99": 2.8288979099579588}, "n_urls": 2000, "note": "Measured in round8_analysis.py; single-URL calls, single thread, time.perf_counter; RF n_jobs=1."}
+DONE 278s

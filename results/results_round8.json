@@ -1,0 +1,1965 @@
+{
+ "overlap": {
+  "kaggle_sample_50k": {
+   "raw_exact": {
+    "external_urls_matched": 0,
+    "label_agree": 0,
+    "label_conflict": 0
+   },
+   "scheme_case_www_slash_normalized": {
+    "external_urls_matched": 102,
+    "label_agree": 102,
+    "label_conflict": 0
+   },
+   "P_canonical_then_normalized": {
+    "external_urls_matched": 106,
+    "label_agree": 106,
+    "label_conflict": 0
+   },
+   "registrable_domain": {
+    "external_domains": 6621,
+    "shared_domains": 558,
+    "external_urls_on_shared_domains": 2663,
+    "external_phish_on_shared": 1074,
+    "external_benign_on_shared": 1589
+   }
+  },
+  "kaggle_full_deduplicated": {
+   "raw_exact": {
+    "external_urls_matched": 0,
+    "label_agree": 0,
+    "label_conflict": 0
+   },
+   "scheme_case_www_slash_normalized": {
+    "external_urls_matched": 388,
+    "label_agree": 387,
+    "label_conflict": 1
+   },
+   "P_canonical_then_normalized": {
+    "external_urls_matched": 388,
+    "label_agree": 387,
+    "label_conflict": 1
+   },
+   "registrable_domain": {
+    "external_domains": 6621,
+    "shared_domains": 1174,
+    "external_urls_on_shared_domains": 3974,
+    "external_phish_on_shared": 1760,
+    "external_benign_on_shared": 2214
+   }
+  }
+ },
+ "dependence_robust": {
+  "kaggle": {
+   "HGB": {
+    "a1_idn": {
+     "per_seed": [
+      {
+       "seed": 42,
+       "k_none": 225,
+       "n_none": 4959,
+       "domains_none": 3373,
+       "k_P": 0,
+       "n_P": 4959,
+       "domains_P": 3373,
+       "mcnemar_p": 3.7092061506874214e-68,
+       "domain_sign_pos": 184,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 8.156630584998156e-56
+      },
+      {
+       "seed": 123,
+       "k_none": 245,
+       "n_none": 4926,
+       "domains_none": 3386,
+       "k_P": 0,
+       "n_P": 4924,
+       "domains_P": 3384,
+       "mcnemar_p": 7.074749280333369e-74,
+       "domain_sign_pos": 197,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 9.956824444577827e-60
+      },
+      {
+       "seed": 456,
+       "k_none": 179,
+       "n_none": 4961,
+       "domains_none": 3421,
+       "k_P": 0,
+       "n_P": 4961,
+       "domains_P": 3421,
+       "mcnemar_p": 2.61012178719941e-54,
+       "domain_sign_pos": 145,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 4.484155085839415e-44
+      },
+      {
+       "seed": 789,
+       "k_none": 301,
+       "n_none": 4927,
+       "domains_none": 3388,
+       "k_P": 0,
+       "n_P": 4926,
+       "domains_P": 3387,
+       "mcnemar_p": 4.909093465297727e-91,
+       "domain_sign_pos": 226,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.8546030753437107e-68
+      },
+      {
+       "seed": 2024,
+       "k_none": 97,
+       "n_none": 5034,
+       "domains_none": 3460,
+       "k_P": 0,
+       "n_P": 5033,
+       "domains_P": 3459,
+       "mcnemar_p": 1.262177448353619e-29,
+       "domain_sign_pos": 82,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 4.1359030627651384e-25
+      }
+     ],
+     "asr_none_seed_mean": 0.042310098712187695,
+     "asr_none_seed_min": 0.01926897099721891,
+     "asr_none_seed_max": 0.06109194235843313,
+     "asr_none_cluster_lo": 0.03886629987388752,
+     "asr_none_cluster_hi": 0.04604697607528658,
+     "asr_P_total_evaded": 0,
+     "asr_P_effective_n_min_seed_domains": 3373,
+     "asr_P_upper_single_seed_domain_cp": 0.0010930515917153586,
+     "mcnemar_p_max_over_seeds": 1.262177448353619e-29,
+     "domain_sign_p_max_over_seeds": 4.1359030627651384e-25,
+     "seeds_significant_domain_level": 5
+    },
+    "a2_ipv4": {
+     "per_seed": [
+      {
+       "seed": 42,
+       "k_none": 0,
+       "n_none": 226,
+       "domains_none": 188,
+       "k_P": 0,
+       "n_P": 226,
+       "domains_P": 188,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 123,
+       "k_none": 1,
+       "n_none": 265,
+       "domains_none": 204,
+       "k_P": 0,
+       "n_P": 265,
+       "domains_P": 204,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 1,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 456,
+       "k_none": 0,
+       "n_none": 244,
+       "domains_none": 192,
+       "k_P": 0,
+       "n_P": 244,
+       "domains_P": 192,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 789,
+       "k_none": 0,
+       "n_none": 270,
+       "domains_none": 204,
+       "k_P": 0,
+       "n_P": 270,
+       "domains_P": 204,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 2024,
+       "k_none": 0,
+       "n_none": 231,
+       "domains_none": 184,
+       "k_P": 0,
+       "n_P": 231,
+       "domains_P": 184,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      }
+     ],
+     "asr_none_seed_mean": 0.0007547169811320754,
+     "asr_none_seed_min": 0.0,
+     "asr_none_seed_max": 0.0037735849056603774,
+     "asr_none_cluster_lo": 0.0,
+     "asr_none_cluster_hi": 0.0024291497975708503,
+     "asr_P_total_evaded": 0,
+     "asr_P_effective_n_min_seed_domains": 184,
+     "asr_P_upper_single_seed_domain_cp": 0.01984862788420177,
+     "mcnemar_p_max_over_seeds": 1.0,
+     "domain_sign_p_max_over_seeds": 1.0,
+     "seeds_significant_domain_level": 0
+    },
+    "a3_noise": {
+     "per_seed": [
+      {
+       "seed": 42,
+       "k_none": 24,
+       "n_none": 6231,
+       "domains_none": 4075,
+       "k_P": 0,
+       "n_P": 6231,
+       "domains_P": 4075,
+       "mcnemar_p": 1.1920928955078125e-07,
+       "domain_sign_pos": 21,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 9.5367431640625e-07
+      },
+      {
+       "seed": 123,
+       "k_none": 37,
+       "n_none": 6271,
+       "domains_none": 4110,
+       "k_P": 0,
+       "n_P": 6268,
+       "domains_P": 4107,
+       "mcnemar_p": 1.4551915228366852e-11,
+       "domain_sign_pos": 34,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.1641532182693481e-10
+      },
+      {
+       "seed": 456,
+       "k_none": 30,
+       "n_none": 6275,
+       "domains_none": 4141,
+       "k_P": 0,
+       "n_P": 6274,
+       "domains_P": 4140,
+       "mcnemar_p": 1.862645149230957e-09,
+       "domain_sign_pos": 30,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.862645149230957e-09
+      },
+      {
+       "seed": 789,
+       "k_none": 49,
+       "n_none": 6244,
+       "domains_none": 4084,
+       "k_P": 0,
+       "n_P": 6242,
+       "domains_P": 4082,
+       "mcnemar_p": 3.552713678800501e-15,
+       "domain_sign_pos": 46,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 2.842170943040401e-14
+      },
+      {
+       "seed": 2024,
+       "k_none": 44,
+       "n_none": 6230,
+       "domains_none": 4090,
+       "k_P": 0,
+       "n_P": 6230,
+       "domains_P": 4090,
+       "mcnemar_p": 1.1368683772161603e-13,
+       "domain_sign_pos": 35,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 5.820766091346741e-11
+      }
+     ],
+     "asr_none_seed_mean": 0.005888579010782841,
+     "asr_none_seed_min": 0.0038517091959557053,
+     "asr_none_seed_max": 0.007847533632286996,
+     "asr_none_cluster_lo": 0.004916304281313782,
+     "asr_none_cluster_hi": 0.00686946937757487,
+     "asr_P_total_evaded": 0,
+     "asr_P_effective_n_min_seed_domains": 4075,
+     "asr_P_upper_single_seed_domain_cp": 0.0009048368798109006,
+     "mcnemar_p_max_over_seeds": 1.1920928955078125e-07,
+     "domain_sign_p_max_over_seeds": 9.5367431640625e-07,
+     "seeds_significant_domain_level": 5
+    },
+    "a4_overpct": {
+     "per_seed": [
+      {
+       "seed": 42,
+       "k_none": 1,
+       "n_none": 6084,
+       "domains_none": 3956,
+       "k_P": 0,
+       "n_P": 6084,
+       "domains_P": 3956,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 1,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 123,
+       "k_none": 0,
+       "n_none": 6083,
+       "domains_none": 3975,
+       "k_P": 0,
+       "n_P": 6080,
+       "domains_P": 3972,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 456,
+       "k_none": 0,
+       "n_none": 6100,
+       "domains_none": 4012,
+       "k_P": 0,
+       "n_P": 6099,
+       "domains_P": 4011,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 789,
+       "k_none": 3,
+       "n_none": 6053,
+       "domains_none": 3952,
+       "k_P": 0,
+       "n_P": 6051,
+       "domains_P": 3950,
+       "mcnemar_p": 0.25,
+       "domain_sign_pos": 1,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 2024,
+       "k_none": 0,
+       "n_none": 6084,
+       "domains_none": 3984,
+       "k_P": 0,
+       "n_P": 6084,
+       "domains_P": 3984,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      }
+     ],
+     "asr_none_seed_mean": 0.0001319975109195966,
+     "asr_none_seed_min": 0.0,
+     "asr_none_seed_max": 0.0004956220056170494,
+     "asr_none_cluster_lo": 0.0,
+     "asr_none_cluster_hi": 0.0003916987377913762,
+     "asr_P_total_evaded": 0,
+     "asr_P_effective_n_min_seed_domains": 3950,
+     "asr_P_upper_single_seed_domain_cp": 0.000933457589840504,
+     "mcnemar_p_max_over_seeds": 1.0,
+     "domain_sign_p_max_over_seeds": 1.0,
+     "seeds_significant_domain_level": 0
+    },
+    "a5_brand": {
+     "per_seed": [
+      {
+       "seed": 42,
+       "k_none": 1,
+       "n_none": 6086,
+       "domains_none": 3957,
+       "k_P": 1,
+       "n_P": 6086,
+       "domains_P": 3957,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 123,
+       "k_none": 6,
+       "n_none": 6084,
+       "domains_none": 3975,
+       "k_P": 6,
+       "n_P": 6081,
+       "domains_P": 3972,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 456,
+       "k_none": 4,
+       "n_none": 6100,
+       "domains_none": 4012,
+       "k_P": 4,
+       "n_P": 6099,
+       "domains_P": 4011,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 789,
+       "k_none": 5,
+       "n_none": 6054,
+       "domains_none": 3953,
+       "k_P": 5,
+       "n_P": 6052,
+       "domains_P": 3951,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 2024,
+       "k_none": 11,
+       "n_none": 6084,
+       "domains_none": 3984,
+       "k_P": 11,
+       "n_P": 6084,
+       "domains_P": 3984,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      }
+     ],
+     "asr_none_seed_mean": 0.0008880327607031404,
+     "asr_none_seed_min": 0.00016431153466973383,
+     "asr_none_seed_max": 0.0018080210387902695,
+     "asr_none_cluster_lo": 0.0005545857127491436,
+     "asr_none_cluster_hi": 0.001244516904426414,
+     "asr_P_total_evaded": 27,
+     "asr_P_effective_n_min_seed_domains": 3951,
+     "asr_P_upper_single_seed_domain_cp": null,
+     "mcnemar_p_max_over_seeds": 1.0,
+     "domain_sign_p_max_over_seeds": 1.0,
+     "seeds_significant_domain_level": 0
+    }
+   },
+   "RF": {
+    "a1_idn": {
+     "per_seed": [
+      {
+       "seed": 42,
+       "k_none": 100,
+       "n_none": 4661,
+       "domains_none": 3157,
+       "k_P": 0,
+       "n_P": 4661,
+       "domains_P": 3157,
+       "mcnemar_p": 3.1554436208840472e-30,
+       "domain_sign_pos": 71,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 8.470329472543003e-22
+      },
+      {
+       "seed": 123,
+       "k_none": 215,
+       "n_none": 4639,
+       "domains_none": 3181,
+       "k_P": 0,
+       "n_P": 4639,
+       "domains_P": 3181,
+       "mcnemar_p": 3.7982270983039195e-65,
+       "domain_sign_pos": 176,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 2.088097429759528e-53
+      },
+      {
+       "seed": 456,
+       "k_none": 94,
+       "n_none": 4557,
+       "domains_none": 3142,
+       "k_P": 0,
+       "n_P": 4557,
+       "domains_P": 3142,
+       "mcnemar_p": 1.0097419586828951e-28,
+       "domain_sign_pos": 87,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.2924697071141057e-26
+      },
+      {
+       "seed": 789,
+       "k_none": 179,
+       "n_none": 4589,
+       "domains_none": 3170,
+       "k_P": 0,
+       "n_P": 4590,
+       "domains_P": 3171,
+       "mcnemar_p": 2.61012178719941e-54,
+       "domain_sign_pos": 120,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.504632769052528e-36
+      },
+      {
+       "seed": 2024,
+       "k_none": 126,
+       "n_none": 4618,
+       "domains_none": 3197,
+       "k_P": 0,
+       "n_P": 4618,
+       "domains_P": 3197,
+       "mcnemar_p": 2.350988701644575e-38,
+       "domain_sign_pos": 95,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 5.048709793414476e-29
+      }
+     ],
+     "asr_none_seed_mean": 0.030943856574815465,
+     "asr_none_seed_min": 0.020627605881062102,
+     "asr_none_seed_max": 0.04634619530071136,
+     "asr_none_cluster_lo": 0.02713445075056847,
+     "asr_none_cluster_hi": 0.03569942555924951,
+     "asr_P_total_evaded": 0,
+     "asr_P_effective_n_min_seed_domains": 3142,
+     "asr_P_upper_single_seed_domain_cp": 0.001173365636040279,
+     "mcnemar_p_max_over_seeds": 1.0097419586828951e-28,
+     "domain_sign_p_max_over_seeds": 8.470329472543003e-22,
+     "seeds_significant_domain_level": 5
+    },
+    "a2_ipv4": {
+     "per_seed": [
+      {
+       "seed": 42,
+       "k_none": 0,
+       "n_none": 225,
+       "domains_none": 187,
+       "k_P": 0,
+       "n_P": 225,
+       "domains_P": 187,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 123,
+       "k_none": 2,
+       "n_none": 265,
+       "domains_none": 204,
+       "k_P": 0,
+       "n_P": 265,
+       "domains_P": 204,
+       "mcnemar_p": 0.5,
+       "domain_sign_pos": 2,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 0.5
+      },
+      {
+       "seed": 456,
+       "k_none": 1,
+       "n_none": 243,
+       "domains_none": 191,
+       "k_P": 0,
+       "n_P": 243,
+       "domains_P": 191,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 1,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 789,
+       "k_none": 1,
+       "n_none": 270,
+       "domains_none": 204,
+       "k_P": 0,
+       "n_P": 270,
+       "domains_P": 204,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 1,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 2024,
+       "k_none": 0,
+       "n_none": 230,
+       "domains_none": 183,
+       "k_P": 0,
+       "n_P": 230,
+       "domains_P": 183,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      }
+     ],
+     "asr_none_seed_mean": 0.003073219970494604,
+     "asr_none_seed_min": 0.0,
+     "asr_none_seed_max": 0.007547169811320755,
+     "asr_none_cluster_lo": 0.0007167818740399385,
+     "asr_none_cluster_hi": 0.0063190201912163655,
+     "asr_P_total_evaded": 0,
+     "asr_P_effective_n_min_seed_domains": 183,
+     "asr_P_upper_single_seed_domain_cp": 0.019956000841316164,
+     "mcnemar_p_max_over_seeds": 1.0,
+     "domain_sign_p_max_over_seeds": 1.0,
+     "seeds_significant_domain_level": 0
+    },
+    "a3_noise": {
+     "per_seed": [
+      {
+       "seed": 42,
+       "k_none": 22,
+       "n_none": 5901,
+       "domains_none": 3848,
+       "k_P": 0,
+       "n_P": 5902,
+       "domains_P": 3849,
+       "mcnemar_p": 4.76837158203125e-07,
+       "domain_sign_pos": 22,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 4.76837158203125e-07
+      },
+      {
+       "seed": 123,
+       "k_none": 23,
+       "n_none": 5938,
+       "domains_none": 3874,
+       "k_P": 0,
+       "n_P": 5938,
+       "domains_P": 3874,
+       "mcnemar_p": 2.384185791015625e-07,
+       "domain_sign_pos": 23,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 2.384185791015625e-07
+      },
+      {
+       "seed": 456,
+       "k_none": 21,
+       "n_none": 5833,
+       "domains_none": 3842,
+       "k_P": 0,
+       "n_P": 5833,
+       "domains_P": 3842,
+       "mcnemar_p": 9.5367431640625e-07,
+       "domain_sign_pos": 20,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.9073486328125e-06
+      },
+      {
+       "seed": 789,
+       "k_none": 30,
+       "n_none": 5874,
+       "domains_none": 3854,
+       "k_P": 0,
+       "n_P": 5875,
+       "domains_P": 3855,
+       "mcnemar_p": 1.862645149230957e-09,
+       "domain_sign_pos": 28,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 7.450580596923828e-09
+      },
+      {
+       "seed": 2024,
+       "k_none": 20,
+       "n_none": 5765,
+       "domains_none": 3811,
+       "k_P": 0,
+       "n_P": 5765,
+       "domains_P": 3811,
+       "mcnemar_p": 1.9073486328125e-06,
+       "domain_sign_pos": 19,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 3.814697265625e-06
+      }
+     ],
+     "asr_none_seed_mean": 0.003955641695198167,
+     "asr_none_seed_min": 0.003469210754553339,
+     "asr_none_seed_max": 0.005107252298263534,
+     "asr_none_cluster_lo": 0.0032428841196973862,
+     "asr_none_cluster_hi": 0.004673068016133105,
+     "asr_P_total_evaded": 0,
+     "asr_P_effective_n_min_seed_domains": 3811,
+     "asr_P_upper_single_seed_domain_cp": 0.0009674874557684021,
+     "mcnemar_p_max_over_seeds": 1.9073486328125e-06,
+     "domain_sign_p_max_over_seeds": 3.814697265625e-06,
+     "seeds_significant_domain_level": 5
+    },
+    "a4_overpct": {
+     "per_seed": [
+      {
+       "seed": 42,
+       "k_none": 3,
+       "n_none": 5755,
+       "domains_none": 3730,
+       "k_P": 0,
+       "n_P": 5756,
+       "domains_P": 3731,
+       "mcnemar_p": 0.25,
+       "domain_sign_pos": 2,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 0.5
+      },
+      {
+       "seed": 123,
+       "k_none": 5,
+       "n_none": 5750,
+       "domains_none": 3739,
+       "k_P": 0,
+       "n_P": 5750,
+       "domains_P": 3739,
+       "mcnemar_p": 0.0625,
+       "domain_sign_pos": 5,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 0.0625
+      },
+      {
+       "seed": 456,
+       "k_none": 4,
+       "n_none": 5659,
+       "domains_none": 3714,
+       "k_P": 0,
+       "n_P": 5659,
+       "domains_P": 3714,
+       "mcnemar_p": 0.125,
+       "domain_sign_pos": 4,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 0.125
+      },
+      {
+       "seed": 789,
+       "k_none": 1,
+       "n_none": 5683,
+       "domains_none": 3723,
+       "k_P": 0,
+       "n_P": 5684,
+       "domains_P": 3724,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 1,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 2024,
+       "k_none": 2,
+       "n_none": 5620,
+       "domains_none": 3706,
+       "k_P": 0,
+       "n_P": 5620,
+       "domains_P": 3706,
+       "mcnemar_p": 0.5,
+       "domain_sign_pos": 2,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 0.5
+      }
+     ],
+     "asr_none_seed_mean": 0.0005259050011202993,
+     "asr_none_seed_min": 0.00017596339961288053,
+     "asr_none_seed_max": 0.0008695652173913044,
+     "asr_none_cluster_lo": 0.0002496811470890799,
+     "asr_none_cluster_hi": 0.0008543601342526136,
+     "asr_P_total_evaded": 0,
+     "asr_P_effective_n_min_seed_domains": 3706,
+     "asr_P_upper_single_seed_domain_cp": 0.0009948850901533724,
+     "mcnemar_p_max_over_seeds": 1.0,
+     "domain_sign_p_max_over_seeds": 1.0,
+     "seeds_significant_domain_level": 0
+    },
+    "a5_brand": {
+     "per_seed": [
+      {
+       "seed": 42,
+       "k_none": 1,
+       "n_none": 5757,
+       "domains_none": 3731,
+       "k_P": 1,
+       "n_P": 5758,
+       "domains_P": 3732,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 123,
+       "k_none": 1,
+       "n_none": 5751,
+       "domains_none": 3739,
+       "k_P": 1,
+       "n_P": 5751,
+       "domains_P": 3739,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 456,
+       "k_none": 0,
+       "n_none": 5659,
+       "domains_none": 3714,
+       "k_P": 0,
+       "n_P": 5659,
+       "domains_P": 3714,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 789,
+       "k_none": 0,
+       "n_none": 5684,
+       "domains_none": 3724,
+       "k_P": 0,
+       "n_P": 5685,
+       "domains_P": 3725,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 2024,
+       "k_none": 3,
+       "n_none": 5620,
+       "domains_none": 3706,
+       "k_P": 3,
+       "n_P": 5620,
+       "domains_P": 3706,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      }
+     ],
+     "asr_none_seed_mean": 0.00017627844257133262,
+     "asr_none_seed_min": 0.0,
+     "asr_none_seed_max": 0.0005338078291814947,
+     "asr_none_cluster_lo": 3.5680045460173146e-05,
+     "asr_none_cluster_hi": 0.0003481144072989144,
+     "asr_P_total_evaded": 5,
+     "asr_P_effective_n_min_seed_domains": 3706,
+     "asr_P_upper_single_seed_domain_cp": null,
+     "mcnemar_p_max_over_seeds": 1.0,
+     "domain_sign_p_max_over_seeds": 1.0,
+     "seeds_significant_domain_level": 0
+    }
+   }
+  },
+  "within_external": {
+   "HGB": {
+    "a1_idn": {
+     "per_seed": [
+      {
+       "seed": 42,
+       "k_none": 64,
+       "n_none": 1404,
+       "domains_none": 566,
+       "k_P": 0,
+       "n_P": 1404,
+       "domains_P": 566,
+       "mcnemar_p": 1.0842021724855044e-19,
+       "domain_sign_pos": 54,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.1102230246251565e-16
+      },
+      {
+       "seed": 123,
+       "k_none": 28,
+       "n_none": 1225,
+       "domains_none": 542,
+       "k_P": 0,
+       "n_P": 1224,
+       "domains_P": 541,
+       "mcnemar_p": 7.450580596923828e-09,
+       "domain_sign_pos": 20,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.9073486328125e-06
+      },
+      {
+       "seed": 456,
+       "k_none": 42,
+       "n_none": 1421,
+       "domains_none": 557,
+       "k_P": 0,
+       "n_P": 1421,
+       "domains_P": 557,
+       "mcnemar_p": 4.547473508864641e-13,
+       "domain_sign_pos": 36,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 2.9103830456733704e-11
+      },
+      {
+       "seed": 789,
+       "k_none": 82,
+       "n_none": 1267,
+       "domains_none": 547,
+       "k_P": 0,
+       "n_P": 1267,
+       "domains_P": 547,
+       "mcnemar_p": 4.1359030627651384e-25,
+       "domain_sign_pos": 52,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 4.440892098500626e-16
+      },
+      {
+       "seed": 2024,
+       "k_none": 61,
+       "n_none": 1364,
+       "domains_none": 546,
+       "k_P": 0,
+       "n_P": 1363,
+       "domains_P": 545,
+       "mcnemar_p": 8.673617379884035e-19,
+       "domain_sign_pos": 43,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 2.2737367544323206e-13
+      }
+     ],
+     "asr_none_seed_mean": 0.04148781137765829,
+     "asr_none_seed_min": 0.022857142857142857,
+     "asr_none_seed_max": 0.06471981057616416,
+     "asr_none_cluster_lo": 0.03332248835116227,
+     "asr_none_cluster_hi": 0.05316885999121247,
+     "asr_P_total_evaded": 0,
+     "asr_P_effective_n_min_seed_domains": 541,
+     "asr_P_upper_single_seed_domain_cp": 0.006795437035545689,
+     "mcnemar_p_max_over_seeds": 7.450580596923828e-09,
+     "domain_sign_p_max_over_seeds": 1.9073486328125e-06,
+     "seeds_significant_domain_level": 5
+    },
+    "a2_ipv4": {
+     "per_seed": [
+      {
+       "seed": 42,
+       "k_none": 0,
+       "n_none": 49,
+       "domains_none": 28,
+       "k_P": 0,
+       "n_P": 49,
+       "domains_P": 28,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 123,
+       "k_none": 0,
+       "n_none": 25,
+       "domains_none": 21,
+       "k_P": 0,
+       "n_P": 25,
+       "domains_P": 21,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 456,
+       "k_none": 0,
+       "n_none": 14,
+       "domains_none": 14,
+       "k_P": 0,
+       "n_P": 14,
+       "domains_P": 14,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 789,
+       "k_none": 0,
+       "n_none": 32,
+       "domains_none": 22,
+       "k_P": 0,
+       "n_P": 32,
+       "domains_P": 22,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 2024,
+       "k_none": 0,
+       "n_none": 18,
+       "domains_none": 15,
+       "k_P": 0,
+       "n_P": 18,
+       "domains_P": 15,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      }
+     ],
+     "asr_none_seed_mean": 0.0,
+     "asr_none_seed_min": 0.0,
+     "asr_none_seed_max": 0.0,
+     "asr_none_cluster_lo": 0.0,
+     "asr_none_cluster_hi": 0.0,
+     "asr_P_total_evaded": 0,
+     "asr_P_effective_n_min_seed_domains": 14,
+     "asr_P_upper_single_seed_domain_cp": 0.23163576165011646,
+     "mcnemar_p_max_over_seeds": 1.0,
+     "domain_sign_p_max_over_seeds": 1.0,
+     "seeds_significant_domain_level": 0
+    },
+    "a3_noise": {
+     "per_seed": [
+      {
+       "seed": 42,
+       "k_none": 8,
+       "n_none": 1678,
+       "domains_none": 700,
+       "k_P": 0,
+       "n_P": 1678,
+       "domains_P": 700,
+       "mcnemar_p": 0.0078125,
+       "domain_sign_pos": 6,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 0.03125
+      },
+      {
+       "seed": 123,
+       "k_none": 3,
+       "n_none": 1496,
+       "domains_none": 653,
+       "k_P": 0,
+       "n_P": 1495,
+       "domains_P": 652,
+       "mcnemar_p": 0.25,
+       "domain_sign_pos": 3,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 0.25
+      },
+      {
+       "seed": 456,
+       "k_none": 2,
+       "n_none": 1720,
+       "domains_none": 677,
+       "k_P": 0,
+       "n_P": 1720,
+       "domains_P": 677,
+       "mcnemar_p": 0.5,
+       "domain_sign_pos": 2,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 0.5
+      },
+      {
+       "seed": 789,
+       "k_none": 3,
+       "n_none": 1517,
+       "domains_none": 671,
+       "k_P": 0,
+       "n_P": 1517,
+       "domains_P": 671,
+       "mcnemar_p": 0.25,
+       "domain_sign_pos": 3,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 0.25
+      },
+      {
+       "seed": 2024,
+       "k_none": 5,
+       "n_none": 1678,
+       "domains_none": 673,
+       "k_P": 0,
+       "n_P": 1677,
+       "domains_P": 672,
+       "mcnemar_p": 0.0625,
+       "domain_sign_pos": 5,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 0.0625
+      }
+     ],
+     "asr_none_seed_mean": 0.0025786087741387085,
+     "asr_none_seed_min": 0.0011627906976744186,
+     "asr_none_seed_max": 0.004767580452920143,
+     "asr_none_cluster_lo": 0.0014723488456122548,
+     "asr_none_cluster_hi": 0.004061878521082005,
+     "asr_P_total_evaded": 0,
+     "asr_P_effective_n_min_seed_domains": 652,
+     "asr_P_upper_single_seed_domain_cp": 0.005641815418932264,
+     "mcnemar_p_max_over_seeds": 0.5,
+     "domain_sign_p_max_over_seeds": 0.5,
+     "seeds_significant_domain_level": 1
+    },
+    "a4_overpct": {
+     "per_seed": [
+      {
+       "seed": 42,
+       "k_none": 0,
+       "n_none": 1681,
+       "domains_none": 674,
+       "k_P": 0,
+       "n_P": 1681,
+       "domains_P": 674,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 123,
+       "k_none": 0,
+       "n_none": 1479,
+       "domains_none": 637,
+       "k_P": 0,
+       "n_P": 1478,
+       "domains_P": 636,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 456,
+       "k_none": 0,
+       "n_none": 1718,
+       "domains_none": 668,
+       "k_P": 0,
+       "n_P": 1718,
+       "domains_P": 668,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 789,
+       "k_none": 0,
+       "n_none": 1530,
+       "domains_none": 652,
+       "k_P": 0,
+       "n_P": 1530,
+       "domains_P": 652,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 2024,
+       "k_none": 0,
+       "n_none": 1717,
+       "domains_none": 664,
+       "k_P": 0,
+       "n_P": 1716,
+       "domains_P": 663,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      }
+     ],
+     "asr_none_seed_mean": 0.0,
+     "asr_none_seed_min": 0.0,
+     "asr_none_seed_max": 0.0,
+     "asr_none_cluster_lo": 0.0,
+     "asr_none_cluster_hi": 0.0,
+     "asr_P_total_evaded": 0,
+     "asr_P_effective_n_min_seed_domains": 636,
+     "asr_P_upper_single_seed_domain_cp": 0.005783336676929272,
+     "mcnemar_p_max_over_seeds": 1.0,
+     "domain_sign_p_max_over_seeds": 1.0,
+     "seeds_significant_domain_level": 0
+    },
+    "a5_brand": {
+     "per_seed": [
+      {
+       "seed": 42,
+       "k_none": 4,
+       "n_none": 1681,
+       "domains_none": 674,
+       "k_P": 4,
+       "n_P": 1681,
+       "domains_P": 674,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 123,
+       "k_none": 2,
+       "n_none": 1479,
+       "domains_none": 637,
+       "k_P": 2,
+       "n_P": 1478,
+       "domains_P": 636,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 456,
+       "k_none": 3,
+       "n_none": 1718,
+       "domains_none": 668,
+       "k_P": 3,
+       "n_P": 1718,
+       "domains_P": 668,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 789,
+       "k_none": 1,
+       "n_none": 1530,
+       "domains_none": 652,
+       "k_P": 1,
+       "n_P": 1530,
+       "domains_P": 652,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 2024,
+       "k_none": 0,
+       "n_none": 1717,
+       "domains_none": 664,
+       "k_P": 0,
+       "n_P": 1716,
+       "domains_P": 663,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      }
+     ],
+     "asr_none_seed_mean": 0.0012263224673044251,
+     "asr_none_seed_min": 0.0,
+     "asr_none_seed_max": 0.002379535990481856,
+     "asr_none_cluster_lo": 0.0004880692022601889,
+     "asr_none_cluster_hi": 0.0023982153157095067,
+     "asr_P_total_evaded": 10,
+     "asr_P_effective_n_min_seed_domains": 636,
+     "asr_P_upper_single_seed_domain_cp": null,
+     "mcnemar_p_max_over_seeds": 1.0,
+     "domain_sign_p_max_over_seeds": 1.0,
+     "seeds_significant_domain_level": 0
+    }
+   },
+   "RF": {
+    "a1_idn": {
+     "per_seed": [
+      {
+       "seed": 42,
+       "k_none": 38,
+       "n_none": 1457,
+       "domains_none": 584,
+       "k_P": 0,
+       "n_P": 1457,
+       "domains_P": 584,
+       "mcnemar_p": 7.275957614183426e-12,
+       "domain_sign_pos": 12,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 0.00048828125
+      },
+      {
+       "seed": 123,
+       "k_none": 11,
+       "n_none": 1236,
+       "domains_none": 553,
+       "k_P": 0,
+       "n_P": 1236,
+       "domains_P": 553,
+       "mcnemar_p": 0.0009765625,
+       "domain_sign_pos": 7,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 0.015625
+      },
+      {
+       "seed": 456,
+       "k_none": 10,
+       "n_none": 1425,
+       "domains_none": 561,
+       "k_P": 0,
+       "n_P": 1425,
+       "domains_P": 561,
+       "mcnemar_p": 0.001953125,
+       "domain_sign_pos": 9,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 0.00390625
+      },
+      {
+       "seed": 789,
+       "k_none": 56,
+       "n_none": 1355,
+       "domains_none": 571,
+       "k_P": 0,
+       "n_P": 1355,
+       "domains_P": 571,
+       "mcnemar_p": 2.7755575615628914e-17,
+       "domain_sign_pos": 13,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 0.000244140625
+      },
+      {
+       "seed": 2024,
+       "k_none": 15,
+       "n_none": 1296,
+       "domains_none": 559,
+       "k_P": 0,
+       "n_P": 1296,
+       "domains_P": 559,
+       "mcnemar_p": 6.103515625e-05,
+       "domain_sign_pos": 13,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 0.000244140625
+      }
+     ],
+     "asr_none_seed_mean": 0.01898013918509,
+     "asr_none_seed_min": 0.007017543859649123,
+     "asr_none_seed_max": 0.041328413284132844,
+     "asr_none_cluster_lo": 0.008825371831156755,
+     "asr_none_cluster_hi": 0.029169059300115437,
+     "asr_P_total_evaded": 0,
+     "asr_P_effective_n_min_seed_domains": 553,
+     "asr_P_upper_single_seed_domain_cp": 0.006648468573531928,
+     "mcnemar_p_max_over_seeds": 0.001953125,
+     "domain_sign_p_max_over_seeds": 0.015625,
+     "seeds_significant_domain_level": 5
+    },
+    "a2_ipv4": {
+     "per_seed": [
+      {
+       "seed": 42,
+       "k_none": 0,
+       "n_none": 49,
+       "domains_none": 28,
+       "k_P": 0,
+       "n_P": 49,
+       "domains_P": 28,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 123,
+       "k_none": 0,
+       "n_none": 25,
+       "domains_none": 21,
+       "k_P": 0,
+       "n_P": 25,
+       "domains_P": 21,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 456,
+       "k_none": 0,
+       "n_none": 14,
+       "domains_none": 14,
+       "k_P": 0,
+       "n_P": 14,
+       "domains_P": 14,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 789,
+       "k_none": 0,
+       "n_none": 32,
+       "domains_none": 22,
+       "k_P": 0,
+       "n_P": 32,
+       "domains_P": 22,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 2024,
+       "k_none": 0,
+       "n_none": 18,
+       "domains_none": 15,
+       "k_P": 0,
+       "n_P": 18,
+       "domains_P": 15,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      }
+     ],
+     "asr_none_seed_mean": 0.0,
+     "asr_none_seed_min": 0.0,
+     "asr_none_seed_max": 0.0,
+     "asr_none_cluster_lo": 0.0,
+     "asr_none_cluster_hi": 0.0,
+     "asr_P_total_evaded": 0,
+     "asr_P_effective_n_min_seed_domains": 14,
+     "asr_P_upper_single_seed_domain_cp": 0.23163576165011646,
+     "mcnemar_p_max_over_seeds": 1.0,
+     "domain_sign_p_max_over_seeds": 1.0,
+     "seeds_significant_domain_level": 0
+    },
+    "a3_noise": {
+     "per_seed": [
+      {
+       "seed": 42,
+       "k_none": 9,
+       "n_none": 1701,
+       "domains_none": 708,
+       "k_P": 0,
+       "n_P": 1701,
+       "domains_P": 708,
+       "mcnemar_p": 0.00390625,
+       "domain_sign_pos": 4,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 0.125
+      },
+      {
+       "seed": 123,
+       "k_none": 6,
+       "n_none": 1505,
+       "domains_none": 662,
+       "k_P": 0,
+       "n_P": 1505,
+       "domains_P": 662,
+       "mcnemar_p": 0.03125,
+       "domain_sign_pos": 2,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 0.5
+      },
+      {
+       "seed": 456,
+       "k_none": 3,
+       "n_none": 1713,
+       "domains_none": 677,
+       "k_P": 0,
+       "n_P": 1713,
+       "domains_P": 677,
+       "mcnemar_p": 0.25,
+       "domain_sign_pos": 3,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 0.25
+      },
+      {
+       "seed": 789,
+       "k_none": 15,
+       "n_none": 1561,
+       "domains_none": 691,
+       "k_P": 0,
+       "n_P": 1561,
+       "domains_P": 691,
+       "mcnemar_p": 6.103515625e-05,
+       "domain_sign_pos": 3,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 0.25
+      },
+      {
+       "seed": 2024,
+       "k_none": 3,
+       "n_none": 1616,
+       "domains_none": 673,
+       "k_P": 0,
+       "n_P": 1616,
+       "domains_P": 673,
+       "mcnemar_p": 0.25,
+       "domain_sign_pos": 3,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 0.25
+      }
+     ],
+     "asr_none_seed_mean": 0.004498938047800052,
+     "asr_none_seed_min": 0.0017513134851138354,
+     "asr_none_seed_max": 0.009609224855861628,
+     "asr_none_cluster_lo": 0.0015771809212983244,
+     "asr_none_cluster_hi": 0.007868145019663726,
+     "asr_P_total_evaded": 0,
+     "asr_P_effective_n_min_seed_domains": 662,
+     "asr_P_upper_single_seed_domain_cp": 0.005556828851283107,
+     "mcnemar_p_max_over_seeds": 0.25,
+     "domain_sign_p_max_over_seeds": 0.5,
+     "seeds_significant_domain_level": 0
+    },
+    "a4_overpct": {
+     "per_seed": [
+      {
+       "seed": 42,
+       "k_none": 0,
+       "n_none": 1716,
+       "domains_none": 682,
+       "k_P": 0,
+       "n_P": 1716,
+       "domains_P": 682,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 123,
+       "k_none": 1,
+       "n_none": 1486,
+       "domains_none": 645,
+       "k_P": 0,
+       "n_P": 1486,
+       "domains_P": 645,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 1,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 456,
+       "k_none": 1,
+       "n_none": 1709,
+       "domains_none": 666,
+       "k_P": 0,
+       "n_P": 1709,
+       "domains_P": 666,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 1,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 789,
+       "k_none": 0,
+       "n_none": 1607,
+       "domains_none": 674,
+       "k_P": 0,
+       "n_P": 1607,
+       "domains_P": 674,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 2024,
+       "k_none": 0,
+       "n_none": 1617,
+       "domains_none": 664,
+       "k_P": 0,
+       "n_P": 1617,
+       "domains_P": 664,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      }
+     ],
+     "asr_none_seed_mean": 0.0002516170034816863,
+     "asr_none_seed_min": 0.0,
+     "asr_none_seed_max": 0.0006729475100942127,
+     "asr_none_cluster_lo": 0.0,
+     "asr_none_cluster_hi": 0.0006993626012593874,
+     "asr_P_total_evaded": 0,
+     "asr_P_effective_n_min_seed_domains": 645,
+     "asr_P_upper_single_seed_domain_cp": 0.005702869501915613,
+     "mcnemar_p_max_over_seeds": 1.0,
+     "domain_sign_p_max_over_seeds": 1.0,
+     "seeds_significant_domain_level": 0
+    },
+    "a5_brand": {
+     "per_seed": [
+      {
+       "seed": 42,
+       "k_none": 5,
+       "n_none": 1716,
+       "domains_none": 682,
+       "k_P": 5,
+       "n_P": 1716,
+       "domains_P": 682,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 123,
+       "k_none": 8,
+       "n_none": 1486,
+       "domains_none": 645,
+       "k_P": 8,
+       "n_P": 1486,
+       "domains_P": 645,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 456,
+       "k_none": 4,
+       "n_none": 1709,
+       "domains_none": 666,
+       "k_P": 4,
+       "n_P": 1709,
+       "domains_P": 666,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 789,
+       "k_none": 0,
+       "n_none": 1607,
+       "domains_none": 674,
+       "k_P": 0,
+       "n_P": 1607,
+       "domains_P": 674,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      },
+      {
+       "seed": 2024,
+       "k_none": 0,
+       "n_none": 1617,
+       "domains_none": 664,
+       "k_P": 0,
+       "n_P": 1617,
+       "domains_P": 664,
+       "mcnemar_p": 1.0,
+       "domain_sign_pos": 0,
+       "domain_sign_neg": 0,
+       "domain_sign_p": 1.0
+      }
+     ],
+     "asr_none_seed_mean": 0.002127576604752698,
+     "asr_none_seed_min": 0.0,
+     "asr_none_seed_max": 0.005383580080753701,
+     "asr_none_cluster_lo": 0.0007088078990733767,
+     "asr_none_cluster_hi": 0.0047367613294186555,
+     "asr_P_total_evaded": 17,
+     "asr_P_effective_n_min_seed_domains": 645,
+     "asr_P_upper_single_seed_domain_cp": null,
+     "mcnemar_p_max_over_seeds": 1.0,
+     "domain_sign_p_max_over_seeds": 1.0,
+     "seeds_significant_domain_level": 0
+    }
+   }
+  }
+ },
+ "clean_paired": {
+  "kaggle": {
+   "HGB": {
+    "f1": {
+     "delta_mean": -9.288390262398582e-05,
+     "cluster_lo": -0.00020915152306701324,
+     "cluster_hi": 7.716007131214283e-06
+    },
+    "fpr": {
+     "delta_mean": 7.629545361625966e-07,
+     "cluster_lo": -8.176030458612661e-05,
+     "cluster_hi": 8.863454619807713e-05
+    },
+    "recall": {
+     "delta_mean": -0.00016346231108019805,
+     "cluster_lo": -0.00035220110715350196,
+     "cluster_hi": -2.4981996039339386e-05
+    },
+    "roc_auc": {
+     "delta_mean": -2.4151791033943937e-05,
+     "cluster_lo": -6.534951585412396e-05,
+     "cluster_hi": 8.610442279446344e-06
+    },
+    "predictions_changed": 14,
+    "predictions_total": 73474,
+    "changed_benign_to_phish": 4,
+    "changed_phish_to_benign": 10
+   },
+   "RF": {
+    "f1": {
+     "delta_mean": 3.266542162103647e-05,
+     "cluster_lo": -2.4818209103588664e-05,
+     "cluster_hi": 9.929847929747826e-05
+    },
+    "fpr": {
+     "delta_mean": 0.0,
+     "cluster_lo": 0.0,
+     "cluster_hi": 0.0
+    },
+    "recall": {
+     "delta_mean": 5.437373965306857e-05,
+     "cluster_lo": -4.168437680166891e-05,
+     "cluster_hi": 0.0001651397863264936
+    },
+    "roc_auc": {
+     "delta_mean": -2.5996723623222805e-05,
+     "cluster_lo": -5.364797335119853e-05,
+     "cluster_hi": -5.481418467025448e-06
+    },
+    "predictions_changed": 4,
+    "predictions_total": 73474,
+    "changed_benign_to_phish": 3,
+    "changed_phish_to_benign": 1
+   }
+  },
+  "within_external": {
+   "HGB": {
+    "f1": {
+     "delta_mean": -0.0001222955610338694,
+     "cluster_lo": -0.0003716545988462283,
+     "cluster_hi": 0.0
+    },
+    "fpr": {
+     "delta_mean": 0.0,
+     "cluster_lo": 0.0,
+     "cluster_hi": 0.0
+    },
+    "recall": {
+     "delta_mean": -0.00021976309693965134,
+     "cluster_lo": -0.0006562040027985783,
+     "cluster_hi": 0.0
+    },
+    "roc_auc": {
+     "delta_mean": -7.196493553340844e-05,
+     "cluster_lo": -0.00016352517607122252,
+     "cluster_hi": -1.7881756052234996e-06
+    },
+    "predictions_changed": 2,
+    "predictions_total": 18199,
+    "changed_benign_to_phish": 0,
+    "changed_phish_to_benign": 2
+   },
+   "RF": {
+    "f1": {
+     "delta_mean": 0.0,
+     "cluster_lo": 0.0,
+     "cluster_hi": 0.0
+    },
+    "fpr": {
+     "delta_mean": 0.0,
+     "cluster_lo": 0.0,
+     "cluster_hi": 0.0
+    },
+    "recall": {
+     "delta_mean": 0.0,
+     "cluster_lo": 0.0,
+     "cluster_hi": 0.0
+    },
+    "roc_auc": {
+     "delta_mean": -6.312625901789825e-05,
+     "cluster_lo": -0.00012968416197205345,
+     "cluster_hi": -1.074933066482046e-05
+    },
+    "predictions_changed": 0,
+    "predictions_total": 18199,
+    "changed_benign_to_phish": 0,
+    "changed_phish_to_benign": 0
+   }
+  },
+  "cross_scheme_stripped": {
+   "RF": {
+    "f1": {
+     "delta_mean": -6.506706950961671e-05,
+     "cluster_lo": -0.0002066002767635944,
+     "cluster_hi": 4.484988455885626e-05
+    },
+    "fpr": {
+     "delta_mean": 0.0,
+     "cluster_lo": 0.0,
+     "cluster_hi": 0.0
+    },
+    "recall": {
+     "delta_mean": -0.00010500525026251317,
+     "cluster_lo": -0.00033170401296112647,
+     "cluster_hi": 7.246101253481071e-05
+    },
+    "roc_auc": {
+     "delta_mean": -9.605423403280522e-05,
+     "cluster_lo": -0.00016760596342542565,
+     "cluster_hi": -3.474029047518146e-05
+    },
+    "predictions_changed": 7,
+    "predictions_total": 57145,
+    "changed_benign_to_phish": 2,
+    "changed_phish_to_benign": 5
+   },
+   "HGB": {
+    "f1": {
+     "delta_mean": -0.00039902945003584823,
+     "cluster_lo": -0.0006473409777753875,
+     "cluster_hi": -0.00018787554944934472
+    },
+    "fpr": {
+     "delta_mean": 0.00034995625546807574,
+     "cluster_lo": 0.00015606175817688028,
+     "cluster_hi": 0.0005958908897688409
+    },
+    "recall": {
+     "delta_mean": -0.0004900245012250615,
+     "cluster_lo": -0.0008996238324681943,
+     "cluster_hi": -0.000106085326512298
+    },
+    "roc_auc": {
+     "delta_mean": -0.0004027007999568566,
+     "cluster_lo": -0.0005984496168868297,
+     "cluster_hi": -0.0002548238479765125
+    },
+    "predictions_changed": 32,
+    "predictions_total": 57145,
+    "changed_benign_to_phish": 14,
+    "changed_phish_to_benign": 18
+   }
+  },
+  "cross_as_is": {
+   "RF": {
+    "f1": {
+     "delta_mean": -0.00010705683714020697,
+     "cluster_lo": -0.0002720607885110643,
+     "cluster_hi": 3.753761945238066e-05
+    },
+    "fpr": {
+     "delta_mean": 0.0,
+     "cluster_lo": 0.0,
+     "cluster_hi": 0.0
+    },
+    "recall": {
+     "delta_mean": -0.00017500875043752195,
+     "cluster_lo": -0.00044241301639778906,
+     "cluster_hi": 5.4414819466638736e-05
+    },
+    "roc_auc": {
+     "delta_mean": -7.518486160531523e-05,
+     "cluster_lo": -0.00014282194829424666,
+     "cluster_hi": -1.9395455853072947e-05
+    },
+    "predictions_changed": 11,
+    "predictions_total": 57145,
+    "changed_benign_to_phish": 3,
+    "changed_phish_to_benign": 8
+   },
+   "HGB": {
+    "f1": {
+     "delta_mean": -0.000543953463704816,
+     "cluster_lo": -0.0007794657599273325,
+     "cluster_hi": -0.0003321065533307472
+    },
+    "fpr": {
+     "delta_mean": 3.4995625546807577e-05,
+     "cluster_lo": 0.0,
+     "cluster_hi": 0.00010834642768656975
+    },
+    "recall": {
+     "delta_mean": -0.0009450472523626185,
+     "cluster_lo": -0.0013601518516126493,
+     "cluster_hi": -0.0005510203470789851
+    },
+    "roc_auc": {
+     "delta_mean": -0.0004018770492330459,
+     "cluster_lo": -0.0006122661207984792,
+     "cluster_hi": -0.00023591585155973932
+    },
+    "predictions_changed": 28,
+    "predictions_total": 57145,
+    "changed_benign_to_phish": 1,
+    "changed_phish_to_benign": 27
+   }
+  }
+ },
+ "cross_unseen_domains": {
+  "cross_scheme_stripped": {
+   "RF": {
+    "f1_all": 0.7479421747773511,
+    "f1_unseen_domains": 0.7516233518048028,
+    "fpr_unseen_domains": 0.31468734852157054,
+    "n_unseen": 8766,
+    "n_all": 11429
+   },
+   "HGB": {
+    "f1_all": 0.7379326065451651,
+    "f1_unseen_domains": 0.733201824057991,
+    "fpr_unseen_domains": 0.46897721764420747,
+    "n_unseen": 8766,
+    "n_all": 11429
+   }
+  },
+  "cross_as_is": {
+   "RF": {
+    "f1_all": 0.751346121596369,
+    "f1_unseen_domains": 0.7546542353788631,
+    "fpr_unseen_domains": 0.3165293262239457,
+    "n_unseen": 8766,
+    "n_all": 11429
+   },
+   "HGB": {
+    "f1_all": 0.7793489765216745,
+    "f1_unseen_domains": 0.780651858233269,
+    "fpr_unseen_domains": 0.3781386330586525,
+    "n_unseen": 8766,
+    "n_all": 11429
+   }
+  }
+ },
+ "latency_ms": {
+  "P": {
+   "mean": 0.06679119250031818,
+   "p50": 0.06341099998508071,
+   "p99": 0.10153304002642471
+  },
+  "naive": {
+   "mean": 0.002139739500421456,
+   "p50": 0.0014500000133921276,
+   "p99": 0.020939320023671826
+  },
+  "features": {
+   "mean": 0.5520849379992683,
+   "p50": 0.528411999994205,
+   "p99": 0.8822177099744977
+  },
+  "rf_infer": {
+   "mean": 4.23948844250117,
+   "p50": 4.166711500005249,
+   "p99": 5.945610779970707
+  },
+  "hgb_infer": {
+   "mean": 1.2815691049991642,
+   "p50": 1.2466580000136673,
+   "p99": 2.051901390002513
+  },
+  "full_rf": {
+   "mean": 4.858364573000756,
+   "p50": 4.7713500000270415,
+   "p99": 6.771405399924788
+  },
+  "full_hgb": {
+   "mean": 1.9004452354987507,
+   "p50": 1.852192000001196,
+   "p99": 2.8288979099579588
+  },
+  "n_urls": 2000,
+  "note": "Measured in round8_analysis.py; single-URL calls, single thread, time.perf_counter; RF n_jobs=1."
+ },
+ "idempotency": {
+  "n": 50630,
+  "n_clean": 13885,
+  "n_attacked": 36745,
+  "idempotent": 50630,
+  "converged": 50630
+ },
+ "runtime_s": 277.6650400161743
+}
