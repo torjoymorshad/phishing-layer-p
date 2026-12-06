@@ -16,7 +16,7 @@ from common import *  # noqa
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SEEDS = [42, 123, 456, 789, 2024]
-KAGGLE = '/mnt/user-data/uploads/phishing_site_urls.csv'
+KAGGLE = os.environ.get('KAGGLE', '/mnt/user-data/uploads/phishing_site_urls.csv')
 EXTERNAL = os.environ.get('EXTERNAL', '/home/claude/ext/dataset_phishing.csv')
 t0 = time.time()
 def cp(k, n):

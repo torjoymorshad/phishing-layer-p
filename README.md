@@ -17,7 +17,8 @@ P.canonicalize("3232235777/auth")           # -> '192.168.1.1/auth'
 
 Key results (5 seeds; see the paper for intervals and tests): on same-source Kaggle data, clean F1 0.851 (RF) / 0.882 (HGB);
 undefended IDN-homoglyph ASR 3.10% / 4.22%, reduced to 0 observed evasions by P with no change in clean metrics;
-replicated on the independent Hannousse & Yahiouche corpus.
+replicated on the independent Hannousse & Yahiouche corpus, on the 2024 PhiUSIIL corpus and with a character-level CNN.
+Browser (WHATWG) canonicalization does not remove IDN-homoglyph evasion; adversarial training removes all evasions but raises the RF clean FPR from 9.2% to 17.6%.
 
 The data files are not included in full: download the source datasets as described below.
 
@@ -31,6 +32,13 @@ The data files are not included in full: download the source datasets as describ
 | run_experiments_v8.py | Earlier harness; source of latency, idempotency and dataset-artifact diagnostic (results_v8.json) |
 | round8_analysis.py | Overlap after normalization, dependence-robust statistics, paired clean differences, unseen-domain results, RF+HGB latency (→ results/results_round8.json) |
 | round9_analysis.py | Adversarial evaluation on unseen external domains; Holm-corrected per-seed domain-level tests (→ results/results_round9.json) |
+| round10_analysis.py | Round 10: browser-canonicalization and adversarial-training baselines, CharCNN, PhiUSIIL (2024), recall at fixed FPR, corrected unseen-domain subset, Holm; re-derives all v9 RF/HGB counts (→ results/results_round10.json) |
+| charcnn.py | Character-level CNN (NumPy only) |
+| whatwg_canon.js | Browser-canonicalization baseline (Node WHATWG URL serialization) |
+| verify_round10.py | Recomputes all 375 pooled Round 10 counts from the released per-URL outcome files (no data needed) |
+| reproduce.sh | One-command reproduction (`FULL=1` re-runs every experiment) |
+| predictions/round10/outcomes_*.csv.gz | Per-URL attack outcomes (seed, model, defence, tactic, url_idx, detected, evaded) for applicable variants |
+| scripts/build_v12.py | Regenerates every table of manuscript v12 (ANON=1 builds the anonymized copy) |
 | scripts/build_v11.py | Regenerates every table of manuscript v11 (ANON=1 builds the anonymized copy) |
 | scripts/build_v10.py | Regenerates every table of manuscript v10 |
 | scripts/build_v9.py | Regenerates every manuscript table from the results files |
@@ -47,6 +55,7 @@ The data files are not included in full: download the source datasets as describ
    Set KAGGLE / EXTERNAL paths at the top of run_experiments_v9.py. SHA-256 checksums are in results_v9.json.
 2. `pip install -r requirements.txt` and Node.js ≥ 18.
 3. `python run_experiments_v9.py` (≈7 min on 2 vCPU without the external corpus, ≈22 min with it).
+4. Round 10: also download PhiUSIIL (UCI id 967, CC BY 4.0) and run `./reproduce.sh` (quick check) or `FULL=1 ./reproduce.sh` (≈55 min extra for round10_analysis.py).
 
 ASR definition, counts and statistics: manuscript §3.1 and §5.5–5.6; per-seed counts in results_v9.json → kaggle.asr.*.per_seed.
 

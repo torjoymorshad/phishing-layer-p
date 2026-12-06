@@ -25,7 +25,7 @@ SEEDS = [int(s) for s in os.environ.get('SEEDS', '42,123,456,789,2024').split(',
 N_BOOT = int(os.environ.get('NBOOT', 1000))
 N_PER_CLASS = int(os.environ.get('NPC', 25_000))
 TEST_FRAC = 0.30
-KAGGLE = '/mnt/user-data/uploads/phishing_site_urls.csv'
+KAGGLE = os.environ.get('KAGGLE', '/mnt/user-data/uploads/phishing_site_urls.csv')
 EXTERNAL = os.environ.get('EXTERNAL', '/mnt/user-data/uploads/dataset_phishing.csv')
 OUT = os.path.join(HERE, 'results'); PRED = os.path.join(HERE, 'predictions')
 os.makedirs(OUT, exist_ok=True); os.makedirs(PRED, exist_ok=True)
