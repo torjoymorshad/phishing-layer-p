@@ -29,6 +29,10 @@
   "checked": 189,
   "mismatches": []
  },
+ "V8_external_guards": {
+  "checked": 79,
+  "mismatches": []
+ },
  "summary": {
   "V1_v9": {
    "checked": 60,
@@ -56,6 +60,10 @@
   },
   "V7_rerun_seed42": {
    "checked": 189,
+   "mismatches": 0
+  },
+  "V8_external_guards": {
+   "checked": 79,
    "mismatches": 0
   }
  }

@@ -1,0 +1,761 @@
+{
+ "meta": {
+  "file": "top-1m.csv",
+  "source": "Cisco Umbrella Popularity List (top 1M; domains and subdomains)",
+  "sha256": "9cc33c57660647708865d36e3da0d3ecc80b6086e72d28c47ecb1fd63b786cba",
+  "rows": 1000000,
+  "obtained": "2026-12-06 (uploaded 23:19 KST)",
+  "licence": "published by Cisco free of charge; no explicit open licence",
+  "relation_to_tranco": "Umbrella is one of the input lists of Tranco; evaluation is domain-disjoint, not source-independent",
+  "guards_sha256": "fb8cfca392b3e8e92eb1d3a809a9bb8d2bac0e0c5b8e7c4ca58d60cc74a4b593",
+  "g3_frozen_at_utc": "2026-12-06T14:19:49Z",
+  "rows_with_punycode": 269,
+  "unique_normalised": 257,
+  "excluded_undecodable": 0,
+  "excluded_name_overlap_with_tranco_idn": 117,
+  "excluded_registrable_overlap_with_tranco_idn": 42,
+  "excluded_no_nonascii_letter": 3,
+  "final_unique_names": 95,
+  "final_registrable_domains": 67,
+  "also_in_tranco_top1m_by_registrable_domain": 28
+ },
+ "per_script_unique_names": {
+  "ARABIC": {
+   "n": 1,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.975
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.975
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.975
+    ]
+   }
+  },
+  "ARMENIAN": {
+   "n": 1,
+   "G1_mixed_script": {
+    "flagged": 1,
+    "rate": 1.0,
+    "cp95": [
+     0.025,
+     1.0
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 1,
+    "rate": 1.0,
+    "cp95": [
+     0.025,
+     1.0
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 1,
+    "rate": 1.0,
+    "cp95": [
+     0.025,
+     1.0
+    ]
+   }
+  },
+  "CYRILLIC": {
+   "n": 35,
+   "G1_mixed_script": {
+    "flagged": 34,
+    "rate": 0.9714285714285714,
+    "cp95": [
+     0.8508279203435684,
+     0.999276895623662
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 34,
+    "rate": 0.9714285714285714,
+    "cp95": [
+     0.8508279203435684,
+     0.999276895623662
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 3,
+    "rate": 0.08571428571428572,
+    "cp95": [
+     0.018037639814217493,
+     0.23057501865887717
+    ]
+   }
+  },
+  "GREEK": {
+   "n": 1,
+   "G1_mixed_script": {
+    "flagged": 1,
+    "rate": 1.0,
+    "cp95": [
+     0.025,
+     1.0
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 1,
+    "rate": 1.0,
+    "cp95": [
+     0.025,
+     1.0
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 1,
+    "rate": 1.0,
+    "cp95": [
+     0.025,
+     1.0
+    ]
+   }
+  },
+  "HAN": {
+   "n": 31,
+   "G1_mixed_script": {
+    "flagged": 1,
+    "rate": 0.03225806451612903,
+    "cp95": [
+     0.000816370071846613,
+     0.16702111623022772
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 1,
+    "rate": 0.03225806451612903,
+    "cp95": [
+     0.000816370071846613,
+     0.16702111623022772
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.11218874692236996
+    ]
+   }
+  },
+  "HANGUL": {
+   "n": 5,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.5218237501049814
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.5218237501049814
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.5218237501049814
+    ]
+   }
+  },
+  "HEBREW": {
+   "n": 2,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.841886116991581
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.841886116991581
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.841886116991581
+    ]
+   }
+  },
+  "KANA": {
+   "n": 2,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.841886116991581
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.841886116991581
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.841886116991581
+    ]
+   }
+  },
+  "LATIN": {
+   "n": 8,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.3694166475528192
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 8,
+    "rate": 1.0,
+    "cp95": [
+     0.6305833524471807,
+     1.0
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.3694166475528192
+    ]
+   }
+  },
+  "MALAYALAM": {
+   "n": 1,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.975
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.975
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.975
+    ]
+   }
+  },
+  "MULTI:HAN+KANA": {
+   "n": 4,
+   "G1_mixed_script": {
+    "flagged": 4,
+    "rate": 1.0,
+    "cp95": [
+     0.3976353643835253,
+     1.0
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 4,
+    "rate": 1.0,
+    "cp95": [
+     0.3976353643835253,
+     1.0
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.6023646356164746
+    ]
+   }
+  },
+  "THAI": {
+   "n": 4,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.6023646356164746
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.6023646356164746
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.6023646356164746
+    ]
+   }
+  },
+  "ALL_IDN": {
+   "n": 95,
+   "G1_mixed_script": {
+    "flagged": 41,
+    "rate": 0.43157894736842106,
+    "cp95": [
+     0.33031290845570227,
+     0.5372284944852956
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 49,
+    "rate": 0.5157894736842106,
+    "cp95": [
+     0.41095379387284153,
+     0.6196141183033805
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 5,
+    "rate": 0.05263157894736842,
+    "cp95": [
+     0.017307875846439967,
+     0.11856278880488619
+    ]
+   }
+  }
+ },
+ "per_script_one_per_registrable_domain": {
+  "ARABIC": {
+   "n": 1,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.975
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.975
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.975
+    ]
+   }
+  },
+  "CYRILLIC": {
+   "n": 30,
+   "G1_mixed_script": {
+    "flagged": 30,
+    "rate": 1.0,
+    "cp95": [
+     0.8842966917779722,
+     1.0
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 30,
+    "rate": 1.0,
+    "cp95": [
+     0.8842966917779722,
+     1.0
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 1,
+    "rate": 0.03333333333333333,
+    "cp95": [
+     0.0008435709266304788,
+     0.17216945563341265
+    ]
+   }
+  },
+  "HAN": {
+   "n": 18,
+   "G1_mixed_script": {
+    "flagged": 1,
+    "rate": 0.05555555555555555,
+    "cp95": [
+     0.0014055561673694222,
+     0.27294359967336845
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 1,
+    "rate": 0.05555555555555555,
+    "cp95": [
+     0.0014055561673694222,
+     0.27294359967336845
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.1853019681378522
+    ]
+   }
+  },
+  "HANGUL": {
+   "n": 5,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.5218237501049814
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.5218237501049814
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.5218237501049814
+    ]
+   }
+  },
+  "HEBREW": {
+   "n": 2,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.841886116991581
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.841886116991581
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.841886116991581
+    ]
+   }
+  },
+  "KANA": {
+   "n": 1,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.975
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.975
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.975
+    ]
+   }
+  },
+  "LATIN": {
+   "n": 5,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.5218237501049814
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 5,
+    "rate": 1.0,
+    "cp95": [
+     0.4781762498950185,
+     1.0
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.5218237501049814
+    ]
+   }
+  },
+  "MALAYALAM": {
+   "n": 1,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.975
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.975
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.975
+    ]
+   }
+  },
+  "MULTI:HAN+KANA": {
+   "n": 1,
+   "G1_mixed_script": {
+    "flagged": 1,
+    "rate": 1.0,
+    "cp95": [
+     0.025,
+     1.0
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 1,
+    "rate": 1.0,
+    "cp95": [
+     0.025,
+     1.0
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.975
+    ]
+   }
+  },
+  "THAI": {
+   "n": 3,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.7075982261787133
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.7075982261787133
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.7075982261787133
+    ]
+   }
+  },
+  "ALL_IDN": {
+   "n": 67,
+   "G1_mixed_script": {
+    "flagged": 32,
+    "rate": 0.47761194029850745,
+    "cp95": [
+     0.354014877932207,
+     0.6032515951296267
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 37,
+    "rate": 0.5522388059701493,
+    "cp95": [
+     0.4257522258118175,
+     0.6739578629528769
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 1,
+    "rate": 0.014925373134328358,
+    "cp95": [
+     0.00037780634431108036,
+     0.08037645062301768
+    ]
+   }
+  }
+ },
+ "ascii_control": {
+  "n": 95,
+  "G1_mixed_script": {
+   "flagged": 0,
+   "cp95": [
+    0.0,
+    0.03808607757001057
+   ]
+  },
+  "G2_script_guard": {
+   "flagged": 0,
+   "cp95": [
+    0.0,
+    0.03808607757001057
+   ]
+  },
+  "G3_uts39_aligned": {
+   "flagged": 0,
+   "cp95": [
+    0.0,
+    0.03808607757001057
+   ]
+  }
+ },
+ "flagged_examples": {
+  "G1_mixed_script": [
+   "金づる.biz",
+   "edꙇrectorꙇes.yellowpages.ca",
+   "жираф-телеграф.рф",
+   "corpօrate.yellowpages.ca",
+   "site.金づる.biz",
+   "аф.com",
+   "tokyo.金づる.biz",
+   "水増し.twitcasting.tv",
+   "рф.swtest.ru",
+   "ремонт-квартир-под-ключ-дизайн.рф",
+   "nҽxthome.yellowpages.ca",
+   "осагоуфа.рус",
+   "маэо.рф",
+   "секс-интим.москва",
+   "24.секс-интим.москва",
+   "slut.24.секс-интим.москва",
+   "советскоесоевоемасло.store",
+   "триколор-тв.рф",
+   "нтв-плюс.рф",
+   "промизоляция.рф",
+   "словарь.reverso.net",
+   "натяжные-потолки24.рф",
+   "подписать-контракт-на-сво.рф",
+   "ediᴦectoᴦies.yellowpages.ca",
+   "тех72.рф"
+  ],
+  "G2_script_guard": [
+   "金づる.biz",
+   "edꙇrectorꙇes.yellowpages.ca",
+   "жираф-телеграф.рф",
+   "ıl-trc-events.taboola.com",
+   "corpօrate.yellowpages.ca",
+   "site.金づる.biz",
+   "diāna.lv",
+   "аф.com",
+   "tokyo.金づる.biz",
+   "水増し.twitcasting.tv",
+   "рф.swtest.ru",
+   "corporaté.yellowpages.ca",
+   "ремонт-квартир-под-ключ-дизайн.рф",
+   "nҽxthome.yellowpages.ca",
+   "nexthomē.yellowpages.ca",
+   "regionale-onlinepräsenz.de",
+   "осагоуфа.рус",
+   "néxthomé.yellowpages.ca",
+   "маэо.рф",
+   "секс-интим.москва",
+   "24.секс-интим.москва",
+   "slut.24.секс-интим.москва",
+   "советскоесоевоемасло.store",
+   "триколор-тв.рф",
+   "нтв-плюс.рф"
+  ],
+  "G3_uts39_aligned": [
+   "edꙇrectorꙇes.yellowpages.ca",
+   "corpօrate.yellowpages.ca",
+   "askaprо.yellowpages.ca",
+   "nҽxthome.yellowpages.ca",
+   "ediᴦectoᴦies.yellowpages.ca"
+  ]
+ }
+}

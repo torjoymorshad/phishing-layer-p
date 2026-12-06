@@ -40,7 +40,10 @@ The data files are not included in full: download the source datasets as describ
 | round12_stats.py | Exact intervals, McNemar and per-seed domain sign tests with Holm for the 22 Round 11 hypotheses |
 | round12_pipeline.py | Complete pipeline latency, incremental false positives, multilingual (Tranco IDN) per-script analysis |
 | round12b_guard_attacks.py | Attack-side evaluation of G1–G3 |
-| verify_all.py | Recomputes every reported count from raw predictions, re-implements the statistics, optional seed re-execution (RERUN=1) |
+| round13b_majestic_idn.py | External validation of the frozen guards (G3 frozen; hash in results/g3_freeze_record.json) on Majestic Million IDNs, domain-disjoint from the Tranco development set |
+| round13_external_idn.py | Same protocol on Cisco Umbrella names (second external sample) |
+| verify_all.py | Recomputes every reported count from raw predictions, re-implements the statistics, optional seed re-execution (RERUN=1) and V8 external-guard checks |
+| REPRODUCTION_PROTOCOL.md | Protocol and report template for an independent third-party reproduction (not yet performed) |
 | ENVIRONMENT.md / requirements.txt | Exact versions, data sources, run order and wall times |
 | charcnn.py | Character-level CNN (NumPy only) |
 | whatwg_canon.js | Browser-canonicalization baseline (Node WHATWG URL serialization) |

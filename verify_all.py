@@ -9,6 +9,7 @@ per-URL predictions, plus independent re-implementations of the statistics and a
  V5  Exact Clopper-Pearson bounds re-implemented by bisection on the binomial CDF (math only, no SciPy)
      and compared with the SciPy beta-quantile values stored in the results files
  V6  Exact McNemar / sign-test p-values re-implemented with exact binomial sums (fractions) vs stored values
+ V8  external guard validation: guards.py hash equals the freeze record; G1-G3 flags recomputed for every external name
  V7  (RERUN=1) re-execution of round11_analysis.py for seed 42 in a scratch directory; per-seed counts compared
 Writes results/verification_report.json and prints a summary. Exit code 1 on any mismatch.
 """
@@ -105,6 +106,27 @@ if os.environ.get('RERUN') == '1':
     shutil.rmtree(tmp)
 else:
     REP['V7_rerun_seed42'] = {'checked': 0, 'note': 'not run (set RERUN=1)', 'mismatches': []}
+# V8 -------------------------------------------------------------------------------------------------------
+import hashlib
+FR = J('g3_freeze_record.json'); X = J('results_round13_external_idn.json')
+chk('V8_external_guards', 'guards.py sha256 == freeze record', (hashlib.sha256(open(os.path.join(HERE, 'guards.py'), 'rb').read()).hexdigest(),), (FR['sha256']['guards.py'],))
+sys.path.insert(0, HERE)
+from guards import GUARDS
+N = pd.read_csv(os.path.join(HERE, 'predictions', 'round13_external_idn_names.csv'))
+for gn, gf in GUARDS.items():
+    rec = [bool(gf(n)) for n in N.n]
+    chk('V8_external_guards', f'{gn} per-name flags', (sum(a == bool(b) for a, b in zip(rec, N[gn])),), (len(N),))
+    chk('V8_external_guards', f'{gn} total', (sum(rec), len(rec)), (X['per_script_unique_names']['ALL_IDN'][gn]['flagged'], X['per_script_unique_names']['ALL_IDN']['n']))
+    for sc, g in N.groupby('script'):
+        chk('V8_external_guards', f'{gn}/{sc}', (int(sum(gf(n) for n in g.n)), len(g)), (X['per_script_unique_names'][sc][gn]['flagged'], X['per_script_unique_names'][sc]['n']))
+for tag, rf, pf in [('majestic', 'results_round13b_majestic_idn.json', 'round13b_majestic_idn_names.csv')]:
+    X = J(rf); N = pd.read_csv(os.path.join(HERE, 'predictions', pf), keep_default_na=False)
+    for gn, gf in GUARDS.items():
+        rec = [bool(gf(n)) for n in N.n]
+        chk('V8_external_guards', f'{tag} {gn} per-name flags', (sum(a == (str(b) == 'True') for a, b in zip(rec, N[gn])),), (len(N),))
+        chk('V8_external_guards', f'{tag} {gn} total', (sum(rec), len(rec)), (X['per_script_unique_names']['ALL_IDN'][gn]['flagged'], X['per_script_unique_names']['ALL_IDN']['n']))
+        for sc, g in N.groupby('script'):
+            chk('V8_external_guards', f'{tag} {gn}/{sc}', (int(sum(gf(n) for n in g.n)), len(g)), (X['per_script_unique_names'][sc][gn]['flagged'], X['per_script_unique_names'][sc]['n']))
 REP['summary'] = {k: {'checked': v['checked'], 'mismatches': len(v['mismatches'])} for k, v in REP.items() if isinstance(v, dict) and 'checked' in v}
 json.dump(REP, open(os.path.join(HERE, 'results', 'verification_report.json'), 'w'), indent=1, default=float)
 for k, v in REP['summary'].items(): print(f'{k:22s} checked {v["checked"]:5d}  mismatches {v["mismatches"]}')

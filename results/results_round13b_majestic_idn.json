@@ -1,0 +1,711 @@
+{
+ "meta": {
+  "file": "majestic_million.csv",
+  "source": "Majestic Million (top 1M registrable domains by referring subnets)",
+  "sha256": "7af03259ce0845545cdfad683ab3ed3e6952b05c3f553c17fed25b19717c0d98",
+  "rows": 1000000,
+  "obtained": "file supplied by the author on 2026-12-06 (uploaded 23:27 KST); original download date not recorded",
+  "licence": "CC BY 3.0 (Majestic)",
+  "relation_to_tranco": "Majestic is one of the input lists of Tranco; evaluation is domain-disjoint, not source-independent",
+  "guards_sha256": "fb8cfca392b3e8e92eb1d3a809a9bb8d2bac0e0c5b8e7c4ca58d60cc74a4b593",
+  "g3_frozen_at_utc": "2026-12-06T14:19:49Z",
+  "rows_with_punycode": 1422,
+  "unique_normalised": 1422,
+  "excluded_undecodable": 0,
+  "excluded_name_overlap_with_tranco_idn": 302,
+  "excluded_registrable_overlap_with_tranco_idn": 0,
+  "excluded_no_nonascii_letter": 0,
+  "final_unique_names": 1120,
+  "final_registrable_domains": 1120,
+  "also_in_tranco_top1m_by_registrable_domain": 0,
+  "overlap_with_umbrella_external_by_registrable_domain": 0
+ },
+ "per_script_unique_names": {
+  "ARABIC": {
+   "n": 6,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.45925812643990044
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.45925812643990044
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.45925812643990044
+    ]
+   }
+  },
+  "CYRILLIC": {
+   "n": 768,
+   "G1_mixed_script": {
+    "flagged": 768,
+    "rate": 1.0,
+    "cp95": [
+     0.995208288598862,
+     1.0
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 768,
+    "rate": 1.0,
+    "cp95": [
+     0.995208288598862,
+     1.0
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.004791711401137998
+    ]
+   }
+  },
+  "GREEK": {
+   "n": 1,
+   "G1_mixed_script": {
+    "flagged": 1,
+    "rate": 1.0,
+    "cp95": [
+     0.025,
+     1.0
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 1,
+    "rate": 1.0,
+    "cp95": [
+     0.025,
+     1.0
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.975
+    ]
+   }
+  },
+  "HAN": {
+   "n": 25,
+   "G1_mixed_script": {
+    "flagged": 6,
+    "rate": 0.24,
+    "cp95": [
+     0.09356443933174285,
+     0.4512880178166864
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 6,
+    "rate": 0.24,
+    "cp95": [
+     0.09356443933174285,
+     0.4512880178166864
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.1371851715307125
+    ]
+   }
+  },
+  "HANGUL": {
+   "n": 122,
+   "G1_mixed_script": {
+    "flagged": 4,
+    "rate": 0.03278688524590164,
+    "cp95": [
+     0.00900421717515311,
+     0.08182072643379293
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 4,
+    "rate": 0.03278688524590164,
+    "cp95": [
+     0.00900421717515311,
+     0.08182072643379293
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.029784160061428706
+    ]
+   }
+  },
+  "HEBREW": {
+   "n": 3,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.7075982261787133
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.7075982261787133
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.7075982261787133
+    ]
+   }
+  },
+  "KANA": {
+   "n": 3,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.7075982261787133
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.7075982261787133
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.7075982261787133
+    ]
+   }
+  },
+  "LATIN": {
+   "n": 156,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.023369271591380202
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 156,
+    "rate": 1.0,
+    "cp95": [
+     0.9766307284086198,
+     1.0
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 8,
+    "rate": 0.05128205128205128,
+    "cp95": [
+     0.022396996556674466,
+     0.09854374516814673
+    ]
+   }
+  },
+  "MULTI:HAN+KANA": {
+   "n": 4,
+   "G1_mixed_script": {
+    "flagged": 4,
+    "rate": 1.0,
+    "cp95": [
+     0.3976353643835253,
+     1.0
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 4,
+    "rate": 1.0,
+    "cp95": [
+     0.3976353643835253,
+     1.0
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.6023646356164746
+    ]
+   }
+  },
+  "THAI": {
+   "n": 32,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.10888116067935288
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.10888116067935288
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.10888116067935288
+    ]
+   }
+  },
+  "ALL_IDN": {
+   "n": 1120,
+   "G1_mixed_script": {
+    "flagged": 783,
+    "rate": 0.6991071428571428,
+    "cp95": [
+     0.6713021757954434,
+     0.7258619129835548
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 939,
+    "rate": 0.8383928571428572,
+    "cp95": [
+     0.815506029953232,
+     0.8594855623133342
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 8,
+    "rate": 0.007142857142857143,
+    "cp95": [
+     0.0030886749599852697,
+     0.014025531684419855
+    ]
+   }
+  }
+ },
+ "per_script_one_per_registrable_domain": {
+  "ARABIC": {
+   "n": 6,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.45925812643990044
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.45925812643990044
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.45925812643990044
+    ]
+   }
+  },
+  "CYRILLIC": {
+   "n": 768,
+   "G1_mixed_script": {
+    "flagged": 768,
+    "rate": 1.0,
+    "cp95": [
+     0.995208288598862,
+     1.0
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 768,
+    "rate": 1.0,
+    "cp95": [
+     0.995208288598862,
+     1.0
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.004791711401137998
+    ]
+   }
+  },
+  "GREEK": {
+   "n": 1,
+   "G1_mixed_script": {
+    "flagged": 1,
+    "rate": 1.0,
+    "cp95": [
+     0.025,
+     1.0
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 1,
+    "rate": 1.0,
+    "cp95": [
+     0.025,
+     1.0
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.975
+    ]
+   }
+  },
+  "HAN": {
+   "n": 25,
+   "G1_mixed_script": {
+    "flagged": 6,
+    "rate": 0.24,
+    "cp95": [
+     0.09356443933174285,
+     0.4512880178166864
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 6,
+    "rate": 0.24,
+    "cp95": [
+     0.09356443933174285,
+     0.4512880178166864
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.1371851715307125
+    ]
+   }
+  },
+  "HANGUL": {
+   "n": 122,
+   "G1_mixed_script": {
+    "flagged": 4,
+    "rate": 0.03278688524590164,
+    "cp95": [
+     0.00900421717515311,
+     0.08182072643379293
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 4,
+    "rate": 0.03278688524590164,
+    "cp95": [
+     0.00900421717515311,
+     0.08182072643379293
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.029784160061428706
+    ]
+   }
+  },
+  "HEBREW": {
+   "n": 3,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.7075982261787133
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.7075982261787133
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.7075982261787133
+    ]
+   }
+  },
+  "KANA": {
+   "n": 3,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.7075982261787133
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.7075982261787133
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.7075982261787133
+    ]
+   }
+  },
+  "LATIN": {
+   "n": 156,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.023369271591380202
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 156,
+    "rate": 1.0,
+    "cp95": [
+     0.9766307284086198,
+     1.0
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 8,
+    "rate": 0.05128205128205128,
+    "cp95": [
+     0.022396996556674466,
+     0.09854374516814673
+    ]
+   }
+  },
+  "MULTI:HAN+KANA": {
+   "n": 4,
+   "G1_mixed_script": {
+    "flagged": 4,
+    "rate": 1.0,
+    "cp95": [
+     0.3976353643835253,
+     1.0
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 4,
+    "rate": 1.0,
+    "cp95": [
+     0.3976353643835253,
+     1.0
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.6023646356164746
+    ]
+   }
+  },
+  "THAI": {
+   "n": 32,
+   "G1_mixed_script": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.10888116067935288
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.10888116067935288
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 0,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.10888116067935288
+    ]
+   }
+  },
+  "ALL_IDN": {
+   "n": 1120,
+   "G1_mixed_script": {
+    "flagged": 783,
+    "rate": 0.6991071428571428,
+    "cp95": [
+     0.6713021757954434,
+     0.7258619129835548
+    ]
+   },
+   "G2_script_guard": {
+    "flagged": 939,
+    "rate": 0.8383928571428572,
+    "cp95": [
+     0.815506029953232,
+     0.8594855623133342
+    ]
+   },
+   "G3_uts39_aligned": {
+    "flagged": 8,
+    "rate": 0.007142857142857143,
+    "cp95": [
+     0.0030886749599852697,
+     0.014025531684419855
+    ]
+   }
+  }
+ },
+ "ascii_control": {
+  "n": 1120,
+  "G1_mixed_script": {
+   "flagged": 0,
+   "cp95": [
+    0.0,
+    0.0032882242797639093
+   ]
+  },
+  "G2_script_guard": {
+   "flagged": 0,
+   "cp95": [
+    0.0,
+    0.0032882242797639093
+   ]
+  },
+  "G3_uts39_aligned": {
+   "flagged": 0,
+   "cp95": [
+    0.0,
+    0.0032882242797639093
+   ]
+  }
+ },
+ "flagged_examples": {
+  "G1_mixed_script": [
+   "апексдент.рф",
+   "умная-школа.рф",
+   "рейлинги-багажники.рф",
+   "школа31.рф",
+   "беробр.рф",
+   "тцсо.рф",
+   "япроф.рф",
+   "фінанси.org",
+   "фарнедо.рф",
+   "бровки-реснички.рф",
+   "калитинское.рф",
+   "выкуп-авто.бел",
+   "классификация-туризм.рф",
+   "омикрон76.рф",
+   "техэко42.рф",
+   "лучшие-клиники-лечения-геморроя.рф",
+   "времядизайна.рф",
+   "отдых-банное.рф",
+   "сюрприз31.рф",
+   "алькор-уфа.рф",
+   "центр-статус.рф",
+   "книжница.рф",
+   "первомаец.рф",
+   "экологияделокаждого.рф",
+   "кб8-яр.рф"
+  ],
+  "G2_script_guard": [
+   "апексдент.рф",
+   "kqbđ.com",
+   "умная-школа.рф",
+   "рейлинги-багажники.рф",
+   "школа31.рф",
+   "беробр.рф",
+   "тцсо.рф",
+   "япроф.рф",
+   "фінанси.org",
+   "фарнедо.рф",
+   "бровки-реснички.рф",
+   "калитинское.рф",
+   "выкуп-авто.бел",
+   "классификация-туризм.рф",
+   "омикрон76.рф",
+   "техэко42.рф",
+   "лучшие-клиники-лечения-геморроя.рф",
+   "времядизайна.рф",
+   "отдых-банное.рф",
+   "сюрприз31.рф",
+   "алькор-уфа.рф",
+   "центр-статус.рф",
+   "книжница.рф",
+   "utländskacasinomedbankid.se",
+   "первомаец.рф"
+  ],
+  "G3_uts39_aligned": [
+   "krȧken.com",
+   "krȧb1.com",
+   "krȧ11.com",
+   "krȧ41.com",
+   "krȧken.cc",
+   "krȧ37.com",
+   "krȧ43.com",
+   "krȧken9.com"
+  ]
+ }
+}

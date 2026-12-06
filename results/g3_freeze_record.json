@@ -1,0 +1,9 @@
+{
+ "frozen_at_utc": "2026-12-06T14:19:49Z",
+ "note": "G3 (guards.g3_uts39) frozen before any evaluation on the Round 13 external corpus; no change to guards.py after this point.",
+ "sha256": {
+  "guards.py": "fb8cfca392b3e8e92eb1d3a809a9bb8d2bac0e0c5b8e7c4ca58d60cc74a4b593",
+  "url_preprocessor.py": "86e58ea82dd103bd6397db2b94f50aaeae0f098e1b835553c9cfe581d2e5ed8a",
+  "common.py": "9d695458eebcadd7069d59973b61c748a78920d3146bf163a9b875e4813657ee"
+ }
+}
